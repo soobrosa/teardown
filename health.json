@@ -1,0 +1,8693 @@
+{
+ "007revad/Synology_HDD_db": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1281,
+   "first": "2023-02-26",
+   "last": "2026-11-16",
+   "daysSinceLast": 11,
+   "commits90": 12,
+   "commits365": 150,
+   "authors365": 4,
+   "burstShare": 0.24,
+   "tags": 134
+  },
+  "api": null
+ },
+ "0xMH/fichero-printer": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 13,
+   "first": "2026-02-23",
+   "last": "2026-03-02",
+   "daysSinceLast": 270,
+   "commits90": 0,
+   "commits365": 13,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "18nelli18/Modded-Cycles": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 338,
+   "first": "2026-09-24",
+   "last": "2026-10-19",
+   "daysSinceLast": 39,
+   "commits90": 338,
+   "commits365": 338,
+   "authors365": 5,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "ab1428x/mpcsample-kit-converter": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 3,
+   "first": "2026-06-06",
+   "last": "2026-06-06",
+   "daysSinceLast": 174,
+   "commits90": 0,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "abmantis/whirlpool-sixth-sense": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 302,
+   "first": "2020-02-15",
+   "last": "2026-11-27",
+   "daysSinceLast": 1,
+   "commits90": 59,
+   "commits365": 92,
+   "authors365": 12,
+   "burstShare": 0.34,
+   "tags": 47
+  },
+  "api": null
+ },
+ "AgOpenGPS-Official/AgOpenGPS": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3894,
+   "first": "2016-10-17",
+   "last": "2026-11-14",
+   "daysSinceLast": 13,
+   "commits90": 124,
+   "commits365": 557,
+   "authors365": 16,
+   "burstShare": 0.35,
+   "tags": 222
+  },
+  "api": null
+ },
+ "AgOpenGPS-Official/Boards": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 68,
+   "first": "2024-01-24",
+   "last": "2026-10-31",
+   "daysSinceLast": 27,
+   "commits90": 4,
+   "commits365": 4,
+   "authors365": 3,
+   "burstShare": 0.5,
+   "tags": 0
+  },
+  "api": null
+ },
+ "akappner/MieleRESTServer": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 193,
+   "first": "2025-02-02",
+   "last": "2026-06-17",
+   "daysSinceLast": 163,
+   "commits90": 0,
+   "commits365": 85,
+   "authors365": 8,
+   "burstShare": 0.41,
+   "tags": 0
+  },
+  "api": null
+ },
+ "albaintor/homeassistant_electrolux_status": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 452,
+   "first": "2022-03-01",
+   "last": "2026-10-07",
+   "daysSinceLast": 51,
+   "commits90": 21,
+   "commits365": 41,
+   "authors365": 7,
+   "burstShare": 0.49,
+   "tags": 45
+  },
+  "api": null
+ },
+ "AlexTransit/vender": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 1559,
+   "first": "2021-09-25",
+   "last": "2026-11-22",
+   "daysSinceLast": 5,
+   "commits90": 59,
+   "commits365": 223,
+   "authors365": 1,
+   "burstShare": 0.3,
+   "tags": 6
+  },
+  "api": null
+ },
+ "AlexxIT/go2rtc": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2377,
+   "first": "2022-08-18",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 201,
+   "commits365": 408,
+   "authors365": 54,
+   "burstShare": 0.44,
+   "tags": 68
+  },
+  "api": null
+ },
+ "amalahama/smk37-firmware-custom-mod": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3,
+   "first": "2026-10-03",
+   "last": "2026-10-03",
+   "daysSinceLast": 55,
+   "commits90": 3,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "AndBondStyle/niimprint": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 15,
+   "first": "2023-03-16",
+   "last": "2026-03-15",
+   "daysSinceLast": 257,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "andersonlucasg3/dilink-auto-android": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 759,
+   "first": "2026-04-25",
+   "last": "2026-11-18",
+   "daysSinceLast": 10,
+   "commits90": 270,
+   "commits365": 759,
+   "authors365": 9,
+   "burstShare": 0.64,
+   "tags": 76
+  },
+  "api": null
+ },
+ "Anime4000/RTL960x": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 685,
+   "first": "2021-02-17",
+   "last": "2026-11-14",
+   "daysSinceLast": 13,
+   "commits90": 12,
+   "commits365": 51,
+   "authors365": 7,
+   "burstShare": 0.31,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Ansub/tv-detox": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 146,
+   "first": "2026-10-18",
+   "last": "2026-10-30",
+   "daysSinceLast": 29,
+   "commits90": 146,
+   "commits365": 146,
+   "authors365": 23,
+   "burstShare": 1,
+   "tags": 15
+  },
+  "api": null
+ },
+ "anszom/rethink": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 330,
+   "first": "2023-11-19",
+   "last": "2026-11-21",
+   "daysSinceLast": 6,
+   "commits90": 142,
+   "commits365": 312,
+   "authors365": 66,
+   "burstShare": 0.23,
+   "tags": 5
+  },
+  "api": null
+ },
+ "antonic901/xbmc4xbox-redux": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 34366,
+   "first": "2003-08-03",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 40,
+   "commits365": 85,
+   "authors365": 5,
+   "burstShare": 0.41,
+   "tags": 3
+  },
+  "api": null
+ },
+ "anubhavmalhotra/r2d2-tv": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 29,
+   "first": "2026-10-21",
+   "last": "2026-11-23",
+   "daysSinceLast": 5,
+   "commits90": 29,
+   "commits365": 29,
+   "authors365": 2,
+   "burstShare": 0.9,
+   "tags": 0
+  },
+  "api": null
+ },
+ "AR-D-R/BYD-Multi-Patcher": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 29,
+   "first": "2026-08-16",
+   "last": "2026-10-26",
+   "daysSinceLast": 33,
+   "commits90": 14,
+   "commits365": 29,
+   "authors365": 3,
+   "burstShare": 0.76,
+   "tags": 7
+  },
+  "api": null
+ },
+ "argrento/huami-token": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 81,
+   "first": "2020-05-25",
+   "last": "2026-02-24",
+   "daysSinceLast": 276,
+   "commits90": 0,
+   "commits365": 13,
+   "authors365": 2,
+   "burstShare": 0.85,
+   "tags": 7
+  },
+  "api": null
+ },
+ "Arksine/moonraker": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2316,
+   "first": "2020-07-02",
+   "last": "2026-10-21",
+   "daysSinceLast": 37,
+   "commits90": 4,
+   "commits365": 60,
+   "authors365": 8,
+   "burstShare": 0.38,
+   "tags": 25
+  },
+  "api": null
+ },
+ "arpena/hpa4911": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 12,
+   "first": "2025-12-30",
+   "last": "2026-07-06",
+   "daysSinceLast": 144,
+   "commits90": 0,
+   "commits365": 12,
+   "authors365": 2,
+   "burstShare": 0.58,
+   "tags": 2
+  },
+  "api": null
+ },
+ "AsahiLinux/linux": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1488309,
+   "first": "2005-04-16",
+   "last": "2026-11-16",
+   "daysSinceLast": 11,
+   "commits90": 6706,
+   "commits365": 77719,
+   "authors365": 6345,
+   "burstShare": 0.15,
+   "tags": 1078
+  },
+  "api": null
+ },
+ "AsahiLinux/m1n1": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2832,
+   "first": "2021-01-14",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 176,
+   "commits365": 393,
+   "authors365": 27,
+   "burstShare": 0.26,
+   "tags": 63
+  },
+  "api": null
+ },
+ "asivery/netmd-exploits": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 168,
+   "first": "2022-06-21",
+   "last": "2026-01-04",
+   "daysSinceLast": 327,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 19
+  },
+  "api": null
+ },
+ "asivery/rm-appload": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 171,
+   "first": "2024-12-29",
+   "last": "2026-10-06",
+   "daysSinceLast": 52,
+   "commits90": 31,
+   "commits365": 89,
+   "authors365": 9,
+   "burstShare": 0.34,
+   "tags": 18
+  },
+  "api": null
+ },
+ "asivery/webminidisc": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 506,
+   "first": "2020-02-12",
+   "last": "2026-10-25",
+   "daysSinceLast": 33,
+   "commits90": 41,
+   "commits365": 74,
+   "authors365": 4,
+   "burstShare": 0.53,
+   "tags": 2
+  },
+  "api": null
+ },
+ "asivery/xovi": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 84,
+   "first": "2024-11-02",
+   "last": "2026-06-20",
+   "daysSinceLast": 160,
+   "commits90": 0,
+   "commits365": 9,
+   "authors365": 3,
+   "burstShare": 0.56,
+   "tags": 10
+  },
+  "api": null
+ },
+ "Asmir1975/homeconnect_local_hass-UI": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1215,
+   "first": "2025-03-02",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 387,
+   "commits365": 641,
+   "authors365": 29,
+   "burstShare": 0.28,
+   "tags": 38
+  },
+  "api": null
+ },
+ "AsteroidOS/asteroid": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 136,
+   "first": "2015-06-04",
+   "last": "2026-06-22",
+   "daysSinceLast": 158,
+   "commits90": 0,
+   "commits365": 3,
+   "authors365": 2,
+   "burstShare": 0.67,
+   "tags": 0
+  },
+  "api": null
+ },
+ "AsteroidOS/AsteroidOSSync": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1250,
+   "first": "2016-06-06",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 8,
+   "commits365": 27,
+   "authors365": 16,
+   "burstShare": 0.33,
+   "tags": 29
+  },
+  "api": null
+ },
+ "Atmosphere-NX/Atmosphere": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 4423,
+   "first": "2018-01-18",
+   "last": "2026-11-13",
+   "daysSinceLast": 14,
+   "commits90": 85,
+   "commits365": 180,
+   "authors365": 15,
+   "burstShare": 0.34,
+   "tags": 97
+  },
+  "api": null
+ },
+ "azw413/TernOS": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 111,
+   "first": "2026-01-22",
+   "last": "2026-03-19",
+   "daysSinceLast": 253,
+   "commits90": 0,
+   "commits365": 111,
+   "authors365": 2,
+   "burstShare": 0.63,
+   "tags": 5
+  },
+  "api": null
+ },
+ "BandarLabs/Cobalt": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2318,
+   "first": "2026-07-26",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 1994,
+   "commits365": 2318,
+   "authors365": 21,
+   "burstShare": 0.46,
+   "tags": 77
+  },
+  "api": null
+ },
+ "bassmaster187/TeslaLogger": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 6904,
+   "first": "2018-11-29",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 53,
+   "commits365": 429,
+   "authors365": 15,
+   "burstShare": 0.3,
+   "tags": 164
+  },
+  "api": null
+ },
+ "benny-sparra/fm1-dx7-patch-importer": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 815,
+   "first": "2026-07-18",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 750,
+   "commits365": 815,
+   "authors365": 6,
+   "burstShare": 0.5,
+   "tags": 0
+  },
+  "api": null
+ },
+ "bigbag/papyrix-reader": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 891,
+   "first": "2025-12-03",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 94,
+   "commits365": 891,
+   "authors365": 15,
+   "burstShare": 0.28,
+   "tags": 132
+  },
+  "api": null
+ },
+ "bitfocus/companion-module-behringer-x32": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 264,
+   "first": "2018-07-05",
+   "last": "2026-10-02",
+   "daysSinceLast": 56,
+   "commits90": 7,
+   "commits365": 48,
+   "authors365": 4,
+   "burstShare": 0.27,
+   "tags": 24
+  },
+  "api": null
+ },
+ "bkkbrls-del/midisc": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 26,
+   "first": "2026-09-10",
+   "last": "2026-10-16",
+   "daysSinceLast": 43,
+   "commits90": 26,
+   "commits365": 26,
+   "authors365": 3,
+   "burstShare": 0.96,
+   "tags": 1
+  },
+  "api": null
+ },
+ "blakeblackshear/frigate": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 6720,
+   "first": "2019-01-26",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 650,
+   "commits365": 1669,
+   "authors365": 109,
+   "burstShare": 0.19,
+   "tags": 166
+  },
+  "api": null
+ },
+ "bobaoapae/haval-app-tool-multimidia": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 647,
+   "first": "2025-07-31",
+   "last": "2026-10-06",
+   "daysSinceLast": 52,
+   "commits90": 110,
+   "commits365": 533,
+   "authors365": 8,
+   "burstShare": 0.31,
+   "tags": 100
+  },
+  "api": null
+ },
+ "bobbydigitales/move-anything": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 78,
+   "first": "2025-06-21",
+   "last": "2026-03-14",
+   "daysSinceLast": 258,
+   "commits90": 0,
+   "commits365": 6,
+   "authors365": 3,
+   "burstShare": 0.5,
+   "tags": 0
+  },
+  "api": null
+ },
+ "boonkerz/open3e-esp32": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 157,
+   "first": "2026-09-02",
+   "last": "2026-11-27",
+   "daysSinceLast": 1,
+   "commits90": 157,
+   "commits365": 157,
+   "authors365": 6,
+   "burstShare": 0.57,
+   "tags": 4
+  },
+  "api": null
+ },
+ "Bouni/BSH-Board": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 81,
+   "first": "2025-12-30",
+   "last": "2026-08-12",
+   "daysSinceLast": 107,
+   "commits90": 0,
+   "commits365": 81,
+   "authors365": 2,
+   "burstShare": 0.63,
+   "tags": 4
+  },
+  "api": null
+ },
+ "Bretteroo/Sonora": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 272,
+   "first": "2026-10-07",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 272,
+   "commits365": 272,
+   "authors365": 3,
+   "burstShare": 0.86,
+   "tags": 10
+  },
+  "api": null
+ },
+ "bruestel/bsh-dbus-adapter": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 30,
+   "first": "2026-08-29",
+   "last": "2026-10-22",
+   "daysSinceLast": 36,
+   "commits90": 25,
+   "commits365": 30,
+   "authors365": 2,
+   "burstShare": 0.83,
+   "tags": 9
+  },
+  "api": null
+ },
+ "bruestel/homeconnect-profile-downloader": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 32,
+   "first": "2024-12-23",
+   "last": "2026-11-20",
+   "daysSinceLast": 8,
+   "commits90": 2,
+   "commits365": 18,
+   "authors365": 3,
+   "burstShare": 0.44,
+   "tags": 10
+  },
+  "api": null
+ },
+ "bryantysinger/octa-bt-pt": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 4,
+   "first": "2026-08-22",
+   "last": "2026-08-23",
+   "daysSinceLast": 97,
+   "commits90": 0,
+   "commits365": 4,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "bullitt186/ha-stiebel-control": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 291,
+   "first": "2023-08-15",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 184,
+   "commits365": 274,
+   "authors365": 10,
+   "burstShare": 0.64,
+   "tags": 14
+  },
+  "api": null
+ },
+ "c3d/db48x": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 4225,
+   "first": "2018-07-03",
+   "last": "2026-10-20",
+   "daysSinceLast": 38,
+   "commits90": 376,
+   "commits365": 810,
+   "authors365": 18,
+   "burstShare": 0.43,
+   "tags": 97
+  },
+  "api": null
+ },
+ "canboat/canboat": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2085,
+   "first": "2012-04-03",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 265,
+   "commits365": 776,
+   "authors365": 21,
+   "burstShare": 0.29,
+   "tags": 63
+  },
+  "api": null
+ },
+ "candle-usb/candleLight_fw": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 796,
+   "first": "2016-04-08",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 10,
+   "commits365": 418,
+   "authors365": 12,
+   "burstShare": 0.4,
+   "tags": 3
+  },
+  "api": null
+ },
+ "cantools/cantools": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2185,
+   "first": "2015-04-26",
+   "last": "2026-11-20",
+   "daysSinceLast": 7,
+   "commits90": 140,
+   "commits365": 277,
+   "authors365": 36,
+   "burstShare": 0.31,
+   "tags": 270
+  },
+  "api": null
+ },
+ "carteakey/alvidaa": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 341,
+   "first": "2026-10-29",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 341,
+   "commits365": 341,
+   "authors365": 34,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "CauldronDevelopmentLLC/oh-brother": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 68,
+   "first": "2015-03-13",
+   "last": "2026-08-27",
+   "daysSinceLast": 92,
+   "commits90": 0,
+   "commits365": 8,
+   "authors365": 3,
+   "burstShare": 0.63,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Cd1s/EngineX-OS": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2002,
+   "first": "2026-11-01",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 2002,
+   "commits365": 2002,
+   "authors365": 11,
+   "burstShare": 1,
+   "tags": 14
+  },
+  "api": null
+ },
+ "cdump/radiacode": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 104,
+   "first": "2021-06-05",
+   "last": "2026-11-15",
+   "daysSinceLast": 12,
+   "commits90": 2,
+   "commits365": 19,
+   "authors365": 3,
+   "burstShare": 0.58,
+   "tags": 17
+  },
+  "api": null
+ },
+ "CE-Programming/toolchain": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3364,
+   "first": "2015-11-25",
+   "last": "2026-11-22",
+   "daysSinceLast": 5,
+   "commits90": 19,
+   "commits365": 306,
+   "authors365": 10,
+   "burstShare": 0.43,
+   "tags": 74
+  },
+  "api": null
+ },
+ "cedbossneo/Mowgli": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 474,
+   "first": "2022-05-21",
+   "last": "2026-06-15",
+   "daysSinceLast": 165,
+   "commits90": 0,
+   "commits365": 3,
+   "authors365": 3,
+   "burstShare": 0.67,
+   "tags": 0
+  },
+  "api": null
+ },
+ "charlesvestal/fm1-x0x": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 268,
+   "first": "2026-10-02",
+   "last": "2026-11-21",
+   "daysSinceLast": 6,
+   "commits90": 268,
+   "commits365": 268,
+   "authors365": 10,
+   "burstShare": 0.91,
+   "tags": 28
+  },
+  "api": null
+ },
+ "charlesvestal/schwung": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3326,
+   "first": "2025-06-21",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 543,
+   "commits365": 3249,
+   "authors365": 74,
+   "burstShare": 0.23,
+   "tags": 182
+  },
+  "api": null
+ },
+ "ChiaraCannolee/thermal-pocket-printer-basic": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 14,
+   "first": "2026-05-04",
+   "last": "2026-09-04",
+   "daysSinceLast": 84,
+   "commits90": 9,
+   "commits365": 14,
+   "authors365": 1,
+   "burstShare": 0.64,
+   "tags": 0
+  },
+  "api": null
+ },
+ "chris-hinds/sonos-controller": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "burst-then-stop",
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 36,
+   "first": "2026-03-22",
+   "last": "2026-04-19",
+   "daysSinceLast": 222,
+   "commits90": 0,
+   "commits365": 36,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 8
+  },
+  "api": null
+ },
+ "chris-mc1/homeconnect_local_hass": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 885,
+   "first": "2025-03-02",
+   "last": "2026-11-11",
+   "daysSinceLast": 16,
+   "commits90": 71,
+   "commits365": 311,
+   "authors365": 22,
+   "burstShare": 0.23,
+   "tags": 32
+  },
+  "api": null
+ },
+ "ChrisTitusTech/lg-debloat": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 15,
+   "first": "2026-11-17",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 15,
+   "commits365": 15,
+   "authors365": 3,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "christofmuc/KnobKraft-orm": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2907,
+   "first": "2019-12-02",
+   "last": "2026-11-17",
+   "daysSinceLast": 10,
+   "commits90": 126,
+   "commits365": 258,
+   "authors365": 6,
+   "burstShare": 0.46,
+   "tags": 112
+  },
+  "api": null
+ },
+ "chrkir/hcv": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 65,
+   "first": "2026-06-14",
+   "last": "2026-11-20",
+   "daysSinceLast": 7,
+   "commits90": 28,
+   "commits365": 65,
+   "authors365": 2,
+   "burstShare": 0.38,
+   "tags": 14
+  },
+  "api": null
+ },
+ "ClemensElflein/open_mower_ros": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1427,
+   "first": "2015-11-25",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 66,
+   "commits365": 244,
+   "authors365": 13,
+   "burstShare": 0.35,
+   "tags": 11
+  },
+  "api": null
+ },
+ "ClemensElflein/OpenMower": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "burst-then-stop"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 427,
+   "first": "2022-01-26",
+   "last": "2026-09-03",
+   "daysSinceLast": 85,
+   "commits90": 2,
+   "commits365": 68,
+   "authors365": 2,
+   "burstShare": 0.96,
+   "tags": 21
+  },
+  "api": null
+ },
+ "cmgrayb/hass-dyson": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 993,
+   "first": "2025-08-23",
+   "last": "2026-11-24",
+   "daysSinceLast": 4,
+   "commits90": 138,
+   "commits365": 598,
+   "authors365": 17,
+   "burstShare": 0.19,
+   "tags": 224
+  },
+  "api": null
+ },
+ "cobanov/tv": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 29,
+   "first": "2026-08-27",
+   "last": "2026-11-03",
+   "daysSinceLast": 25,
+   "commits90": 19,
+   "commits365": 29,
+   "authors365": 3,
+   "burstShare": 0.59,
+   "tags": 0
+  },
+  "api": null
+ },
+ "codykociemba/NoLongerEvil-Thermostat": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 135,
+   "first": "2025-11-10",
+   "last": "2026-09-22",
+   "daysSinceLast": 67,
+   "commits90": 4,
+   "commits365": 48,
+   "authors365": 8,
+   "burstShare": 0.54,
+   "tags": 2
+  },
+  "api": null
+ },
+ "collin80/ESP32RET": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 41,
+   "first": "2018-03-27",
+   "last": "2026-10-22",
+   "daysSinceLast": 36,
+   "commits90": 6,
+   "commits365": 8,
+   "authors365": 2,
+   "burstShare": 0.75,
+   "tags": 0
+  },
+  "api": null
+ },
+ "collin80/SavvyCAN": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1985,
+   "first": "2015-04-27",
+   "last": "2026-11-17",
+   "daysSinceLast": 11,
+   "commits90": 278,
+   "commits365": 424,
+   "authors365": 19,
+   "burstShare": 0.6,
+   "tags": 70
+  },
+  "api": null
+ },
+ "commaai/opendbc": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3118,
+   "first": "2017-05-31",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 237,
+   "commits365": 657,
+   "authors365": 81,
+   "burstShare": 0.18,
+   "tags": 4
+  },
+  "api": null
+ },
+ "commaai/openpilot": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 18092,
+   "first": "2016-11-30",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 462,
+   "commits365": 1851,
+   "authors365": 83,
+   "burstShare": 0.22,
+   "tags": 90
+  },
+  "api": null
+ },
+ "commaai/panda": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 3088,
+   "first": "2017-04-07",
+   "last": "2026-11-19",
+   "daysSinceLast": 9,
+   "commits90": 80,
+   "commits365": 142,
+   "authors365": 15,
+   "burstShare": 0.37,
+   "tags": 0
+  },
+  "api": null
+ },
+ "computerequipmentgroup/equip-1": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 86,
+   "first": "2026-07-03",
+   "last": "2026-09-26",
+   "daysSinceLast": 62,
+   "commits90": 6,
+   "commits365": 86,
+   "authors365": 3,
+   "burstShare": 0.6,
+   "tags": 2
+  },
+  "api": null
+ },
+ "coredevices/mobileapp": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2704,
+   "first": "2020-05-18",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 512,
+   "commits365": 1888,
+   "authors365": 54,
+   "burstShare": 0.16,
+   "tags": 183
+  },
+  "api": null
+ },
+ "coredevices/pebbleos": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 7345,
+   "first": "2025-01-27",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 3462,
+   "commits365": 5890,
+   "authors365": 94,
+   "burstShare": 0.33,
+   "tags": 266
+  },
+  "api": null
+ },
+ "cpypwn/mac2jb": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 130,
+   "first": "2026-10-22",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 130,
+   "commits365": 130,
+   "authors365": 5,
+   "burstShare": 0.98,
+   "tags": 20
+  },
+  "api": null
+ },
+ "CrealityOfficial/K1_Series_Klipper": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 4846,
+   "first": "2014-08-24",
+   "last": "2025-12-13",
+   "daysSinceLast": 350,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 3
+  },
+  "api": null
+ },
+ "crosspoint-reader/crosspoint-reader": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1654,
+   "first": "2025-12-03",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 441,
+   "commits365": 1654,
+   "authors365": 294,
+   "burstShare": 0.16,
+   "tags": 42
+  },
+  "api": null
+ },
+ "CSS-Electronics/can-bus-reverse-engineering-skills": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 10,
+   "first": "2026-06-22",
+   "last": "2026-11-13",
+   "daysSinceLast": 14,
+   "commits90": 6,
+   "commits365": 10,
+   "authors365": 2,
+   "burstShare": 0.4,
+   "tags": 0
+  },
+  "api": null
+ },
+ "cybercase/netmd-js": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 169,
+   "first": "2020-03-04",
+   "last": "2026-01-18",
+   "daysSinceLast": 313,
+   "commits90": 0,
+   "commits365": 4,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 16
+  },
+  "api": null
+ },
+ "czietz/fm1-firmware-patcher": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 6,
+   "first": "2026-09-27",
+   "last": "2026-10-28",
+   "daysSinceLast": 30,
+   "commits90": 6,
+   "commits365": 6,
+   "authors365": 1,
+   "burstShare": 0.83,
+   "tags": 0
+  },
+  "api": null
+ },
+ "czietz/fm1-read-voice": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 4,
+   "first": "2026-09-25",
+   "last": "2026-09-25",
+   "daysSinceLast": 63,
+   "commits90": 4,
+   "commits365": 4,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "dalathegreat/Battery-Emulator": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 7437,
+   "first": "2023-02-19",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 993,
+   "commits365": 3221,
+   "authors365": 90,
+   "burstShare": 0.22,
+   "tags": 135
+  },
+  "api": null
+ },
+ "dalathegreat/BYD-Battery-Emulator-For-Gen24": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 7437,
+   "first": "2023-02-19",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 993,
+   "commits365": 3221,
+   "authors365": 90,
+   "burstShare": 0.22,
+   "tags": 135
+  },
+  "api": null
+ },
+ "dalathegreat/Nissan-LEAF-Battery-Upgrade": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 63,
+   "first": "2023-04-05",
+   "last": "2026-10-21",
+   "daysSinceLast": 37,
+   "commits90": 2,
+   "commits365": 7,
+   "authors365": 2,
+   "burstShare": 0.71,
+   "tags": 7
+  },
+  "api": null
+ },
+ "dangerous/prophet-rev4-mods": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 110,
+   "first": "2026-10-06",
+   "last": "2026-10-09",
+   "daysSinceLast": 49,
+   "commits90": 110,
+   "commits365": 110,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "DangerousPrototypes/BusPirate5-firmware": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1636,
+   "first": "2023-09-21",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 64,
+   "commits365": 342,
+   "authors365": 11,
+   "burstShare": 0.64,
+   "tags": 10
+  },
+  "api": null
+ },
+ "danvratil/samsung-tv-adspoofer": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 30,
+   "first": "2026-11-04",
+   "last": "2026-11-11",
+   "daysSinceLast": 16,
+   "commits90": 30,
+   "commits365": 30,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Dasharo/coreboot": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 63820,
+   "first": "2003-04-15",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 382,
+   "commits365": 2338,
+   "authors365": 85,
+   "burstShare": 0.55,
+   "tags": 600
+  },
+  "api": null
+ },
+ "davidamomusic/fm-fam": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 389,
+   "first": "2026-10-16",
+   "last": "2026-11-14",
+   "daysSinceLast": 13,
+   "commits90": 389,
+   "commits365": 389,
+   "authors365": 9,
+   "burstShare": 1,
+   "tags": 11
+  },
+  "api": null
+ },
+ "davidferlay/octatrack-manager": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1058,
+   "first": "2025-11-04",
+   "last": "2026-11-16",
+   "daysSinceLast": 11,
+   "commits90": 137,
+   "commits365": 815,
+   "authors365": 3,
+   "burstShare": 0.19,
+   "tags": 125
+  },
+  "api": null
+ },
+ "dbrant/ftape": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 162,
+   "first": "2023-09-03",
+   "last": "2026-09-04",
+   "daysSinceLast": 84,
+   "commits90": 7,
+   "commits365": 33,
+   "authors365": 1,
+   "burstShare": 0.76,
+   "tags": 0
+  },
+  "api": null
+ },
+ "DeadActive/hortator": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 689,
+   "first": "2026-10-02",
+   "last": "2026-11-05",
+   "daysSinceLast": 22,
+   "commits90": 689,
+   "commits365": 689,
+   "authors365": 6,
+   "burstShare": 0.97,
+   "tags": 26
+  },
+  "api": null
+ },
+ "deborahgu/soundcork": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 333,
+   "first": "2025-10-28",
+   "last": "2026-10-22",
+   "daysSinceLast": 37,
+   "commits90": 4,
+   "commits365": 281,
+   "authors365": 11,
+   "burstShare": 0.27,
+   "tags": 1
+  },
+  "api": null
+ },
+ "DeebotUniverse/client.py": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1589,
+   "first": "2020-02-03",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 107,
+   "commits365": 385,
+   "authors365": 46,
+   "burstShare": 0.22,
+   "tags": 117
+  },
+  "api": null
+ },
+ "Deep-Symmetry/beat-link": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1058,
+   "first": "2016-05-05",
+   "last": "2026-10-27",
+   "daysSinceLast": 31,
+   "commits90": 7,
+   "commits365": 13,
+   "authors365": 2,
+   "burstShare": 0.54,
+   "tags": 38
+  },
+  "api": null
+ },
+ "Deep-Symmetry/beat-link-trigger": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 2323,
+   "first": "2016-05-13",
+   "last": "2026-11-02",
+   "daysSinceLast": 25,
+   "commits90": 8,
+   "commits365": 27,
+   "authors365": 1,
+   "burstShare": 0.37,
+   "tags": 38
+  },
+  "api": null
+ },
+ "Deep-Symmetry/crate-digger": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 316,
+   "first": "2018-11-06",
+   "last": "2026-09-11",
+   "daysSinceLast": 77,
+   "commits90": 2,
+   "commits365": 13,
+   "authors365": 3,
+   "burstShare": 0.46,
+   "tags": 10
+  },
+  "api": null
+ },
+ "dgreif/ring": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1088,
+   "first": "2018-11-01",
+   "last": "2026-11-12",
+   "daysSinceLast": 15,
+   "commits90": 50,
+   "commits365": 100,
+   "authors365": 4,
+   "burstShare": 0.35,
+   "tags": 361
+  },
+  "api": null
+ },
+ "dj0abr/bmw-mqtt-bridge": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 70,
+   "first": "2025-10-07",
+   "last": "2026-11-02",
+   "daysSinceLast": 25,
+   "commits90": 9,
+   "commits365": 10,
+   "authors365": 3,
+   "burstShare": 0.9,
+   "tags": 0
+  },
+  "api": null
+ },
+ "dobemad/MPK249": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 46,
+   "first": "2025-10-05",
+   "last": "2026-07-16",
+   "daysSinceLast": 134,
+   "commits90": 0,
+   "commits365": 21,
+   "authors365": 1,
+   "burstShare": 0.71,
+   "tags": 4
+  },
+  "api": null
+ },
+ "drpaneas/libgodc": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "burst-then-stop"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 36,
+   "first": "2025-12-23",
+   "last": "2026-04-10",
+   "daysSinceLast": 231,
+   "commits90": 0,
+   "commits365": 36,
+   "authors365": 2,
+   "burstShare": 0.94,
+   "tags": 2
+  },
+  "api": null
+ },
+ "drumkilla/elektron-model-tweaks": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 9,
+   "first": "2026-09-19",
+   "last": "2026-10-15",
+   "daysSinceLast": 43,
+   "commits90": 9,
+   "commits365": 9,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "dylanljones/pyrekordbox": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1040,
+   "first": "2022-04-10",
+   "last": "2026-11-13",
+   "daysSinceLast": 14,
+   "commits90": 63,
+   "commits365": 78,
+   "authors365": 13,
+   "burstShare": 0.72,
+   "tags": 31
+  },
+  "api": null
+ },
+ "echavet/MitsubishiCN105ESPHome": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 868,
+   "first": "2023-12-09",
+   "last": "2026-11-25",
+   "daysSinceLast": 3,
+   "commits90": 46,
+   "commits365": 281,
+   "authors365": 40,
+   "burstShare": 0.27,
+   "tags": 46
+  },
+  "api": null
+ },
+ "eigger/hass-niimbot": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 334,
+   "first": "2024-08-28",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 96,
+   "commits365": 205,
+   "authors365": 8,
+   "burstShare": 0.31,
+   "tags": 68
+  },
+  "api": null
+ },
+ "EleDes/RIGOL_DHO800-900_MHO900_Webcontrol": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 11,
+   "first": "2026-03-15",
+   "last": "2026-03-22",
+   "daysSinceLast": 251,
+   "commits90": 0,
+   "commits365": 11,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "elekloader/elekloader": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 320,
+   "first": "2026-09-26",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 320,
+   "commits365": 320,
+   "authors365": 12,
+   "burstShare": 0.66,
+   "tags": 27
+  },
+  "api": null
+ },
+ "Empi9245/Sidee": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 52,
+   "first": "2026-10-06",
+   "last": "2026-11-13",
+   "daysSinceLast": 14,
+   "commits90": 52,
+   "commits365": 52,
+   "authors365": 4,
+   "burstShare": 0.73,
+   "tags": 7
+  },
+  "api": null
+ },
+ "emuyia/ems-monomachine-firmware": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 28,
+   "first": "2026-05-10",
+   "last": "2026-11-09",
+   "daysSinceLast": 18,
+   "commits90": 9,
+   "commits365": 28,
+   "authors365": 2,
+   "burstShare": 0.36,
+   "tags": 10
+  },
+  "api": null
+ },
+ "erica-synths/lxr-desktop-app": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 11,
+   "first": "2026-10-20",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 11,
+   "commits365": 11,
+   "authors365": 3,
+   "burstShare": 0.55,
+   "tags": 0
+  },
+  "api": null
+ },
+ "evanpurkhiser/prolink-connect": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 432,
+   "first": "2020-04-04",
+   "last": "2026-11-11",
+   "daysSinceLast": 17,
+   "commits90": 6,
+   "commits365": 54,
+   "authors365": 1,
+   "burstShare": 0.56,
+   "tags": 51
+  },
+  "api": null
+ },
+ "evcc-io/evcc": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 10569,
+   "first": "2020-03-06",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 984,
+   "commits365": 3058,
+   "authors365": 304,
+   "burstShare": 0.13,
+   "tags": 376
+  },
+  "api": null
+ },
+ "fabienmillet/WiiFin": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 208,
+   "first": "2025-05-22",
+   "last": "2026-11-21",
+   "daysSinceLast": 6,
+   "commits90": 150,
+   "commits365": 195,
+   "authors365": 4,
+   "burstShare": 0.65,
+   "tags": 7
+  },
+  "api": null
+ },
+ "facebook/meta-wearables-dat-android": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 12,
+   "first": "2025-12-04",
+   "last": "2026-11-20",
+   "daysSinceLast": 7,
+   "commits90": 4,
+   "commits365": 12,
+   "authors365": 1,
+   "burstShare": 0.25,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Fardin7798/Spider-Tv-Launcher": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 50,
+   "first": "2026-11-01",
+   "last": "2026-11-11",
+   "daysSinceLast": 16,
+   "commits90": 50,
+   "commits365": 50,
+   "authors365": 3,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "flashrom/flashrom": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 4309,
+   "first": "2002-01-29",
+   "last": "2026-11-23",
+   "daysSinceLast": 5,
+   "commits90": 140,
+   "commits365": 298,
+   "authors365": 44,
+   "burstShare": 0.27,
+   "tags": 53
+  },
+  "api": null
+ },
+ "flipperdevices/flipperzero-firmware": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2811,
+   "first": "2020-07-31",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 28,
+   "commits365": 76,
+   "authors365": 42,
+   "burstShare": 0.54,
+   "tags": 306
+  },
+  "api": null
+ },
+ "fluidd-core/fluidd": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2884,
+   "first": "2020-09-15",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 109,
+   "commits365": 387,
+   "authors365": 19,
+   "burstShare": 0.19,
+   "tags": 129
+  },
+  "api": null
+ },
+ "Free-Ink/freeink-sdk": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 998,
+   "first": "2026-06-02",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 516,
+   "commits365": 998,
+   "authors365": 58,
+   "burstShare": 0.23,
+   "tags": 0
+  },
+  "api": null
+ },
+ "freelender/nam-to-zoom": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 33,
+   "first": "2026-09-29",
+   "last": "2026-11-09",
+   "daysSinceLast": 18,
+   "commits90": 33,
+   "commits365": 33,
+   "authors365": 2,
+   "burstShare": 0.91,
+   "tags": 11
+  },
+  "api": null
+ },
+ "FULU-Foundation/OrcaSlicer-bambulab": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2,
+   "first": "2026-05-11",
+   "last": "2026-05-12",
+   "daysSinceLast": 199,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "gary909/JT4000M-MIDI-EDITOR": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 93,
+   "first": "2025-12-02",
+   "last": "2026-06-05",
+   "daysSinceLast": 175,
+   "commits90": 0,
+   "commits365": 93,
+   "authors365": 1,
+   "burstShare": 0.49,
+   "tags": 0
+  },
+  "api": null
+ },
+ "GaryOderNichts/evWii": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 14,
+   "first": "2023-03-25",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 5,
+   "commits365": 8,
+   "authors365": 3,
+   "burstShare": 0.5,
+   "tags": 5
+  },
+  "api": null
+ },
+ "GaryOderNichts/OpenDMCUFirm": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 19,
+   "first": "2025-09-29",
+   "last": "2026-11-15",
+   "daysSinceLast": 12,
+   "commits90": 9,
+   "commits365": 13,
+   "authors365": 2,
+   "burstShare": 0.69,
+   "tags": 1
+  },
+  "api": null
+ },
+ "Gathin23/cleanyourtv": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 7293,
+   "first": "2026-10-17",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 7293,
+   "commits365": 7293,
+   "authors365": 1314,
+   "burstShare": 0.9,
+   "tags": 14
+  },
+  "api": null
+ },
+ "geappliances/home-assistant-adapter": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 24,
+   "first": "2024-10-29",
+   "last": "2026-06-16",
+   "daysSinceLast": 164,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 2,
+   "burstShare": 0.5,
+   "tags": 0
+  },
+  "api": null
+ },
+ "gekkekoe/esphome-ecodan-hp": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1438,
+   "first": "2024-04-28",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 140,
+   "commits365": 642,
+   "authors365": 7,
+   "burstShare": 0.18,
+   "tags": 483
+  },
+  "api": null
+ },
+ "gesellix/Bose-SoundTouch": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1641,
+   "first": "2026-01-08",
+   "last": "2026-11-22",
+   "daysSinceLast": 5,
+   "commits90": 480,
+   "commits365": 1641,
+   "authors365": 15,
+   "burstShare": 0.31,
+   "tags": 191
+  },
+  "api": null
+ },
+ "GlasgowEmbedded/glasgow": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 3151,
+   "first": "2018-01-20",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 125,
+   "commits365": 416,
+   "authors365": 23,
+   "burstShare": 0.27,
+   "tags": 0
+  },
+  "api": null
+ },
+ "gligli/p600fw": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 585,
+   "first": "2013-02-09",
+   "last": "2026-04-13",
+   "daysSinceLast": 228,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "gonzalop/bambulan": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 165,
+   "first": "2025-12-14",
+   "last": "2026-11-21",
+   "daysSinceLast": 6,
+   "commits90": 33,
+   "commits365": 165,
+   "authors365": 1,
+   "burstShare": 0.39,
+   "tags": 14
+  },
+  "api": null
+ },
+ "grandsummoner/fm-1-helper": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 29,
+   "first": "2026-07-04",
+   "last": "2026-07-08",
+   "daysSinceLast": 142,
+   "commits90": 0,
+   "commits365": 29,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "greghesp/ha-bambulab": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1565,
+   "first": "2023-01-13",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 181,
+   "commits365": 327,
+   "authors365": 74,
+   "burstShare": 0.48,
+   "tags": 587
+  },
+  "api": null
+ },
+ "gregtwallace/brother-cert": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 34,
+   "first": "2024-02-08",
+   "last": "2026-06-07",
+   "daysSinceLast": 173,
+   "commits90": 0,
+   "commits365": 11,
+   "authors365": 1,
+   "burstShare": 0.91,
+   "tags": 5
+  },
+  "api": null
+ },
+ "grimdoomer/Xbox360BadUpdate": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 22,
+   "first": "2025-02-23",
+   "last": "2026-08-05",
+   "daysSinceLast": 114,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "GRiMMBIENT/grimm": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 104,
+   "first": "2026-10-17",
+   "last": "2026-11-03",
+   "daysSinceLast": 24,
+   "commits90": 104,
+   "commits365": 104,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "gvigroux/hon": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 362,
+   "first": "2022-06-22",
+   "last": "2026-11-12",
+   "daysSinceLast": 16,
+   "commits90": 41,
+   "commits365": 100,
+   "authors365": 31,
+   "burstShare": 0.32,
+   "tags": 57
+  },
+  "api": null
+ },
+ "h0m3us3r/w1700k-sdr": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 146,
+   "first": "2026-10-11",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 146,
+   "commits365": 146,
+   "authors365": 4,
+   "burstShare": 0.94,
+   "tags": 0
+  },
+  "api": null
+ },
+ "hardbyte/python-can": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3054,
+   "first": "2009-11-05",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 41,
+   "commits365": 64,
+   "authors365": 27,
+   "burstShare": 0.64,
+   "tags": 88
+  },
+  "api": null
+ },
+ "hcpy2-0/hcpy": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 417,
+   "first": "2022-01-30",
+   "last": "2026-10-01",
+   "daysSinceLast": 57,
+   "commits90": 2,
+   "commits365": 58,
+   "authors365": 7,
+   "burstShare": 0.43,
+   "tags": 28
+  },
+  "api": null
+ },
+ "hj-oja/vdcf": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 5,
+   "first": "2026-08-10",
+   "last": "2026-11-03",
+   "daysSinceLast": 25,
+   "commits90": 4,
+   "commits365": 5,
+   "authors365": 1,
+   "burstShare": 0.6,
+   "tags": 0
+  },
+  "api": null
+ },
+ "hn/bsh-home-appliances": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 199,
+   "first": "2024-01-13",
+   "last": "2026-11-20",
+   "daysSinceLast": 7,
+   "commits90": 22,
+   "commits365": 104,
+   "authors365": 24,
+   "burstShare": 0.34,
+   "tags": 8
+  },
+  "api": null
+ },
+ "HoerTech-gGmbH/openMHA": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "burst-then-stop"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 1805,
+   "first": "2017-02-01",
+   "last": "2026-08-05",
+   "daysSinceLast": 115,
+   "commits90": 0,
+   "commits365": 45,
+   "authors365": 5,
+   "burstShare": 0.87,
+   "tags": 30
+  },
+  "api": null
+ },
+ "Holzhaus/rekordcrate": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 731,
+   "first": "2022-02-02",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 32,
+   "commits365": 175,
+   "authors365": 14,
+   "burstShare": 0.27,
+   "tags": 4
+  },
+  "api": null
+ },
+ "hugelton/felucca-bsp": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 180,
+   "first": "2026-10-09",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 180,
+   "commits365": 180,
+   "authors365": 11,
+   "burstShare": 0.73,
+   "tags": 0
+  },
+  "api": null
+ },
+ "hugobatista/lg-tv-ad-block": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 8,
+   "first": "2026-01-03",
+   "last": "2026-09-08",
+   "daysSinceLast": 80,
+   "commits90": 1,
+   "commits365": 8,
+   "authors365": 2,
+   "burstShare": 0.63,
+   "tags": 0
+  },
+  "api": null
+ },
+ "humblemuzzu/dumbtv": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 475,
+   "first": "2026-10-18",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 475,
+   "commits365": 475,
+   "authors365": 106,
+   "burstShare": 0.89,
+   "tags": 13
+  },
+  "api": null
+ },
+ "hunterirving/pico-crossing": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 13,
+   "first": "2025-06-09",
+   "last": "2026-04-02",
+   "daysSinceLast": 240,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Hypfer/Valetudo": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2620,
+   "first": "2018-07-12",
+   "last": "2026-11-21",
+   "daysSinceLast": 6,
+   "commits90": 36,
+   "commits365": 232,
+   "authors365": 2,
+   "burstShare": 0.33,
+   "tags": 81
+  },
+  "api": null
+ },
+ "Hypfer/valetudo-companion": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 58,
+   "first": "2021-09-22",
+   "last": "2026-08-09",
+   "daysSinceLast": 110,
+   "commits90": 0,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 16
+  },
+  "api": null
+ },
+ "Hypfer/valetudo-crl200s-root": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 57,
+   "first": "2020-04-05",
+   "last": "2026-03-28",
+   "daysSinceLast": 245,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Hypfer/valetudo-helper-felroot": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3,
+   "first": "2026-07-06",
+   "last": "2026-11-06",
+   "daysSinceLast": 21,
+   "commits90": 2,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 0.67,
+   "tags": 3
+  },
+  "api": null
+ },
+ "ID-VerNe/dilink-auto-android": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 778,
+   "first": "2026-04-25",
+   "last": "2026-11-21",
+   "daysSinceLast": 7,
+   "commits90": 289,
+   "commits365": 778,
+   "authors365": 8,
+   "burstShare": 0.63,
+   "tags": 78
+  },
+  "api": null
+ },
+ "idisposable/docker-wyze-bridge": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 802,
+   "first": "2021-06-26",
+   "last": "2026-11-02",
+   "daysSinceLast": 25,
+   "commits90": 40,
+   "commits365": 106,
+   "authors365": 5,
+   "burstShare": 0.38,
+   "tags": 68
+  },
+  "api": null
+ },
+ "ilyakurdyukov/smartlink_flash": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 21,
+   "first": "2025-04-02",
+   "last": "2026-11-17",
+   "daysSinceLast": 11,
+   "commits90": 2,
+   "commits365": 9,
+   "authors365": 2,
+   "burstShare": 0.78,
+   "tags": 0
+  },
+  "api": null
+ },
+ "imaznation/lametric-recovery": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 20,
+   "first": "2026-03-24",
+   "last": "2026-03-25",
+   "daysSinceLast": 248,
+   "commits90": 0,
+   "commits365": 20,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 7
+  },
+  "api": null
+ },
+ "InfiniTimeOrg/InfiniTime": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2402,
+   "first": "2019-11-17",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 19,
+   "commits365": 48,
+   "authors365": 17,
+   "burstShare": 0.38,
+   "tags": 53
+  },
+  "api": null
+ },
+ "inmusic-software/mpc-plugin-builder-sdk": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 47,
+   "first": "2026-10-24",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 47,
+   "commits365": 47,
+   "authors365": 2,
+   "burstShare": 0.96,
+   "tags": 0
+  },
+  "api": null
+ },
+ "isod89/sloop-fm1": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 28,
+   "first": "2026-10-04",
+   "last": "2026-11-04",
+   "daysSinceLast": 24,
+   "commits90": 28,
+   "commits365": 28,
+   "authors365": 3,
+   "burstShare": 0.96,
+   "tags": 16
+  },
+  "api": null
+ },
+ "ItsRiprod/DeskThing": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 429,
+   "first": "2024-05-29",
+   "last": "2026-08-04",
+   "daysSinceLast": 115,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 41
+  },
+  "api": null
+ },
+ "izivkov/CasioGShockSmartSync": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1554,
+   "first": "2022-03-30",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 244,
+   "commits365": 541,
+   "authors365": 8,
+   "burstShare": 0.25,
+   "tags": 285
+  },
+  "api": null
+ },
+ "izivkov/GShockAPI": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 397,
+   "first": "2023-02-13",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 49,
+   "commits365": 127,
+   "authors365": 4,
+   "burstShare": 0.29,
+   "tags": 158
+  },
+  "api": null
+ },
+ "j-kaltes/Juggluco": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 446,
+   "first": "2023-01-29",
+   "last": "2026-11-15",
+   "daysSinceLast": 12,
+   "commits90": 22,
+   "commits365": 60,
+   "authors365": 1,
+   "burstShare": 0.27,
+   "tags": 2
+  },
+  "api": null
+ },
+ "j3threejay/blackbox-mod": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 19,
+   "first": "2026-10-03",
+   "last": "2026-10-30",
+   "daysSinceLast": 28,
+   "commits90": 19,
+   "commits365": 19,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "jakehandy/h1": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 173,
+   "first": "2026-11-18",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 173,
+   "commits365": 173,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 8
+  },
+  "api": null
+ },
+ "jasonacox/tinytuya": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1287,
+   "first": "2020-09-04",
+   "last": "2026-11-12",
+   "daysSinceLast": 16,
+   "commits90": 129,
+   "commits365": 254,
+   "authors365": 20,
+   "burstShare": 0.48,
+   "tags": 77
+  },
+  "api": null
+ },
+ "jbeghtol/openmoxie": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 79,
+   "first": "2024-11-18",
+   "last": "2026-10-26",
+   "daysSinceLast": 33,
+   "commits90": 3,
+   "commits365": 4,
+   "authors365": 2,
+   "burstShare": 0.75,
+   "tags": 7
+  },
+  "api": null
+ },
+ "jbschooley/Virtual-FM-1": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 384,
+   "first": "2026-09-29",
+   "last": "2026-10-16",
+   "daysSinceLast": 42,
+   "commits90": 384,
+   "commits365": 384,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 14
+  },
+  "api": null
+ },
+ "jeremywillans/ha-rest980-roomba": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 144,
+   "first": "2020-01-21",
+   "last": "2025-12-17",
+   "daysSinceLast": 346,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 13
+  },
+  "api": null
+ },
+ "jetkvm/kvm": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 754,
+   "first": "2024-12-29",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 144,
+   "commits365": 354,
+   "authors365": 41,
+   "burstShare": 0.31,
+   "tags": 66
+  },
+  "api": null
+ },
+ "jjohnsen/esphome-altherma": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 139,
+   "first": "2026-01-04",
+   "last": "2026-11-08",
+   "daysSinceLast": 19,
+   "commits90": 56,
+   "commits365": 139,
+   "authors365": 11,
+   "burstShare": 0.32,
+   "tags": 24
+  },
+  "api": null
+ },
+ "jkaberg/hass-byd-vehicle": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 291,
+   "first": "2026-02-11",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 79,
+   "commits365": 291,
+   "authors365": 30,
+   "burstShare": 0.58,
+   "tags": 103
+  },
+  "api": null
+ },
+ "jkaberg/pyBYD": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 216,
+   "first": "2026-02-11",
+   "last": "2026-11-22",
+   "daysSinceLast": 5,
+   "commits90": 49,
+   "commits365": 216,
+   "authors365": 19,
+   "burstShare": 0.41,
+   "tags": 88
+  },
+  "api": null
+ },
+ "jmamma/MCL": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 6282,
+   "first": "2017-06-12",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 309,
+   "commits365": 1673,
+   "authors365": 1,
+   "burstShare": 0.58,
+   "tags": 41
+  },
+  "api": null
+ },
+ "jmamma/MDX": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 8,
+   "first": "2026-09-24",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 8,
+   "commits365": 8,
+   "authors365": 1,
+   "burstShare": 0.63,
+   "tags": 0
+  },
+  "api": null
+ },
+ "joeycastillo/second-movement": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 2052,
+   "first": "2021-04-10",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 88,
+   "commits365": 251,
+   "authors365": 27,
+   "burstShare": 0.32,
+   "tags": 0
+  },
+  "api": null
+ },
+ "joeycastillo/Sensor-Watch": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1244,
+   "first": "2021-04-10",
+   "last": "2026-10-18",
+   "daysSinceLast": 40,
+   "commits90": 8,
+   "commits365": 10,
+   "authors365": 3,
+   "burstShare": 0.8,
+   "tags": 1
+  },
+  "api": null
+ },
+ "JoeyEamigh/flashthing": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 62,
+   "first": "2025-03-04",
+   "last": "2026-08-14",
+   "daysSinceLast": 106,
+   "commits90": 0,
+   "commits365": 35,
+   "authors365": 2,
+   "burstShare": 0.74,
+   "tags": 13
+  },
+  "api": null
+ },
+ "JohanDegraeve/xdripswift": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3015,
+   "first": "2018-12-02",
+   "last": "2026-11-11",
+   "daysSinceLast": 16,
+   "commits90": 130,
+   "commits365": 549,
+   "authors365": 4,
+   "burstShare": 0.47,
+   "tags": 181
+  },
+  "api": null
+ },
+ "john30/ebusd": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2926,
+   "first": "2013-11-14",
+   "last": "2026-03-29",
+   "daysSinceLast": 243,
+   "commits90": 0,
+   "commits365": 14,
+   "authors365": 2,
+   "burstShare": 0.64,
+   "tags": 36
+  },
+  "api": null
+ },
+ "johnnyh1975/ha_roomba_plus": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 923,
+   "first": "2026-05-17",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 374,
+   "commits365": 923,
+   "authors365": 9,
+   "burstShare": 0.24,
+   "tags": 235
+  },
+  "api": null
+ },
+ "johnnyh1975/roombapy-prime": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 256,
+   "first": "2026-07-12",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 45,
+   "commits365": 256,
+   "authors365": 2,
+   "burstShare": 0.59,
+   "tags": 90
+  },
+  "api": null
+ },
+ "Jon-Vii/marigold-os": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 512,
+   "first": "2026-05-19",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 164,
+   "commits365": 512,
+   "authors365": 5,
+   "burstShare": 0.52,
+   "tags": 19
+  },
+  "api": null
+ },
+ "juanjiant-bit/JIANT": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1483,
+   "first": "2026-10-02",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 1483,
+   "commits365": 1483,
+   "authors365": 5,
+   "burstShare": 0.64,
+   "tags": 3
+  },
+  "api": null
+ },
+ "juergenH87/python-can-j1939": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 261,
+   "first": "2021-01-06",
+   "last": "2026-02-04",
+   "daysSinceLast": 296,
+   "commits90": 0,
+   "commits365": 15,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 21
+  },
+  "api": null
+ },
+ "julius-d/ueberboese-api": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 344,
+   "first": "2025-11-02",
+   "last": "2026-07-05",
+   "daysSinceLast": 145,
+   "commits90": 0,
+   "commits365": 283,
+   "authors365": 6,
+   "burstShare": 0.36,
+   "tags": 257
+  },
+  "api": null
+ },
+ "julius-d/ueberboese-app": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 281,
+   "first": "2025-12-21",
+   "last": "2026-11-22",
+   "daysSinceLast": 5,
+   "commits90": 19,
+   "commits365": 281,
+   "authors365": 2,
+   "burstShare": 0.47,
+   "tags": 44
+  },
+  "api": null
+ },
+ "JurajNyiri/HomeAssistant-Tapo-Control": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1386,
+   "first": "2020-10-01",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 122,
+   "commits365": 318,
+   "authors365": 18,
+   "burstShare": 0.22,
+   "tags": 283
+  },
+  "api": null
+ },
+ "kavishdevar/librepods": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 676,
+   "first": "2024-09-26",
+   "last": "2026-10-16",
+   "daysSinceLast": 42,
+   "commits90": 33,
+   "commits365": 175,
+   "authors365": 21,
+   "burstShare": 0.51,
+   "tags": 45
+  },
+  "api": null
+ },
+ "keremimo/melodee": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 746,
+   "first": "2026-10-02",
+   "last": "2026-11-02",
+   "daysSinceLast": 25,
+   "commits90": 746,
+   "commits365": 746,
+   "authors365": 13,
+   "burstShare": 0.97,
+   "tags": 46
+  },
+  "api": null
+ },
+ "keremimo/melodee-sample": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 788,
+   "first": "2026-11-09",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 788,
+   "commits365": 788,
+   "authors365": 3,
+   "burstShare": 1,
+   "tags": 27
+  },
+  "api": null
+ },
+ "KevinOBytes/remoteku": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 110,
+   "first": "2025-12-20",
+   "last": "2026-11-19",
+   "daysSinceLast": 8,
+   "commits90": 15,
+   "commits365": 110,
+   "authors365": 1,
+   "burstShare": 0.53,
+   "tags": 5
+  },
+  "api": null
+ },
+ "Keychron/zgm": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 26,
+   "first": "2026-04-05",
+   "last": "2026-04-13",
+   "daysSinceLast": 228,
+   "commits90": 0,
+   "commits365": 26,
+   "authors365": 3,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "KindleModding/AdBreak": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 13,
+   "first": "2025-09-29",
+   "last": "2026-08-10",
+   "daysSinceLast": 109,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 3
+  },
+  "api": null
+ },
+ "KindleModding/Hotfix": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 166,
+   "first": "2024-12-24",
+   "last": "2026-07-01",
+   "daysSinceLast": 149,
+   "commits90": 0,
+   "commits365": 20,
+   "authors365": 2,
+   "burstShare": 0.55,
+   "tags": 41
+  },
+  "api": null
+ },
+ "KindleModding/repo": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 50,
+   "first": "2026-06-20",
+   "last": "2026-11-16",
+   "daysSinceLast": 11,
+   "commits90": 7,
+   "commits365": 50,
+   "authors365": 4,
+   "burstShare": 0.52,
+   "tags": 0
+  },
+  "api": null
+ },
+ "KindleModding/Shadow": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 10,
+   "first": "2026-10-22",
+   "last": "2026-11-07",
+   "daysSinceLast": 21,
+   "commits90": 10,
+   "commits365": 10,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "KindleModding/SpiderCat": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 6,
+   "first": "2026-10-02",
+   "last": "2026-10-08",
+   "daysSinceLast": 51,
+   "commits90": 6,
+   "commits365": 6,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "KindleModding/WinterBreak": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 104,
+   "first": "2023-10-29",
+   "last": "2026-06-28",
+   "daysSinceLast": 153,
+   "commits90": 0,
+   "commits365": 11,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 11
+  },
+  "api": null
+ },
+ "KindleModding/Winterbreak2": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 9,
+   "first": "2025-08-06",
+   "last": "2026-08-22",
+   "daysSinceLast": 97,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "kinsamanka/OpenStick-Builder": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 19,
+   "first": "2024-09-16",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 3,
+   "commits365": 5,
+   "authors365": 2,
+   "burstShare": 0.6,
+   "tags": 1
+  },
+  "api": null
+ },
+ "kiu/BaSHi": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 17,
+   "first": "2025-12-30",
+   "last": "2026-02-20",
+   "daysSinceLast": 280,
+   "commits90": 0,
+   "commits365": 17,
+   "authors365": 1,
+   "burstShare": 0.65,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Klangfeld-Labs/DOOM-OS": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 15,
+   "first": "2026-09-29",
+   "last": "2026-11-13",
+   "daysSinceLast": 14,
+   "commits90": 15,
+   "commits365": 15,
+   "authors365": 1,
+   "burstShare": 0.67,
+   "tags": 8
+  },
+  "api": null
+ },
+ "Klipper3d/klipper": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 6431,
+   "first": "2014-08-24",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 86,
+   "commits365": 420,
+   "authors365": 39,
+   "burstShare": 0.19,
+   "tags": 15
+  },
+  "api": null
+ },
+ "Knight1/vanmoof-bms": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 112,
+   "first": "2024-08-06",
+   "last": "2026-10-20",
+   "daysSinceLast": 38,
+   "commits90": 4,
+   "commits365": 83,
+   "authors365": 3,
+   "burstShare": 0.8,
+   "tags": 0
+  },
+  "api": null
+ },
+ "koalazak/dorita980": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 104,
+   "first": "2016-06-12",
+   "last": "2026-02-27",
+   "daysSinceLast": 273,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "koreader/koreader": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 12305,
+   "first": "2011-11-14",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 259,
+   "commits365": 818,
+   "authors365": 133,
+   "burstShare": 0.14,
+   "tags": 271
+  },
+  "api": null
+ },
+ "korginc/logue-sdk": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 303,
+   "first": "2018-04-20",
+   "last": "2026-10-20",
+   "daysSinceLast": 39,
+   "commits90": 4,
+   "commits365": 47,
+   "authors365": 13,
+   "burstShare": 0.3,
+   "tags": 1
+  },
+  "api": null
+ },
+ "Kuberwastaken/hp-laser-1008a-macos": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 18,
+   "first": "2026-08-17",
+   "last": "2026-10-04",
+   "daysSinceLast": 54,
+   "commits90": 2,
+   "commits365": 18,
+   "authors365": 1,
+   "burstShare": 0.89,
+   "tags": 1
+  },
+  "api": null
+ },
+ "kunalkhosla/ecoplug-homeassistant": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 15,
+   "first": "2026-04-20",
+   "last": "2026-04-20",
+   "daysSinceLast": 221,
+   "commits90": 0,
+   "commits365": 15,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 3
+  },
+  "api": null
+ },
+ "kurogedelic/FM-1-transporter": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 29,
+   "first": "2026-09-30",
+   "last": "2026-11-04",
+   "daysSinceLast": 23,
+   "commits90": 29,
+   "commits365": 29,
+   "authors365": 3,
+   "burstShare": 0.97,
+   "tags": 1
+  },
+  "api": null
+ },
+ "labelle-org/labelle": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 782,
+   "first": "2014-06-17",
+   "last": "2026-10-16",
+   "daysSinceLast": 43,
+   "commits90": 1,
+   "commits365": 34,
+   "authors365": 5,
+   "burstShare": 0.74,
+   "tags": 31
+  },
+  "api": null
+ },
+ "leftouterjoins/EpilogDriver": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 55,
+   "first": "2025-12-20",
+   "last": "2026-07-31",
+   "daysSinceLast": 119,
+   "commits90": 0,
+   "commits365": 55,
+   "authors365": 1,
+   "burstShare": 0.76,
+   "tags": 20
+  },
+  "api": null
+ },
+ "Leggin/dirigera": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 250,
+   "first": "2023-02-18",
+   "last": "2026-11-08",
+   "daysSinceLast": 19,
+   "commits90": 20,
+   "commits365": 28,
+   "authors365": 4,
+   "burstShare": 0.71,
+   "tags": 55
+  },
+  "api": null
+ },
+ "lemonjesus/iPod-n3g-16gb": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 3,
+   "first": "2026-09-07",
+   "last": "2026-09-10",
+   "daysSinceLast": 78,
+   "commits90": 3,
+   "commits365": 3,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "LiamSnow/opensleep": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 59,
+   "first": "2025-06-04",
+   "last": "2026-03-28",
+   "daysSinceLast": 244,
+   "commits90": 0,
+   "commits365": 4,
+   "authors365": 1,
+   "burstShare": 0.75,
+   "tags": 1
+  },
+  "api": null
+ },
+ "LineageOS/android": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1350,
+   "first": "2011-09-16",
+   "last": "2026-11-14",
+   "daysSinceLast": 13,
+   "commits90": 15,
+   "commits365": 58,
+   "authors365": 13,
+   "burstShare": 0.29,
+   "tags": 35
+  },
+  "api": null
+ },
+ "linux-can/can-utils": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1304,
+   "first": "2006-04-24",
+   "last": "2026-10-14",
+   "daysSinceLast": 44,
+   "commits90": 22,
+   "commits365": 51,
+   "authors365": 6,
+   "burstShare": 0.43,
+   "tags": 9
+  },
+  "api": null
+ },
+ "loopandlearn/LoopFollow": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1878,
+   "first": "2020-06-01",
+   "last": "2026-11-02",
+   "daysSinceLast": 25,
+   "commits90": 103,
+   "commits365": 455,
+   "authors365": 18,
+   "burstShare": 0.22,
+   "tags": 52
+  },
+  "api": null
+ },
+ "loopj/wavephoenix": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 45,
+   "first": "2025-04-25",
+   "last": "2026-03-24",
+   "daysSinceLast": 248,
+   "commits90": 0,
+   "commits365": 22,
+   "authors365": 1,
+   "burstShare": 0.95,
+   "tags": 5
+  },
+  "api": null
+ },
+ "luckfox-eng29/kvm": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 270,
+   "first": "2024-12-29",
+   "last": "2026-05-16",
+   "daysSinceLast": 195,
+   "commits90": 0,
+   "commits365": 27,
+   "authors365": 2,
+   "burstShare": 0.89,
+   "tags": 1
+  },
+  "api": null
+ },
+ "m-dwyer/digikit": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 5564,
+   "first": "2026-09-07",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 5564,
+   "commits365": 5564,
+   "authors365": 8,
+   "burstShare": 0.74,
+   "tags": 0
+  },
+  "api": null
+ },
+ "m-vave/fm1_open": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 8,
+   "first": "2026-10-16",
+   "last": "2026-10-21",
+   "daysSinceLast": 38,
+   "commits90": 8,
+   "commits365": 8,
+   "authors365": 3,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "m45k/open500": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 32,
+   "first": "2026-09-24",
+   "last": "2026-11-13",
+   "daysSinceLast": 14,
+   "commits90": 32,
+   "commits365": 32,
+   "authors365": 1,
+   "burstShare": 0.81,
+   "tags": 0
+  },
+  "api": null
+ },
+ "mainsail-crew/mainsail": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2849,
+   "first": "2020-02-16",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 51,
+   "commits365": 316,
+   "authors365": 29,
+   "burstShare": 0.23,
+   "tags": 96
+  },
+  "api": null
+ },
+ "make-all/tuya-local": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 8393,
+   "first": "2018-07-15",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 352,
+   "commits365": 2186,
+   "authors365": 373,
+   "burstShare": 0.13,
+   "tags": 244
+  },
+  "api": null
+ },
+ "Malvineous/behringerctl": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 54,
+   "first": "2020-01-19",
+   "last": "2026-08-22",
+   "daysSinceLast": 98,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "man15h/tellyscope": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 785,
+   "first": "2026-10-22",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 785,
+   "commits365": 785,
+   "authors365": 9,
+   "burstShare": 0.95,
+   "tags": 92
+  },
+  "api": null
+ },
+ "marconvcm/sony-device-center": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 137,
+   "first": "2026-07-13",
+   "last": "2026-11-01",
+   "daysSinceLast": 26,
+   "commits90": 115,
+   "commits365": 137,
+   "authors365": 15,
+   "burstShare": 0.77,
+   "tags": 6
+  },
+  "api": null
+ },
+ "mariannefeng/kindle-hax": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "burst-then-stop",
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 31,
+   "first": "2026-01-28",
+   "last": "2026-03-24",
+   "daysSinceLast": 248,
+   "commits90": 0,
+   "commits365": 31,
+   "authors365": 1,
+   "burstShare": 0.84,
+   "tags": 0
+  },
+  "api": null
+ },
+ "mariotaku/moonlight-tv": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2004,
+   "first": "2020-12-30",
+   "last": "2026-11-21",
+   "daysSinceLast": 6,
+   "commits90": 14,
+   "commits365": 49,
+   "authors365": 5,
+   "burstShare": 0.49,
+   "tags": 172
+  },
+  "api": null
+ },
+ "maximerivest/remagic": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 26,
+   "first": "2026-07-05",
+   "last": "2026-07-13",
+   "daysSinceLast": 137,
+   "commits90": 0,
+   "commits365": 26,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 3
+  },
+  "api": null
+ },
+ "mbillow/localthings": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1233,
+   "first": "2026-05-31",
+   "last": "2026-11-26",
+   "daysSinceLast": 2,
+   "commits90": 507,
+   "commits365": 1233,
+   "authors365": 68,
+   "burstShare": 0.47,
+   "tags": 53
+  },
+  "api": null
+ },
+ "mcspencehouse/logue-app": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 27,
+   "first": "2026-02-18",
+   "last": "2026-02-21",
+   "daysSinceLast": 280,
+   "commits90": 0,
+   "commits365": 27,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "meatpiHQ/wican-fw": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1176,
+   "first": "2022-02-21",
+   "last": "2026-11-25",
+   "daysSinceLast": 3,
+   "commits90": 40,
+   "commits365": 224,
+   "authors365": 17,
+   "burstShare": 0.22,
+   "tags": 133
+  },
+  "api": null
+ },
+ "medampire/HAKAI": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 11,
+   "first": "2026-11-09",
+   "last": "2026-11-11",
+   "daysSinceLast": 16,
+   "commits90": 11,
+   "commits365": 11,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "medusalix/FreeMDU": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 86,
+   "first": "2025-11-15",
+   "last": "2026-11-15",
+   "daysSinceLast": 12,
+   "commits90": 4,
+   "commits365": 84,
+   "authors365": 2,
+   "burstShare": 0.58,
+   "tags": 3
+  },
+  "api": null
+ },
+ "mega-yfue/eufy-sdk": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1629,
+   "first": "2026-08-05",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 1373,
+   "commits365": 1629,
+   "authors365": 40,
+   "burstShare": 0.38,
+   "tags": 11
+  },
+  "api": null
+ },
+ "merbanan/rtl_433": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 4167,
+   "first": "2012-03-11",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 113,
+   "commits365": 471,
+   "authors365": 93,
+   "burstShare": 0.53,
+   "tags": 15
+  },
+  "api": null
+ },
+ "mestela/schwung-sophie": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 6,
+   "first": "2026-09-01",
+   "last": "2026-10-01",
+   "daysSinceLast": 58,
+   "commits90": 6,
+   "commits365": 6,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "mgc8/bairelay": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 116,
+   "first": "2026-05-02",
+   "last": "2026-10-16",
+   "daysSinceLast": 43,
+   "commits90": 23,
+   "commits365": 116,
+   "authors365": 1,
+   "burstShare": 0.61,
+   "tags": 5
+  },
+  "api": null
+ },
+ "mgschwan/viture_virtual_display": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 81,
+   "first": "2025-06-06",
+   "last": "2026-03-26",
+   "daysSinceLast": 246,
+   "commits90": 0,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 3
+  },
+  "api": null
+ },
+ "mguaylam/esphome-gea": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 101,
+   "first": "2026-04-05",
+   "last": "2026-11-18",
+   "daysSinceLast": 9,
+   "commits90": 14,
+   "commits365": 101,
+   "authors365": 9,
+   "burstShare": 0.64,
+   "tags": 0
+  },
+  "api": null
+ },
+ "mhzsajan/ns2jb": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 32,
+   "first": "2026-10-21",
+   "last": "2026-10-26",
+   "daysSinceLast": 32,
+   "commits90": 32,
+   "commits365": 32,
+   "authors365": 5,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "michaelrsweet/lprint": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 487,
+   "first": "2019-11-21",
+   "last": "2026-09-12",
+   "daysSinceLast": 76,
+   "commits90": 6,
+   "commits365": 47,
+   "authors365": 3,
+   "burstShare": 0.53,
+   "tags": 9
+  },
+  "api": null
+ },
+ "michaelrsweet/pappl": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1836,
+   "first": "2020-02-25",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 42,
+   "commits365": 114,
+   "authors365": 5,
+   "burstShare": 0.23,
+   "tags": 36
+  },
+  "api": null
+ },
+ "mihirgupta0900/tv-home": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 3,
+   "first": "2026-10-18",
+   "last": "2026-10-18",
+   "daysSinceLast": 40,
+   "commits90": 3,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "mira-thing/mira-releases": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 33,
+   "first": "2026-05-18",
+   "last": "2026-11-19",
+   "daysSinceLast": 8,
+   "commits90": 24,
+   "commits365": 33,
+   "authors365": 3,
+   "burstShare": 0.61,
+   "tags": 6
+  },
+  "api": null
+ },
+ "mischa85/elektron-firmware-tool": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 6,
+   "first": "2026-07-22",
+   "last": "2026-09-08",
+   "daysSinceLast": 80,
+   "commits90": 5,
+   "commits365": 6,
+   "authors365": 1,
+   "burstShare": 0.83,
+   "tags": 0
+  },
+  "api": null
+ },
+ "mitanshu7/tailscale_kual": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 46,
+   "first": "2024-07-19",
+   "last": "2026-08-16",
+   "daysSinceLast": 103,
+   "commits90": 0,
+   "commits365": 37,
+   "authors365": 5,
+   "burstShare": 0.54,
+   "tags": 2
+  },
+  "api": null
+ },
+ "mixxxdj/mixxx": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 54611,
+   "first": "2015-09-04",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 866,
+   "commits365": 2990,
+   "authors365": 99,
+   "burstShare": 0.11,
+   "tags": 74
+  },
+  "api": null
+ },
+ "mogrinz/AMT630A": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 91,
+   "first": "2026-09-20",
+   "last": "2026-09-30",
+   "daysSinceLast": 58,
+   "commits90": 91,
+   "commits365": 91,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "MojoOli/open3e-ha": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 893,
+   "first": "2019-03-08",
+   "last": "2026-11-17",
+   "daysSinceLast": 10,
+   "commits90": 102,
+   "commits365": 431,
+   "authors365": 12,
+   "burstShare": 0.38,
+   "tags": 44
+  },
+  "api": null
+ },
+ "mos9527/SonyHeadphonesClient": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 957,
+   "first": "2020-08-03",
+   "last": "2026-11-20",
+   "daysSinceLast": 8,
+   "commits90": 246,
+   "commits365": 402,
+   "authors365": 15,
+   "burstShare": 0.38,
+   "tags": 23
+  },
+  "api": null
+ },
+ "mplnck/logitech-pop-revive": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3,
+   "first": "2026-11-04",
+   "last": "2026-11-04",
+   "daysSinceLast": 23,
+   "commits90": 3,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "mr-manuel/venus-os_dbus-serialbattery": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1047,
+   "first": "2020-08-19",
+   "last": "2026-11-05",
+   "daysSinceLast": 22,
+   "commits90": 5,
+   "commits365": 138,
+   "authors365": 26,
+   "burstShare": 0.32,
+   "tags": 106
+  },
+  "api": null
+ },
+ "MrChromebox/scripts": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 919,
+   "first": "2015-06-11",
+   "last": "2026-10-28",
+   "daysSinceLast": 30,
+   "commits90": 31,
+   "commits365": 108,
+   "authors365": 5,
+   "burstShare": 0.32,
+   "tags": 0
+  },
+  "api": null
+ },
+ "mrhaydendp/Fire-Tools": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 830,
+   "first": "2021-07-22",
+   "last": "2026-01-05",
+   "daysSinceLast": 326,
+   "commits90": 0,
+   "commits365": 10,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 21
+  },
+  "api": null
+ },
+ "mriscoc/Sparrow-Extended-GUI-for-RIGOL-DHO800_DHO900": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 66,
+   "first": "2024-04-01",
+   "last": "2026-10-02",
+   "daysSinceLast": 56,
+   "commits90": 7,
+   "commits365": 19,
+   "authors365": 1,
+   "burstShare": 0.37,
+   "tags": 6
+  },
+  "api": null
+ },
+ "mulcmu/esphome-ge-laundry-uart": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 88,
+   "first": "2021-12-12",
+   "last": "2026-09-22",
+   "daysSinceLast": 66,
+   "commits90": 1,
+   "commits365": 4,
+   "authors365": 2,
+   "burstShare": 0.5,
+   "tags": 0
+  },
+  "api": null
+ },
+ "MultiMote/niimblue": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 597,
+   "first": "2024-06-30",
+   "last": "2026-11-06",
+   "daysSinceLast": 21,
+   "commits90": 108,
+   "commits365": 271,
+   "authors365": 39,
+   "burstShare": 0.23,
+   "tags": 5
+  },
+  "api": null
+ },
+ "MultiMote/niimbluelib": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 248,
+   "first": "2024-08-10",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 70,
+   "commits365": 109,
+   "authors365": 3,
+   "burstShare": 0.41,
+   "tags": 64
+  },
+  "api": null
+ },
+ "MustardOS/internal": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3049,
+   "first": "2024-04-04",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 314,
+   "commits365": 982,
+   "authors365": 14,
+   "burstShare": 0.16,
+   "tags": 1
+  },
+  "api": null
+ },
+ "mxldyn/octamax": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 136,
+   "first": "2026-07-28",
+   "last": "2026-11-11",
+   "daysSinceLast": 16,
+   "commits90": 62,
+   "commits365": 136,
+   "authors365": 2,
+   "burstShare": 0.78,
+   "tags": 1
+  },
+  "api": null
+ },
+ "mzulali/xj-scanner": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 1,
+   "first": "2026-11-10",
+   "last": "2026-11-10",
+   "daysSinceLast": 17,
+   "commits90": 1,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "narqo/freebsd-brcmfmac": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 148,
+   "first": "2026-01-31",
+   "last": "2026-04-02",
+   "daysSinceLast": 239,
+   "commits90": 0,
+   "commits365": 148,
+   "authors365": 1,
+   "burstShare": 0.6,
+   "tags": 0
+  },
+  "api": null
+ },
+ "natestraub/custom-android-tv-launcher": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 5,
+   "first": "2026-10-21",
+   "last": "2026-10-25",
+   "daysSinceLast": 34,
+   "commits90": 5,
+   "commits365": 5,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "naturarum/dn2-cfw": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 53,
+   "first": "2026-10-12",
+   "last": "2026-11-21",
+   "daysSinceLast": 6,
+   "commits90": 53,
+   "commits365": 53,
+   "authors365": 1,
+   "burstShare": 0.96,
+   "tags": 4
+  },
+  "api": null
+ },
+ "nightscout/cgm-remote-monitor": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 7389,
+   "first": "2013-10-01",
+   "last": "2026-10-21",
+   "daysSinceLast": 37,
+   "commits90": 537,
+   "commits365": 1019,
+   "authors365": 33,
+   "burstShare": 0.5,
+   "tags": 76
+  },
+  "api": null
+ },
+ "nightscout/nightscout-connect": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "burst-then-stop"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 237,
+   "first": "2023-03-23",
+   "last": "2026-09-24",
+   "daysSinceLast": 64,
+   "commits90": 75,
+   "commits365": 87,
+   "authors365": 8,
+   "burstShare": 0.86,
+   "tags": 16
+  },
+  "api": null
+ },
+ "NightscoutFoundation/xDrip": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 9951,
+   "first": "2014-11-15",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 245,
+   "commits365": 1041,
+   "authors365": 27,
+   "burstShare": 0.17,
+   "tags": 902
+  },
+  "api": null
+ },
+ "nodestark/mdb-esp32-cashless": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 715,
+   "first": "2024-05-10",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 70,
+   "commits365": 464,
+   "authors365": 8,
+   "burstShare": 0.18,
+   "tags": 17
+  },
+  "api": null
+ },
+ "NoobyGains/stremio-vidaa-tv": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 93,
+   "first": "2026-03-29",
+   "last": "2026-10-25",
+   "daysSinceLast": 33,
+   "commits90": 9,
+   "commits365": 93,
+   "authors365": 2,
+   "burstShare": 0.87,
+   "tags": 0
+  },
+  "api": null
+ },
+ "nsaintot/cdj3k-mods": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 24,
+   "first": "2026-08-21",
+   "last": "2026-10-27",
+   "daysSinceLast": 31,
+   "commits90": 20,
+   "commits365": 24,
+   "authors365": 1,
+   "burstShare": 0.71,
+   "tags": 3
+  },
+  "api": null
+ },
+ "nsaintot/stemd": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 56,
+   "first": "2026-08-21",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 55,
+   "commits365": 56,
+   "authors365": 2,
+   "burstShare": 0.63,
+   "tags": 14
+  },
+  "api": null
+ },
+ "numworks/epsilon": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 40873,
+   "first": "2015-05-02",
+   "last": "2026-10-12",
+   "daysSinceLast": 46,
+   "commits90": 26,
+   "commits365": 2614,
+   "authors365": 11,
+   "burstShare": 0.19,
+   "tags": 100
+  },
+  "api": null
+ },
+ "NVIDIA/open-gpu-kernel-modules": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 99,
+   "first": "2022-05-09",
+   "last": "2026-11-18",
+   "daysSinceLast": 9,
+   "commits90": 4,
+   "commits365": 12,
+   "authors365": 2,
+   "burstShare": 0.17,
+   "tags": 230
+  },
+  "api": null
+ },
+ "offici5l/MiUnlockTool": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 520,
+   "first": "2024-01-14",
+   "last": "2026-11-12",
+   "daysSinceLast": 16,
+   "commits90": 7,
+   "commits365": 123,
+   "authors365": 5,
+   "burstShare": 0.35,
+   "tags": 22
+  },
+  "api": null
+ },
+ "op1hacks/op1repacker": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 99,
+   "first": "2016-07-02",
+   "last": "2026-05-05",
+   "daysSinceLast": 206,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 13
+  },
+  "api": null
+ },
+ "opa334/Dopamine": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 836,
+   "first": "2024-01-03",
+   "last": "2026-11-03",
+   "daysSinceLast": 24,
+   "commits90": 19,
+   "commits365": 188,
+   "authors365": 14,
+   "burstShare": 0.73,
+   "tags": 78
+  },
+  "api": null
+ },
+ "Open-Agriculture/AgIsoStack-plus-plus": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 984,
+   "first": "2022-06-08",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 170,
+   "commits365": 234,
+   "authors365": 30,
+   "burstShare": 0.44,
+   "tags": 1
+  },
+  "api": null
+ },
+ "open-mpc/mpc-vst-plugins": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2278,
+   "first": "2026-09-23",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 2278,
+   "commits365": 2278,
+   "authors365": 98,
+   "burstShare": 0.57,
+   "tags": 52
+  },
+  "api": null
+ },
+ "open-mpc/plugin-manager": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 233,
+   "first": "2026-10-02",
+   "last": "2026-11-27",
+   "daysSinceLast": 1,
+   "commits90": 233,
+   "commits365": 233,
+   "authors365": 4,
+   "burstShare": 0.93,
+   "tags": 13
+  },
+  "api": null
+ },
+ "open-x4-epaper/community-sdk": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 27,
+   "first": "2025-12-02",
+   "last": "2026-04-25",
+   "daysSinceLast": 216,
+   "commits90": 0,
+   "commits365": 27,
+   "authors365": 8,
+   "burstShare": 0.67,
+   "tags": 0
+  },
+  "api": null
+ },
+ "open3e/open3e": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 1016,
+   "first": "2023-05-09",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 77,
+   "commits365": 266,
+   "authors365": 10,
+   "burstShare": 0.21,
+   "tags": 0
+  },
+  "api": null
+ },
+ "opencardev/crankshaft": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 734,
+   "first": "2018-06-21",
+   "last": "2026-09-20",
+   "daysSinceLast": 69,
+   "commits90": 6,
+   "commits365": 26,
+   "authors365": 1,
+   "burstShare": 0.58,
+   "tags": 78
+  },
+  "api": null
+ },
+ "opencardev/openauto": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 340,
+   "first": "2018-02-11",
+   "last": "2026-02-08",
+   "daysSinceLast": 292,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 39
+  },
+  "api": null
+ },
+ "OpenCentauri/cc-fw-tools": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 327,
+   "first": "2024-02-03",
+   "last": "2026-10-23",
+   "daysSinceLast": 35,
+   "commits90": 6,
+   "commits365": 67,
+   "authors365": 5,
+   "burstShare": 0.39,
+   "tags": 8
+  },
+  "api": null
+ },
+ "OpenCentauri/cosmos": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 511,
+   "first": "2026-02-14",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 220,
+   "commits365": 511,
+   "authors365": 24,
+   "burstShare": 0.35,
+   "tags": 13
+  },
+  "api": null
+ },
+ "opencloudtouch/opencloudtouch": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 740,
+   "first": "2026-01-27",
+   "last": "2026-11-16",
+   "daysSinceLast": 12,
+   "commits90": 74,
+   "commits365": 740,
+   "authors365": 9,
+   "burstShare": 0.27,
+   "tags": 38
+  },
+  "api": null
+ },
+ "OpenIPC/firmware": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3899,
+   "first": "2021-04-13",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 512,
+   "commits365": 804,
+   "authors365": 38,
+   "burstShare": 0.29,
+   "tags": 125
+  },
+  "api": null
+ },
+ "openlgtv/epk2extract": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 753,
+   "first": "2011-01-31",
+   "last": "2026-10-24",
+   "daysSinceLast": 34,
+   "commits90": 4,
+   "commits365": 29,
+   "authors365": 6,
+   "burstShare": 0.34,
+   "tags": 0
+  },
+  "api": null
+ },
+ "OpenMixerProject/OpenX32": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1132,
+   "first": "2025-05-25",
+   "last": "2026-11-27",
+   "daysSinceLast": 1,
+   "commits90": 108,
+   "commits365": 708,
+   "authors365": 9,
+   "burstShare": 0.2,
+   "tags": 10
+  },
+  "api": null
+ },
+ "OpenMixerProject/StageConnect": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 15,
+   "first": "2025-05-14",
+   "last": "2026-06-03",
+   "daysSinceLast": 178,
+   "commits90": 0,
+   "commits365": 3,
+   "authors365": 3,
+   "burstShare": 0.67,
+   "tags": 0
+  },
+  "api": null
+ },
+ "openocd-org/openocd": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 11719,
+   "first": "2006-06-02",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 200,
+   "commits365": 528,
+   "authors365": 76,
+   "burstShare": 0.16,
+   "tags": 34
+  },
+  "api": null
+ },
+ "OpenPrinting/cups": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 5053,
+   "first": "2006-01-13",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 233,
+   "commits365": 610,
+   "authors365": 65,
+   "burstShare": 0.19,
+   "tags": 212
+  },
+  "api": null
+ },
+ "OpenPrinting/gutenprint-printer-app": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 80,
+   "first": "2021-09-20",
+   "last": "2026-11-24",
+   "daysSinceLast": 4,
+   "commits90": 2,
+   "commits365": 3,
+   "authors365": 2,
+   "burstShare": 0.67,
+   "tags": 0
+  },
+  "api": null
+ },
+ "OpenPrinting/pappl-retrofit": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 156,
+   "first": "2021-08-23",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 29,
+   "commits365": 43,
+   "authors365": 12,
+   "burstShare": 0.63,
+   "tags": 3
+  },
+  "api": null
+ },
+ "OpenPrinting/ps-printer-app": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 275,
+   "first": "2020-10-26",
+   "last": "2026-11-24",
+   "daysSinceLast": 4,
+   "commits90": 2,
+   "commits365": 3,
+   "authors365": 2,
+   "burstShare": 0.67,
+   "tags": 0
+  },
+  "api": null
+ },
+ "openvehicles/Open-Vehicle-Monitoring-System-3": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 7646,
+   "first": "2017-05-28",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 230,
+   "commits365": 987,
+   "authors365": 38,
+   "burstShare": 0.12,
+   "tags": 38
+  },
+  "api": null
+ },
+ "openwrt/luci": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 19697,
+   "first": "2008-03-02",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 298,
+   "commits365": 1164,
+   "authors365": 111,
+   "burstShare": 0.19,
+   "tags": 13
+  },
+  "api": null
+ },
+ "openwrt/openwrt": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 73063,
+   "first": "2004-03-28",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 2626,
+   "commits365": 6473,
+   "authors365": 493,
+   "burstShare": 0.2,
+   "tags": 101
+  },
+  "api": null
+ },
+ "othermod/PSPi-Version-6": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 724,
+   "first": "2021-10-20",
+   "last": "2026-10-29",
+   "daysSinceLast": 30,
+   "commits90": 46,
+   "commits365": 342,
+   "authors365": 2,
+   "burstShare": 0.47,
+   "tags": 21
+  },
+  "api": null
+ },
+ "palera1n/palera1n": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 547,
+   "first": "2023-01-16",
+   "last": "2026-07-27",
+   "daysSinceLast": 124,
+   "commits90": 0,
+   "commits365": 12,
+   "authors365": 5,
+   "burstShare": 0.33,
+   "tags": 34
+  },
+  "api": null
+ },
+ "paoloantinori/local_smarthinq1": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 164,
+   "first": "2026-06-04",
+   "last": "2026-11-22",
+   "daysSinceLast": 5,
+   "commits90": 94,
+   "commits365": 164,
+   "authors365": 1,
+   "burstShare": 0.4,
+   "tags": 0
+  },
+  "api": null
+ },
+ "paulwieland/ratgdo": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 408,
+   "first": "2022-05-27",
+   "last": "2026-07-21",
+   "daysSinceLast": 129,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "paxx12-snapmaker-u1/SnapmakerU1-Extended-Firmware": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 468,
+   "first": "2025-11-22",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 101,
+   "commits365": 432,
+   "authors365": 38,
+   "burstShare": 0.22,
+   "tags": 25
+  },
+  "api": null
+ },
+ "PedroKTFC/esphome-tesla-ble": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 886,
+   "first": "2024-06-20",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 75,
+   "commits365": 365,
+   "authors365": 17,
+   "burstShare": 0.19,
+   "tags": 22
+  },
+  "api": null
+ },
+ "PenumbraOS/humane-system-hook": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 97,
+   "first": "2026-04-10",
+   "last": "2026-08-15",
+   "daysSinceLast": 104,
+   "commits90": 0,
+   "commits365": 97,
+   "authors365": 4,
+   "burstShare": 0.55,
+   "tags": 30
+  },
+  "api": null
+ },
+ "pgaskin/kobopatch": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 186,
+   "first": "2018-04-25",
+   "last": "2026-03-17",
+   "daysSinceLast": 255,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 35
+  },
+  "api": null
+ },
+ "pgaskin/NickelMenu": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 249,
+   "first": "2020-04-22",
+   "last": "2026-06-12",
+   "daysSinceLast": 168,
+   "commits90": 0,
+   "commits365": 18,
+   "authors365": 5,
+   "burstShare": 0.94,
+   "tags": 19
+  },
+  "api": null
+ },
+ "pikvm/pikvm": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 2035,
+   "first": "2019-09-12",
+   "last": "2026-11-03",
+   "daysSinceLast": 25,
+   "commits90": 14,
+   "commits365": 86,
+   "authors365": 18,
+   "burstShare": 0.24,
+   "tags": 0
+  },
+  "api": null
+ },
+ "pklaus/brother_ql": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 204,
+   "first": "2015-12-11",
+   "last": "2026-01-09",
+   "daysSinceLast": 322,
+   "commits90": 0,
+   "commits365": 11,
+   "authors365": 5,
+   "burstShare": 1,
+   "tags": 18
+  },
+  "api": null
+ },
+ "pmaillot/X32-Behringer": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 499,
+   "first": "2015-11-25",
+   "last": "2026-07-29",
+   "daysSinceLast": 121,
+   "commits90": 0,
+   "commits365": 6,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "polyend/tracker-ce": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 254,
+   "first": "2026-11-01",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 254,
+   "commits365": 254,
+   "authors365": 8,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "prusa3d/Prusa-Firmware-Buddy": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 17092,
+   "first": "2019-12-19",
+   "last": "2026-11-10",
+   "daysSinceLast": 17,
+   "commits90": 625,
+   "commits365": 3876,
+   "authors365": 32,
+   "burstShare": 0.15,
+   "tags": 131
+  },
+  "api": null
+ },
+ "prusa3d/PrusaSlicer": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 29104,
+   "first": "2011-09-01",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 471,
+   "commits365": 1668,
+   "authors365": 30,
+   "burstShare": 0.15,
+   "tags": 336
+  },
+  "api": null
+ },
+ "pschmitt/roombapy": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 705,
+   "first": "2017-05-08",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 48,
+   "commits365": 128,
+   "authors365": 3,
+   "burstShare": 0.21,
+   "tags": 37
+  },
+  "api": null
+ },
+ "pyocd/pyOCD": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3156,
+   "first": "2013-10-25",
+   "last": "2026-11-02",
+   "daysSinceLast": 25,
+   "commits90": 86,
+   "commits365": 247,
+   "authors365": 22,
+   "burstShare": 0.25,
+   "tags": 93
+  },
+  "api": null
+ },
+ "Python-roborock/local_roborock_server": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 155,
+   "first": "2026-03-24",
+   "last": "2026-11-22",
+   "daysSinceLast": 5,
+   "commits90": 72,
+   "commits365": 155,
+   "authors365": 35,
+   "burstShare": 0.25,
+   "tags": 14
+  },
+  "api": null
+ },
+ "Python-roborock/python-roborock": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1437,
+   "first": "2023-02-15",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 175,
+   "commits365": 553,
+   "authors365": 50,
+   "burstShare": 0.24,
+   "tags": 514
+  },
+  "api": null
+ },
+ "pywemo/pywemo": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1072,
+   "first": "2014-03-24",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 64,
+   "commits365": 197,
+   "authors365": 5,
+   "burstShare": 0.2,
+   "tags": 50
+  },
+  "api": null
+ },
+ "quantum5/InsydeH2O-extractor-2": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 8,
+   "first": "2014-04-21",
+   "last": "2026-08-07",
+   "daysSinceLast": 113,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "R91g/arotherm-genia-ebusd": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 141,
+   "first": "2026-10-29",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 141,
+   "commits365": 141,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 11
+  },
+  "api": null
+ },
+ "radiohagen/octatrack-modules": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 44,
+   "first": "2026-10-15",
+   "last": "2026-10-31",
+   "daysSinceLast": 27,
+   "commits90": 44,
+   "commits365": 44,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "raomin/ESPAltherma": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 319,
+   "first": "2020-12-22",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 7,
+   "commits365": 30,
+   "authors365": 9,
+   "burstShare": 0.3,
+   "tags": 38
+  },
+  "api": null
+ },
+ "ratgdo/esphome-ratgdo": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 946,
+   "first": "2023-06-05",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 22,
+   "commits365": 113,
+   "authors365": 11,
+   "burstShare": 0.29,
+   "tags": 35
+  },
+  "api": null
+ },
+ "ratgdo/homekit-ratgdo": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 970,
+   "first": "2023-10-25",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 86,
+   "commits365": 216,
+   "authors365": 13,
+   "burstShare": 0.29,
+   "tags": 68
+  },
+  "api": null
+ },
+ "ravensclawx/ftpd-sb": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3,
+   "first": "2026-10-23",
+   "last": "2026-10-23",
+   "daysSinceLast": 35,
+   "commits90": 3,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "ravensclawx/HBLauncher": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 14,
+   "first": "2026-10-23",
+   "last": "2026-11-18",
+   "daysSinceLast": 9,
+   "commits90": 14,
+   "commits365": 14,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "repeat98/modwerk": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 7282,
+   "first": "2026-10-01",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 7282,
+   "commits365": 7282,
+   "authors365": 78,
+   "burstShare": 0.66,
+   "tags": 0
+  },
+  "api": null
+ },
+ "reschcloud/marstek_venus_e_modbus_home_assistant": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 33,
+   "first": "2025-08-26",
+   "last": "2026-03-18",
+   "daysSinceLast": 254,
+   "commits90": 0,
+   "commits365": 10,
+   "authors365": 4,
+   "burstShare": 0.7,
+   "tags": 1
+  },
+  "api": null
+ },
+ "reticulatedpines/magiclantern_simplified": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 16482,
+   "first": "2009-04-20",
+   "last": "2026-10-04",
+   "daysSinceLast": 54,
+   "commits90": 12,
+   "commits365": 64,
+   "authors365": 3,
+   "burstShare": 0.47,
+   "tags": 2
+  },
+  "api": null
+ },
+ "rinkhals-community/Rinkhals": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 753,
+   "first": "2024-12-12",
+   "last": "2026-11-02",
+   "daysSinceLast": 26,
+   "commits90": 86,
+   "commits365": 403,
+   "authors365": 27,
+   "burstShare": 0.33,
+   "tags": 136
+  },
+  "api": null
+ },
+ "rmitchellscott/xovi-qmd-extensions": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 307,
+   "first": "2025-10-21",
+   "last": "2026-11-18",
+   "daysSinceLast": 9,
+   "commits90": 45,
+   "commits365": 270,
+   "authors365": 3,
+   "burstShare": 0.23,
+   "tags": 0
+  },
+  "api": null
+ },
+ "RobertD502/home-assistant-iocare": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 298,
+   "first": "2019-11-04",
+   "last": "2026-10-02",
+   "daysSinceLast": 56,
+   "commits90": 6,
+   "commits365": 7,
+   "authors365": 1,
+   "burstShare": 0.86,
+   "tags": 46
+  },
+  "api": null
+ },
+ "robinostlund/homeassistant-volkswagencarnet": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1169,
+   "first": "2018-01-14",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 87,
+   "commits365": 276,
+   "authors365": 8,
+   "burstShare": 0.27,
+   "tags": 165
+  },
+  "api": null
+ },
+ "rockbox-y1/rockbox": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 40114,
+   "first": "2002-01-17",
+   "last": "2026-11-20",
+   "daysSinceLast": 8,
+   "commits90": 528,
+   "commits365": 1568,
+   "authors365": 49,
+   "burstShare": 0.25,
+   "tags": 36
+  },
+  "api": null
+ },
+ "Rockbox/rockbox": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 40361,
+   "first": "2002-01-17",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 809,
+   "commits365": 1815,
+   "authors365": 50,
+   "burstShare": 0.22,
+   "tags": 143
+  },
+  "api": null
+ },
+ "ROCKNIX/distribution": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 58790,
+   "first": "2009-03-18",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 889,
+   "commits365": 6709,
+   "authors365": 135,
+   "burstShare": 0.16,
+   "tags": 19
+  },
+  "api": null
+ },
+ "ronangaillard/fs200-classic-mac": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 6,
+   "first": "2025-12-30",
+   "last": "2025-12-30",
+   "daysSinceLast": 332,
+   "commits90": 0,
+   "commits365": 6,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "RootMyTV/RootMyTV.github.io": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 77,
+   "first": "2021-03-18",
+   "last": "2026-11-20",
+   "daysSinceLast": 7,
+   "commits90": 2,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "rytilahti/python-miio": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1028,
+   "first": "2017-03-05",
+   "last": "2026-07-25",
+   "daysSinceLast": 125,
+   "commits90": 0,
+   "commits365": 19,
+   "authors365": 5,
+   "burstShare": 1,
+   "tags": 50
+  },
+  "api": null
+ },
+ "safijari/openpuck": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 172,
+   "first": "2026-06-06",
+   "last": "2026-11-20",
+   "daysSinceLast": 7,
+   "commits90": 17,
+   "commits365": 172,
+   "authors365": 22,
+   "burstShare": 0.72,
+   "tags": 67
+  },
+  "api": null
+ },
+ "SAIC-iSmart-API/saic-python-client-ng": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 184,
+   "first": "2024-01-13",
+   "last": "2026-11-22",
+   "daysSinceLast": 5,
+   "commits90": 45,
+   "commits365": 48,
+   "authors365": 3,
+   "burstShare": 0.92,
+   "tags": 43
+  },
+  "api": null
+ },
+ "sailingnaturali/signalk-mcp": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 57,
+   "first": "2026-05-17",
+   "last": "2026-08-31",
+   "daysSinceLast": 88,
+   "commits90": 2,
+   "commits365": 57,
+   "authors365": 1,
+   "burstShare": 0.68,
+   "tags": 12
+  },
+  "api": null
+ },
+ "sailingnaturali/signalk-ntfy-relay": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 46,
+   "first": "2026-06-06",
+   "last": "2026-08-24",
+   "daysSinceLast": 95,
+   "commits90": 0,
+   "commits365": 46,
+   "authors365": 1,
+   "burstShare": 0.48,
+   "tags": 8
+  },
+  "api": null
+ },
+ "sambanks/octabam": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 4949,
+   "first": "2026-07-28",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 4446,
+   "commits365": 4949,
+   "authors365": 34,
+   "burstShare": 0.34,
+   "tags": 10
+  },
+  "api": null
+ },
+ "sammycdubs/dreo-rf-control": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 2,
+   "first": "2026-06-24",
+   "last": "2026-06-24",
+   "daysSinceLast": 156,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "samstaton/pro800": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 30,
+   "first": "2023-07-24",
+   "last": "2026-04-28",
+   "daysSinceLast": 214,
+   "commits90": 0,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "ScandentLLC/tv070wxm-hat": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 3,
+   "first": "2026-08-12",
+   "last": "2026-08-13",
+   "daysSinceLast": 106,
+   "commits90": 0,
+   "commits365": 3,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "scottjg/coway-local": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 41,
+   "first": "2026-11-11",
+   "last": "2026-11-16",
+   "daysSinceLast": 12,
+   "commits90": 41,
+   "commits365": 41,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 15
+  },
+  "api": null
+ },
+ "shihabal3amri/DiPlay": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1868,
+   "first": "2026-09-25",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 1868,
+   "commits365": 1868,
+   "authors365": 78,
+   "burstShare": 0.83,
+   "tags": 19
+  },
+  "api": null
+ },
+ "simbasjungles/free-my-tv": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 803,
+   "first": "2026-10-19",
+   "last": "2026-11-13",
+   "daysSinceLast": 15,
+   "commits90": 803,
+   "commits365": 803,
+   "authors365": 129,
+   "burstShare": 1,
+   "tags": 6
+  },
+  "api": null
+ },
+ "simmsb/egret-can-flasher": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 4,
+   "first": "2026-07-11",
+   "last": "2026-08-29",
+   "daysSinceLast": 90,
+   "commits90": 0,
+   "commits365": 4,
+   "authors365": 1,
+   "burstShare": 0.75,
+   "tags": 0
+  },
+  "api": null
+ },
+ "simmsb/scooter-display": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 93,
+   "first": "2026-03-30",
+   "last": "2026-10-17",
+   "daysSinceLast": 41,
+   "commits90": 4,
+   "commits365": 93,
+   "authors365": 1,
+   "burstShare": 0.6,
+   "tags": 0
+  },
+  "api": null
+ },
+ "SimulPiscator/AirSane": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 398,
+   "first": "2018-01-25",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 10,
+   "commits365": 17,
+   "authors365": 6,
+   "burstShare": 0.29,
+   "tags": 24
+  },
+  "api": null
+ },
+ "sipeed/NanoKVM": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 707,
+   "first": "2024-07-03",
+   "last": "2026-11-25",
+   "daysSinceLast": 3,
+   "commits90": 20,
+   "commits365": 247,
+   "authors365": 25,
+   "burstShare": 0.35,
+   "tags": 35
+  },
+  "api": null
+ },
+ "Sir68k/cfw-mz-rh1": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 11,
+   "first": "2026-02-03",
+   "last": "2026-03-05",
+   "daysSinceLast": 267,
+   "commits90": 0,
+   "commits365": 11,
+   "authors365": 1,
+   "burstShare": 0.91,
+   "tags": 2
+  },
+  "api": null
+ },
+ "Snapmaker/u1-fluidd": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "burst-then-stop",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 2735,
+   "first": "2020-09-15",
+   "last": "2026-03-27",
+   "daysSinceLast": 246,
+   "commits90": 0,
+   "commits365": 63,
+   "authors365": 7,
+   "burstShare": 0.87,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Snapmaker/u1-klipper": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 5379,
+   "first": "2014-08-24",
+   "last": "2026-11-04",
+   "daysSinceLast": 24,
+   "commits90": 2,
+   "commits365": 11,
+   "authors365": 4,
+   "burstShare": 0.45,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Snapmaker/u1-moonraker": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 2139,
+   "first": "2020-07-02",
+   "last": "2026-11-03",
+   "daysSinceLast": 24,
+   "commits90": 2,
+   "commits365": 11,
+   "authors365": 3,
+   "burstShare": 0.36,
+   "tags": 0
+  },
+  "api": null
+ },
+ "snarebes/SampQOL-OS": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 41,
+   "first": "2026-10-30",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 41,
+   "commits365": 41,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 9
+  },
+  "api": null
+ },
+ "sneakinhysteria/EarFix": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 55,
+   "first": "2025-12-08",
+   "last": "2026-07-23",
+   "daysSinceLast": 128,
+   "commits90": 0,
+   "commits365": 55,
+   "authors365": 1,
+   "burstShare": 0.75,
+   "tags": 6
+  },
+  "api": null
+ },
+ "SoCo/SoCo": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1723,
+   "first": "2012-05-02",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 33,
+   "commits365": 60,
+   "authors365": 11,
+   "burstShare": 0.42,
+   "tags": 78
+  },
+  "api": null
+ },
+ "soejrd/digisophie": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 39,
+   "first": "2026-09-30",
+   "last": "2026-10-26",
+   "daysSinceLast": 32,
+   "commits90": 39,
+   "commits365": 39,
+   "authors365": 5,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "soyersoyer/sysex-controls": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 436,
+   "first": "2024-09-26",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 2,
+   "commits365": 50,
+   "authors365": 2,
+   "burstShare": 0.58,
+   "tags": 30
+  },
+  "api": null
+ },
+ "sparky8512/starlink-grpc-tools": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 312,
+   "first": "2020-12-22",
+   "last": "2026-11-22",
+   "daysSinceLast": 5,
+   "commits90": 33,
+   "commits365": 41,
+   "authors365": 7,
+   "burstShare": 0.32,
+   "tags": 19
+  },
+  "api": null
+ },
+ "spuder/OpenSpool": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 565,
+   "first": "2024-10-15",
+   "last": "2026-07-30",
+   "daysSinceLast": 120,
+   "commits90": 0,
+   "commits365": 4,
+   "authors365": 2,
+   "burstShare": 0.75,
+   "tags": 152
+  },
+  "api": null
+ },
+ "starkillerOG/reolink_aio": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1309,
+   "first": "2023-01-02",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 117,
+   "commits365": 374,
+   "authors365": 8,
+   "burstShare": 0.18,
+   "tags": 158
+  },
+  "api": null
+ },
+ "starman-tech/mousepods": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 158,
+   "first": "2026-11-04",
+   "last": "2026-11-17",
+   "daysSinceLast": 10,
+   "commits90": 158,
+   "commits365": 158,
+   "authors365": 5,
+   "burstShare": 1,
+   "tags": 11
+  },
+  "api": null
+ },
+ "stevene1919/vidaa": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 474,
+   "first": "2026-07-18",
+   "last": "2026-11-27",
+   "daysSinceLast": 1,
+   "commits90": 452,
+   "commits365": 474,
+   "authors365": 5,
+   "burstShare": 0.49,
+   "tags": 43
+  },
+  "api": null
+ },
+ "StroopwafelCFW/minute_minute": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 486,
+   "first": "2017-05-03",
+   "last": "2026-10-25",
+   "daysSinceLast": 33,
+   "commits90": 5,
+   "commits365": 39,
+   "authors365": 3,
+   "burstShare": 0.69,
+   "tags": 17
+  },
+  "api": null
+ },
+ "suboss87/my-kids-tv": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 41,
+   "first": "2026-10-25",
+   "last": "2026-11-11",
+   "daysSinceLast": 16,
+   "commits90": 41,
+   "commits365": 41,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "Sw3Defy/Creality-Helper-Script-Wiki-K2-Plus": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 701,
+   "first": "2023-08-03",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 16,
+   "commits365": 107,
+   "authors365": 2,
+   "burstShare": 0.84,
+   "tags": 0
+  },
+  "api": null
+ },
+ "switchbrew/libnx": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2228,
+   "first": "2017-09-08",
+   "last": "2026-10-19",
+   "daysSinceLast": 39,
+   "commits90": 15,
+   "commits365": 38,
+   "authors365": 8,
+   "burstShare": 0.37,
+   "tags": 43
+  },
+  "api": null
+ },
+ "syxanash/DiZZi": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 120,
+   "first": "2026-08-29",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 120,
+   "commits365": 120,
+   "authors365": 2,
+   "burstShare": 0.41,
+   "tags": 12
+  },
+  "api": null
+ },
+ "TA2k/ioBroker.byd": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 63,
+   "first": "2026-02-10",
+   "last": "2026-11-17",
+   "daysSinceLast": 10,
+   "commits90": 2,
+   "commits365": 63,
+   "authors365": 1,
+   "burstShare": 0.94,
+   "tags": 1
+  },
+  "api": null
+ },
+ "tahnok/colmi_r02_client": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 87,
+   "first": "2024-08-13",
+   "last": "2025-12-25",
+   "daysSinceLast": 338,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "tanguymossion/saic_ismart": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "burst-then-stop",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 91,
+   "first": "2026-05-23",
+   "last": "2026-06-04",
+   "daysSinceLast": 177,
+   "commits90": 0,
+   "commits365": 91,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "tarikcampos/MPC-Sample-Toolkit": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 41,
+   "first": "2026-07-28",
+   "last": "2026-09-17",
+   "daysSinceLast": 71,
+   "commits90": 2,
+   "commits365": 41,
+   "authors365": 2,
+   "burstShare": 0.66,
+   "tags": 0
+  },
+  "api": null
+ },
+ "Tasshack/dreame-vacuum": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 301,
+   "first": "2022-10-02",
+   "last": "2026-11-03",
+   "daysSinceLast": 24,
+   "commits90": 45,
+   "commits365": 57,
+   "authors365": 13,
+   "burstShare": 0.61,
+   "tags": 62
+  },
+  "api": null
+ },
+ "TBSniller/piccap": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 297,
+   "first": "2021-05-15",
+   "last": "2026-07-06",
+   "daysSinceLast": 144,
+   "commits90": 0,
+   "commits365": 3,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 14
+  },
+  "api": null
+ },
+ "tcgoetz/GarminDB": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1058,
+   "first": "2017-12-14",
+   "last": "2026-11-16",
+   "daysSinceLast": 11,
+   "commits90": 55,
+   "commits365": 92,
+   "authors365": 15,
+   "burstShare": 0.35,
+   "tags": 54
+  },
+  "api": null
+ },
+ "teslamate-org/teslamate": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3431,
+   "first": "2019-03-31",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 286,
+   "commits365": 646,
+   "authors365": 55,
+   "burstShare": 0.2,
+   "tags": 111
+  },
+  "api": null
+ },
+ "teslamotors/fleet-telemetry": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 195,
+   "first": "2023-03-08",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 5,
+   "commits365": 15,
+   "authors365": 6,
+   "burstShare": 0.4,
+   "tags": 50
+  },
+  "api": null
+ },
+ "teslamotors/vehicle-command": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 169,
+   "first": "2023-10-09",
+   "last": "2026-11-04",
+   "daysSinceLast": 24,
+   "commits90": 18,
+   "commits365": 33,
+   "authors365": 11,
+   "burstShare": 0.39,
+   "tags": 12
+  },
+  "api": null
+ },
+ "Teslemetry/python-tesla-fleet-api": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 614,
+   "first": "2024-01-01",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 96,
+   "commits365": 278,
+   "authors365": 5,
+   "burstShare": 0.29,
+   "tags": 171
+  },
+  "api": null
+ },
+ "teufelaudio/mynd-app": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 1,
+   "first": "2026-04-17",
+   "last": "2026-04-17",
+   "daysSinceLast": 224,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "teufelaudio/mynd-firmware": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 20,
+   "first": "2025-05-13",
+   "last": "2026-05-11",
+   "daysSinceLast": 200,
+   "commits90": 0,
+   "commits365": 8,
+   "authors365": 1,
+   "burstShare": 0.88,
+   "tags": 1
+  },
+  "api": null
+ },
+ "TheKikGen/MPC-LiveXplore": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author",
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 441,
+   "first": "2019-03-19",
+   "last": "2026-11-11",
+   "daysSinceLast": 16,
+   "commits90": 43,
+   "commits365": 43,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "themactep/thingino-firmware": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 9522,
+   "first": "2023-10-27",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 1145,
+   "commits365": 4271,
+   "authors365": 81,
+   "burstShare": 0.17,
+   "tags": 48
+  },
+  "api": null
+ },
+ "themanro/ZoomMultistompZDL": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 319,
+   "first": "2026-05-07",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 63,
+   "commits365": 319,
+   "authors365": 3,
+   "burstShare": 0.44,
+   "tags": 0
+  },
+  "api": null
+ },
+ "throwaway31265/free-sleep": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 278,
+   "first": "2025-01-03",
+   "last": "2026-10-05",
+   "daysSinceLast": 54,
+   "commits90": 10,
+   "commits365": 38,
+   "authors365": 10,
+   "burstShare": 0.42,
+   "tags": 0
+  },
+  "api": null
+ },
+ "throwaway96/chariot-autoroot": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 5,
+   "first": "2025-01-07",
+   "last": "2026-03-01",
+   "daysSinceLast": 271,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "throwaway96/dejavuln-autoroot": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 57,
+   "first": "2024-04-20",
+   "last": "2026-03-01",
+   "daysSinceLast": 271,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 10
+  },
+  "api": null
+ },
+ "throwaway96/faultmanager-autoroot": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 17,
+   "first": "2025-01-05",
+   "last": "2026-03-01",
+   "daysSinceLast": 271,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "throwaway96/mvpd-autoroot": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 5,
+   "first": "2025-01-13",
+   "last": "2026-03-01",
+   "daysSinceLast": 271,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "tiehfood/ha-miele-at-lan": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 209,
+   "first": "2026-05-21",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 171,
+   "commits365": 209,
+   "authors365": 15,
+   "burstShare": 0.38,
+   "tags": 71
+  },
+  "api": null
+ },
+ "tigard-tools/tigard": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 131,
+   "first": "2020-05-14",
+   "last": "2026-10-08",
+   "daysSinceLast": 51,
+   "commits90": 1,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 5
+  },
+  "api": null
+ },
+ "timhastie/octatrick-modules": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 190,
+   "first": "2026-09-26",
+   "last": "2026-11-14",
+   "daysSinceLast": 13,
+   "commits90": 190,
+   "commits365": 190,
+   "authors365": 1,
+   "burstShare": 0.92,
+   "tags": 12
+  },
+  "api": null
+ },
+ "tinygrad/tinygrad": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 15949,
+   "first": "2020-10-18",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 1403,
+   "commits365": 4747,
+   "authors365": 106,
+   "burstShare": 0.11,
+   "tags": 16
+  },
+  "api": null
+ },
+ "TinyGregAudio/Model-TG": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 13,
+   "first": "2026-09-30",
+   "last": "2026-10-02",
+   "daysSinceLast": 56,
+   "commits90": 13,
+   "commits365": 13,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "tis24dev/addhOn": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 119,
+   "first": "2026-06-03",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 31,
+   "commits365": 119,
+   "authors365": 2,
+   "burstShare": 0.51,
+   "tags": 103
+  },
+  "api": null
+ },
+ "TJGigs/Bose-SoundTouch-Hybrid": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 129,
+   "first": "2026-05-04",
+   "last": "2026-10-18",
+   "daysSinceLast": 40,
+   "commits90": 4,
+   "commits365": 129,
+   "authors365": 1,
+   "burstShare": 0.48,
+   "tags": 2
+  },
+  "api": null
+ },
+ "tombabolewski/ha-vidaa-tv": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 10,
+   "first": "2026-02-21",
+   "last": "2026-02-22",
+   "daysSinceLast": 279,
+   "commits90": 0,
+   "commits365": 10,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 2
+  },
+  "api": null
+ },
+ "tombabolewski/vidaa-control": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 6,
+   "first": "2026-02-21",
+   "last": "2026-02-22",
+   "daysSinceLast": 279,
+   "commits90": 0,
+   "commits365": 6,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "TomBadash/MouseControl": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 295,
+   "first": "2026-02-24",
+   "last": "2026-10-19",
+   "daysSinceLast": 39,
+   "commits90": 9,
+   "commits365": 295,
+   "authors365": 36,
+   "burstShare": 0.48,
+   "tags": 13
+  },
+  "api": null
+ },
+ "tommyb3ll/FlowCE": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 487,
+   "first": "2025-03-02",
+   "last": "2026-10-24",
+   "daysSinceLast": 34,
+   "commits90": 413,
+   "commits365": 437,
+   "authors365": 6,
+   "burstShare": 0.95,
+   "tags": 28
+  },
+  "api": null
+ },
+ "toniebox-reverse-engineering/teddycloud": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2398,
+   "first": "2023-01-06",
+   "last": "2026-11-02",
+   "daysSinceLast": 25,
+   "commits90": 147,
+   "commits365": 370,
+   "authors365": 21,
+   "burstShare": 0.38,
+   "tags": 48
+  },
+  "api": null
+ },
+ "transcendentsoftware-jd/JiboExperiments": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1689,
+   "first": "2026-03-22",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 366,
+   "commits365": 1689,
+   "authors365": 6,
+   "burstShare": 0.42,
+   "tags": 9
+  },
+  "api": null
+ },
+ "tsightler/ring-mqtt": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 2673,
+   "first": "2019-01-28",
+   "last": "2026-10-26",
+   "daysSinceLast": 32,
+   "commits90": 2,
+   "commits365": 24,
+   "authors365": 1,
+   "burstShare": 0.54,
+   "tags": 47
+  },
+  "api": null
+ },
+ "tstapler/CrossInk": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 921,
+   "first": "2025-12-03",
+   "last": "2026-06-15",
+   "daysSinceLast": 165,
+   "commits90": 0,
+   "commits365": 921,
+   "authors365": 167,
+   "burstShare": 0.29,
+   "tags": 31
+  },
+  "api": null
+ },
+ "Tubbritt/S56K-Expanded-Edition": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 16,
+   "first": "2026-10-21",
+   "last": "2026-11-04",
+   "daysSinceLast": 23,
+   "commits90": 16,
+   "commits365": 16,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 5
+  },
+  "api": null
+ },
+ "tubist2004/ESP32_D-Bus_Adapter": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 7,
+   "first": "2026-01-05",
+   "last": "2026-01-17",
+   "daysSinceLast": 314,
+   "commits90": 0,
+   "commits365": 7,
+   "authors365": 2,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "tylermcm/WonderLanternZ7": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 271,
+   "first": "2026-10-21",
+   "last": "2026-11-27",
+   "daysSinceLast": 1,
+   "commits90": 271,
+   "commits365": 271,
+   "authors365": 1,
+   "burstShare": 0.98,
+   "tags": 2
+  },
+  "api": null
+ },
+ "Tympan/Tympan_Library": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 1542,
+   "first": "2017-02-28",
+   "last": "2026-09-30",
+   "daysSinceLast": 58,
+   "commits90": 1,
+   "commits365": 75,
+   "authors365": 1,
+   "burstShare": 0.69,
+   "tags": 10
+  },
+  "api": null
+ },
+ "Tympan/Tympan_Rev_F_Hardware": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 120,
+   "first": "2024-01-19",
+   "last": "2025-12-26",
+   "daysSinceLast": 336,
+   "commits90": 0,
+   "commits365": 5,
+   "authors365": 3,
+   "burstShare": 1,
+   "tags": 8
+  },
+  "api": null
+ },
+ "udhaykumarbala/cleanyourtv-app": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 820,
+   "first": "2026-10-19",
+   "last": "2026-11-03",
+   "daysSinceLast": 24,
+   "commits90": 820,
+   "commits365": 820,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 30
+  },
+  "api": null
+ },
+ "unknown321/wampy": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 441,
+   "first": "2024-11-30",
+   "last": "2026-06-15",
+   "daysSinceLast": 165,
+   "commits90": 0,
+   "commits365": 41,
+   "authors365": 4,
+   "burstShare": 0.59,
+   "tags": 77
+  },
+  "api": null
+ },
+ "UpsilonNumworks/Upsilon": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 14044,
+   "first": "2015-05-02",
+   "last": "2026-11-15",
+   "daysSinceLast": 12,
+   "commits90": 2,
+   "commits365": 53,
+   "authors365": 3,
+   "burstShare": 0.45,
+   "tags": 65
+  },
+  "api": null
+ },
+ "usenocturne/nocturne": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1330,
+   "first": "2024-09-20",
+   "last": "2026-11-22",
+   "daysSinceLast": 6,
+   "commits90": 44,
+   "commits365": 308,
+   "authors365": 8,
+   "burstShare": 0.31,
+   "tags": 36
+  },
+  "api": null
+ },
+ "usetrmnl/byos_sinatra": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 260,
+   "first": "2024-12-12",
+   "last": "2026-02-17",
+   "daysSinceLast": 283,
+   "commits90": 0,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "usetrmnl/firmware": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1190,
+   "first": "2024-01-16",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 182,
+   "commits365": 497,
+   "authors365": 26,
+   "burstShare": 0.2,
+   "tags": 56
+  },
+  "api": null
+ },
+ "usr-ein/TriMixxx": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 623,
+   "first": "2026-02-13",
+   "last": "2026-11-17",
+   "daysSinceLast": 10,
+   "commits90": 259,
+   "commits365": 623,
+   "authors365": 2,
+   "burstShare": 0.46,
+   "tags": 14
+  },
+  "api": null
+ },
+ "vacuula/fang": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 207,
+   "first": "2025-11-25",
+   "last": "2026-11-07",
+   "daysSinceLast": 20,
+   "commits90": 1,
+   "commits365": 202,
+   "authors365": 10,
+   "burstShare": 0.51,
+   "tags": 5
+  },
+  "api": null
+ },
+ "vedderb/bldc": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 3892,
+   "first": "2014-01-09",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 101,
+   "commits365": 360,
+   "authors365": 24,
+   "burstShare": 0.25,
+   "tags": 75
+  },
+  "api": null
+ },
+ "vedderb/vesc_tool": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 2022,
+   "first": "2017-09-04",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 207,
+   "commits365": 320,
+   "authors365": 13,
+   "burstShare": 0.57,
+   "tags": 0
+  },
+  "api": null
+ },
+ "vellum-dev/vellum": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 452,
+   "first": "2025-12-29",
+   "last": "2026-11-26",
+   "daysSinceLast": 1,
+   "commits90": 65,
+   "commits365": 452,
+   "authors365": 21,
+   "burstShare": 0.23,
+   "tags": 0
+  },
+  "api": null
+ },
+ "vikrapivin/nano5g_bootstub": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 2,
+   "first": "2026-10-26",
+   "last": "2026-10-26",
+   "daysSinceLast": 33,
+   "commits90": 2,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "vikrapivin/nano5g_emCORE": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 1,
+   "first": "2026-10-26",
+   "last": "2026-10-26",
+   "daysSinceLast": 33,
+   "commits90": 1,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "vivier/phomemo-tools": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 106,
+   "first": "2020-12-02",
+   "last": "2026-11-23",
+   "daysSinceLast": 5,
+   "commits90": 8,
+   "commits365": 25,
+   "authors365": 5,
+   "burstShare": 0.56,
+   "tags": 1
+  },
+  "api": null
+ },
+ "Wack0/paid-the-beak": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 3,
+   "first": "2025-07-17",
+   "last": "2026-09-23",
+   "daysSinceLast": 65,
+   "commits90": 1,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "warrenrees/ha_vidaatv": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 97,
+   "first": "2025-12-31",
+   "last": "2026-08-10",
+   "daysSinceLast": 110,
+   "commits90": 0,
+   "commits365": 97,
+   "authors365": 5,
+   "burstShare": 0.37,
+   "tags": 18
+  },
+  "api": null
+ },
+ "warrenrees/myhisense-tv": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 73,
+   "first": "2025-12-31",
+   "last": "2026-08-05",
+   "daysSinceLast": 115,
+   "commits90": 0,
+   "commits365": 73,
+   "authors365": 1,
+   "burstShare": 0.49,
+   "tags": 18
+  },
+  "api": null
+ },
+ "webosbrew/dev-manager-desktop": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 826,
+   "first": "2021-05-21",
+   "last": "2026-11-14",
+   "daysSinceLast": 13,
+   "commits90": 40,
+   "commits365": 83,
+   "authors365": 4,
+   "burstShare": 0.41,
+   "tags": 106
+  },
+  "api": null
+ },
+ "webosbrew/hyperion-webos": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 334,
+   "first": "2021-05-18",
+   "last": "2026-07-06",
+   "daysSinceLast": 144,
+   "commits90": 0,
+   "commits365": 12,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 4
+  },
+  "api": null
+ },
+ "webosbrew/webos-homebrew-channel": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 345,
+   "first": "2021-03-19",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 12,
+   "commits365": 20,
+   "authors365": 3,
+   "burstShare": 0.6,
+   "tags": 22
+  },
+  "api": null
+ },
+ "webosbrew/youtube-webos": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 357,
+   "first": "2021-04-04",
+   "last": "2026-07-19",
+   "daysSinceLast": 131,
+   "commits90": 0,
+   "commits365": 40,
+   "authors365": 4,
+   "burstShare": 0.68,
+   "tags": 28
+  },
+  "api": null
+ },
+ "weinzii/vidaa-edge": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 67,
+   "first": "2025-01-03",
+   "last": "2025-12-03",
+   "daysSinceLast": 359,
+   "commits90": 0,
+   "commits365": 9,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "wheregoes/byd-apps": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "single-author"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 46,
+   "first": "2026-05-19",
+   "last": "2026-10-02",
+   "daysSinceLast": 56,
+   "commits90": 17,
+   "commits365": 46,
+   "authors365": 1,
+   "burstShare": 0.52,
+   "tags": 20
+  },
+  "api": null
+ },
+ "WiiLink24/NewsChannel": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 115,
+   "first": "2025-01-30",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 4,
+   "commits365": 62,
+   "authors365": 3,
+   "burstShare": 0.68,
+   "tags": 0
+  },
+  "api": null
+ },
+ "wltechblog/thingino-installers": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 15,
+   "first": "2026-05-18",
+   "last": "2026-11-23",
+   "daysSinceLast": 4,
+   "commits90": 11,
+   "commits365": 15,
+   "authors365": 1,
+   "burstShare": 0.33,
+   "tags": 0
+  },
+  "api": null
+ },
+ "WonderLantern/wonder-lantern-z30": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 105,
+   "first": "2026-10-08",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 105,
+   "commits365": 105,
+   "authors365": 5,
+   "burstShare": 0.71,
+   "tags": 6
+  },
+  "api": null
+ },
+ "WonderLantern/wonder-lantern-z5": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 86,
+   "first": "2026-11-09",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 86,
+   "commits365": 86,
+   "authors365": 3,
+   "burstShare": 1,
+   "tags": 9
+  },
+  "api": null
+ },
+ "WorldLinkStudio/mpcsample": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 6,
+   "first": "2026-05-31",
+   "last": "2026-06-01",
+   "daysSinceLast": 179,
+   "commits90": 0,
+   "commits365": 6,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 1
+  },
+  "api": null
+ },
+ "X1Plus/X1Plus": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 171,
+   "first": "2024-03-17",
+   "last": "2026-11-19",
+   "daysSinceLast": 8,
+   "commits90": 7,
+   "commits365": 24,
+   "authors365": 4,
+   "burstShare": 0.67,
+   "tags": 11
+  },
+  "api": null
+ },
+ "XCQi/Nikon-1-custom-firmware": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 13,
+   "first": "2026-10-08",
+   "last": "2026-11-10",
+   "daysSinceLast": 17,
+   "commits90": 13,
+   "commits365": 13,
+   "authors365": 2,
+   "burstShare": 0.69,
+   "tags": 7
+  },
+  "api": null
+ },
+ "XinmiaoZhao/NikonFirmwarePatch": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 25,
+   "first": "2026-10-14",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 25,
+   "commits365": 25,
+   "authors365": 2,
+   "burstShare": 0.88,
+   "tags": 9
+  },
+  "api": null
+ },
+ "xtech/fw-openmower-v2": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 296,
+   "first": "2024-10-30",
+   "last": "2026-11-24",
+   "daysSinceLast": 3,
+   "commits90": 16,
+   "commits365": 82,
+   "authors365": 8,
+   "burstShare": 0.33,
+   "tags": 25
+  },
+  "api": null
+ },
+ "yash-srivastava/Overdrive-release": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 2808,
+   "first": "2026-01-28",
+   "last": "2026-11-27",
+   "daysSinceLast": 0,
+   "commits90": 1745,
+   "commits365": 2808,
+   "authors365": 43,
+   "burstShare": 0.54,
+   "tags": 30
+  },
+  "api": null
+ },
+ "yoziru/esphome-tesla-ble": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 403,
+   "first": "2024-06-20",
+   "last": "2026-11-07",
+   "daysSinceLast": 20,
+   "commits90": 58,
+   "commits365": 126,
+   "authors365": 3,
+   "burstShare": 0.35,
+   "tags": 30
+  },
+  "api": null
+ },
+ "yoziru/tesla-ble": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 291,
+   "first": "2023-10-05",
+   "last": "2026-11-07",
+   "daysSinceLast": 20,
+   "commits90": 67,
+   "commits365": 176,
+   "authors365": 6,
+   "burstShare": 0.34,
+   "tags": 47
+  },
+  "api": null
+ },
+ "ytulsiani/furrytails-api": {
+  "checked": "2026-11-27",
+  "status": "maintained",
+  "flags": [
+   "no-release"
+  ],
+  "git": {
+   "reachable": true,
+   "commits": 1,
+   "first": "2026-07-13",
+   "last": "2026-07-13",
+   "daysSinceLast": 138,
+   "commits90": 0,
+   "commits365": 1,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 0
+  },
+  "api": null
+ },
+ "yuliskov/SmartTube": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1164,
+   "first": "2026-02-12",
+   "last": "2026-11-27",
+   "daysSinceLast": 1,
+   "commits90": 286,
+   "commits365": 1164,
+   "authors365": 51,
+   "burstShare": 0.25,
+   "tags": 1082
+  },
+  "api": null
+ },
+ "YvanTT/arTIfiCE": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 32,
+   "first": "2020-09-05",
+   "last": "2026-09-22",
+   "daysSinceLast": 66,
+   "commits90": 2,
+   "commits365": 2,
+   "authors365": 1,
+   "burstShare": 1,
+   "tags": 6
+  },
+  "api": null
+ },
+ "Zac-Kyoti/octatrack-kyoti-fw": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 1161,
+   "first": "2026-07-28",
+   "last": "2026-11-25",
+   "daysSinceLast": 2,
+   "commits90": 1146,
+   "commits365": 1161,
+   "authors365": 5,
+   "burstShare": 0.52,
+   "tags": 8
+  },
+  "api": null
+ },
+ "zednaked/jangada": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 209,
+   "first": "2026-10-02",
+   "last": "2026-10-17",
+   "daysSinceLast": 41,
+   "commits90": 209,
+   "commits365": 209,
+   "authors365": 4,
+   "burstShare": 1,
+   "tags": 23
+  },
+  "api": null
+ },
+ "zynthian/zynthian-ui": {
+  "checked": "2026-11-27",
+  "status": "active",
+  "flags": [],
+  "git": {
+   "reachable": true,
+   "commits": 7216,
+   "first": "2015-05-25",
+   "last": "2026-11-20",
+   "daysSinceLast": 7,
+   "commits90": 226,
+   "commits365": 1576,
+   "authors365": 19,
+   "burstShare": 0.19,
+   "tags": 24
+  },
+  "api": null
+ }
+}

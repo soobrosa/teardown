@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teardown Index</title>
+<style>
+/* VOICE everyday reference, played straight as a 1996 web directory
+   IDEA the classic portal front page: icon buttons, centred search, two columns of bulleted categories, rows of links, hr rules
+   PICTURE the directory itself, with four round 3D icon buttons and a chunky shadowed wordmark of its own
+   COLOUR fixed retro palette in both themes: white page, link blue #0000cc, visited purple, red #cc0000 for NEW!, green #006633 wordmark
+   TYPE Times New Roman for everything, Verdana only for tiny button labels
+   LAYOUT 640px-ish centred column like the original, widening to 900px; phone: categories go to one column */
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#000;font:17px/1.35 "Times New Roman",Times,Georgia,serif;overflow-x:clip}
+a{color:#0000cc}
+a:visited{color:#551a8b}
+a:focus-visible{outline:2px dotted #000;outline-offset:2px}
+.page{max-width:900px;margin:0 auto;padding:12px max(12px,3vw) 30px}
+.mast{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 10px}
+.btns{display:flex;gap:6px}
+.btn{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#000;font:bold 11px Verdana,Arial,sans-serif;width:64px}
+.btn svg{width:56px;height:56px;display:block}
+.btn:visited{color:#000}
+.word{text-align:center;text-decoration:none;display:block;line-height:1}
+.word b{font:900 clamp(34px,7vw,62px)/1 "Arial Black","Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em;color:#006633;text-shadow:2px 2px 0 #c8e6c9,4px 4px 0 #000;font-style:italic}
+.word small{display:block;font:bold 13px Verdana,Arial,sans-serif;color:#000;margin-top:6px;letter-spacing:.02em}
+.ads{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px 18px;text-align:center;margin:10px 0 4px}
+.ads a.big{font-size:20px}
+.ads span{display:block}
+.badge{font:bold 13px Verdana,Arial,sans-serif;border:2px outset #ccc;background:#ffffcc;padding:4px 8px;display:inline-block;text-decoration:none;color:#000}
+.badge:visited{color:#000}
+form{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:12px 0 4px;align-items:center}
+#q{font:16px "Times New Roman",serif;width:min(320px,70vw);padding:3px 4px;border:2px inset #ccc;min-height:30px}
+form button{font:14px Verdana,Arial,sans-serif;padding:3px 12px;border:2px outset #ddd;border-radius:12px;background:#eee;min-height:30px;cursor:pointer}
+form button:active{border-style:inset}
+.links{text-align:center;margin:4px 0}
+.links a{white-space:nowrap}
+.links b a{font-weight:bold}
+.opts{font-size:15px}
+.opts a.on{color:#000;font-weight:bold;text-decoration:none}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin:22px 0 6px;padding:0}
+.cats li{list-style:disc;margin:0 0 20px 22px}
+.cats li::marker{font-size:20px}
+.cats .h{font-size:21px;font-weight:bold}
+.cats .s{font-size:15px;margin-top:2px}
+.x{font-weight:bold;font-size:15px}
+@media(max-width:620px){.cats{grid-template-columns:1fr}.mast{grid-template-columns:1fr}.btns{justify-content:center}.ads{grid-template-columns:1fr}}
+hr{border:0;border-top:2px groove #ddd;margin:16px 0}
+hr.short{width:85%;margin:14px auto}
+.foot{font-size:16px}
+.foot .k{font-weight:bold;color:#000}
+.small{font-size:14px;color:#333;text-align:center;max-width:70ch;margin:10px auto 0}
+.crumb{font-size:18px;margin:16px 0 4px}
+.crumb b{font-size:22px}
+.count{font-size:15px;color:#333}
+h3{font:bold 18px "Times New Roman",serif;margin:18px 0 6px;background:#dcdcdc;padding:2px 6px}
+.subcats{columns:2;column-gap:40px;margin:8px 0 0;padding-left:22px}
+.subcats li{break-inside:avoid;margin-bottom:4px}
+@media(max-width:620px){.subcats{columns:1}}
+ul.sites{padding-left:22px;margin:6px 0}
+ul.sites li{margin:0 0 12px}
+ul.sites li a.t{font-weight:bold}
+.new{color:#cc0000;font:bold 12px Verdana,Arial,sans-serif;font-style:italic;white-space:nowrap}
+.ai{font:bold 11px Verdana,Arial,sans-serif;background:#000;color:#ff0;padding:0 3px;white-space:nowrap;vertical-align:1px}
+.tag{font-size:14px;color:#555}
+.gh{font-size:15px;white-space:normal}
+.note{background:#ffc;border:1px solid #cc9;padding:4px 8px}
+.hs{font-family:Arial,sans-serif;font-size:13px;font-weight:bold;padding:0 4px;border:1px solid;margin-left:3px;background:#fff}.hs-active{color:#060;border-color:#060}.hs-maintained{color:#036;border-color:#036}.hs-finished,.hs-quiet{color:#555;border-color:#999}.hs-stalled{color:#a50;border-color:#a50}.hs-moved,.hs-archived,.hs-unreachable{color:#b00;border-color:#b00}.hr,.hf{font-family:Arial,sans-serif;font-size:13px;color:#444}
+table.ht{border-collapse:collapse;width:100%;font-size:14px}table.ht th,table.ht td{border-bottom:1px solid #ccc;padding:3px 6px;text-align:left;vertical-align:top}table.ht th{background:#ddd}table.ht td:nth-child(3){white-space:nowrap}table.ht th a{color:#000}.hfil a.on{font-weight:bold;color:#000;text-decoration:none}.hf{color:#a50}
+.gh a{font-family:"Courier New",Courier,monospace;font-size:14px;overflow-wrap:anywhere}
+.where{font-size:14px}
+.col{border:2px ridge #ccc;margin:16px auto 4px;max-width:760px;font-size:16px}
+.colh{background:#006633;color:#fff;font:bold 15px Verdana,Arial,sans-serif;padding:3px 8px}
+.colh span{font-weight:normal;font-size:12px;color:#c8e6c9;margin-left:6px}
+.col p{margin:6px 10px 8px}
+.ticker{display:flex;align-items:stretch;border:2px inset #ccc;background:#000;margin:12px 0 6px;min-height:34px}
+.ticker .lab{flex:none;display:flex;align-items:center;background:#cc0000;color:#fff;font:bold 12px Verdana,Arial,sans-serif;padding:0 8px;white-space:nowrap}
+.ticker .win{flex:1;overflow:hidden;position:relative;display:flex;align-items:center}
+.ticker .strip{display:inline-flex;flex:none;white-space:nowrap;will-change:transform}
+.ticker .strip>*,.ticker .strip a{flex:none;min-width:auto}
+.ticker .strip a{color:#ffff00;font:bold 15px "Courier New",Courier,monospace;text-decoration:none;padding:0 18px}
+.ticker .strip a:hover,.ticker .strip a:focus-visible{text-decoration:underline;outline:none}
+.ticker .strip a::before{content:"\2022";color:#ff6f59;margin-right:18px}
+.ticker .strip i{font-style:normal;color:#9f9}
+.ticker button{flex:none;min-width:44px;border:0;border-left:2px outset #666;background:#333;color:#fff;font:bold 13px Verdana,Arial,sans-serif;cursor:pointer}
+.ticker button:focus-visible{outline:2px dotted #ff0;outline-offset:-4px}
+.ticker.still .win{overflow-x:auto}
+.legend{font-size:15px;margin:10px auto 0;max-width:620px}
+.legend li{margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="mast">
+  <div class="btns">
+   <a class="btn" href="#new"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#9ab"/><stop offset="1" stop-color="#456"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#g1)" stroke="#333"/><path d="M28 11l4.5 10 11 1-8.3 7.4 2.5 10.8L28 34.5l-9.7 5.7 2.5-10.8L12.5 22l11-1z" fill="#ffd400" stroke="#8a6d00"/></svg>New</a>
+   <a class="btn" href="#ai"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g2" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff8c0"/><stop offset=".55" stop-color="#e8c84a"/><stop offset="1" stop-color="#8a6d00"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#g2)" stroke="#333"/><rect x="15" y="19" width="26" height="20" rx="4" fill="#ddd" stroke="#222" stroke-width="2"/><circle cx="23" cy="28" r="3" fill="#cc0000"/><circle cx="33" cy="28" r="3" fill="#cc0000"/><path d="M28 19v-6M24 34h8" stroke="#222" stroke-width="2"/><circle cx="28" cy="12" r="2" fill="#222"/></svg>AI Picks</a>
+  </div>
+  <a class="word" href="#top"><b>Teardown&nbsp;Index</b><small>open code for the hardware you own</small></a>
+  <div class="btns">
+   <a class="btn" href="#fight"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g3" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#e88"/><stop offset="1" stop-color="#822"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#g3)" stroke="#333"/><rect x="14" y="16" width="28" height="22" fill="#fff" stroke="#222"/><path d="M17 21h22M17 25h22M17 29h14M17 33h18" stroke="#444"/><path d="M31 41l9-15 4 2-9 15z" fill="#222"/></svg>Pushback</a>
+   <a class="btn" href="#repos"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g4" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#e0f0ff"/><stop offset=".55" stop-color="#58c"/><stop offset="1" stop-color="#124"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#g4)" stroke="#333"/><path d="M20 20l-7 8 7 8M36 20l7 8-7 8M31 17l-6 22" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round"/></svg>Code</a>
+  </div>
+ </div>
+ <div class="ads">
+  <div><a class="big" href="#cars">Fix a 1994 Jeep</a><span>with a $3 Arduino</span></div>
+  <a class="badge" href="#music">Free synth firmware!<br>Click here</a>
+  <div><a class="big" href="#ereaders">Kindle &amp; Kobo</a><span>jailbreaks and KOReader</span></div>
+ </div>
+ <form id="f" role="search"><label for="q" style="position:absolute;left:-9999px">Search</label><input id="q" type="search" autocomplete="off"><button type="submit">Search</button> <a href="#top" id="optl" class="opts">options</a></form>
+ <div class="links opts" id="opts"></div>
+ <div class="ticker" id="tick" role="region" aria-label="Latest headlines"><span class="lab">LATEST</span><div class="win"><div class="strip" id="tickStrip"></div></div><button type="button" id="tickBtn" aria-label="Pause headlines">&#10073;&#10073;</button></div>
+<div class="links" id="toplinks"></div>
+ <div id="view"></div>
+ <hr>
+ <div class="links foot" id="foot"></div>
+ <hr class="short">
+ <div class="links foot"><a href="#about">About this Index</a> - <a href="#how">How to Read a Listing</a> - <a href="#repos">All Code Repositories</a> - <a href="#health">Repo Health</a> - <a href="#archive">Archive</a> - <a href="#top">Top</a></div>
+ <p class="small">Not affiliated with any company or project listed. Titles link to the reporting; code links were checked against GitHub on <span id="chk"></span>. Some projects can brick hardware or break local law; read their own warnings first.</p>
+</div>
+<script src="data.js"></script>
+<script src="health.js"></script>
+<script>
+{
+const TAGX={ai:'AI-assisted',sec:'Security',mod:'Firmware & Homebrew',repair:'Repair',fight:'Pushback'};
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const catOf=id=>CATS.find(c=>c.id===id);
+const view=document.getElementById('view'),q=document.getElementById('q');
+let tag='all',pending=null;
+const pass=e=>!e.arch&&(tag==='all'||e.tags.includes(tag));
+const n=(c,s)=>E.filter(e=>e.c===c&&(!s||e.s===s)&&pass(e)).length;
+const H=(typeof HEALTH!=='undefined')?HEALTH:{};
+const HS={active:'commits in the last 90 days',maintained:'commits or a release in the last year',finished:'no recent code, but maintainers still answer issues',quiet:'no commits for a year; long history with releases',stalled:'no commits for a year',moved:'README points to a successor',archived:'archived by its owner',unreachable:'could not be fetched at the last check'};
+const health=(r,e)=>{const h=H[r];if(!h)return '';const bits=[];if(h.a>1)bits.push(h.a+' devs');if(h.k)bits.push(h.k+' active forks');if(h.p)bits.push(h.p+' outside PRs');const fl=h.f.filter(f=>f!=='no-release'||(e.tags||[]).includes('mod'));return ' <small class="hs hs-'+h.s+'" title="'+esc((HS[h.s]||'')+(h.d?'; last commit '+h.d:'')+'; checked '+h.c)+'">'+h.s+'</small>'+(bits.length?'<small class="hr"> '+bits.join(', ')+'</small>':'')+(fl.length?'<small class="hf"> '+fl.join(', ')+'</small>':'')};
+const repoLinks=e=>e.gh.length?' <span class="gh">['+e.gh.map(r=>{const gl=r.startsWith('gitlab:');const p=gl?r.slice(7):r;return '<a href="https://'+(gl?'gitlab.com/':'github.com/')+esc(p)+'">'+(gl?'GitLab: ':'GitHub: ')+esc(p)+'</a>'+health(r,e)}).join(' | ')+']</span>':'';
+const site=(e,where)=>'<li><a class="t" href="'+esc(e.u)+'">'+esc(e.t)+'</a>'+(NEWRX.test(e.d)?' <span class="new">NEW!</span>':'')+(e.tags.includes('ai')?' <span class="ai" title="AI-assisted">AI</span>':'')+' - '+esc(e.x)+' <span class="tag">('+esc(e.d)+(e.tags.filter(t=>t!=='ai').length?'; '+e.tags.filter(t=>t!=='ai').map(t=>TAGX[t]).join(', '):'')+')</span>'+repoLinks(e)+(where?'<br><span class="where">More: <a href="#'+e.c+'">'+esc(catOf(e.c).name)+'</a>: '+esc(e.s)+'</span>':'')+'</li>';
+const XTRA={consoles:1,music:1,cars:1};
+function opts(){document.getElementById('opts').innerHTML='Show: '+[['all','Everything']].concat(Object.entries(TAGX)).map(([k,v])=>'<a href="#top" data-t="'+k+'"'+(tag===k?' class="on"':'')+'>'+v+'</a>').join(' - ')}
+document.getElementById('opts').addEventListener('click',ev=>{const a=ev.target.closest('a[data-t]');if(!a)return;ev.preventDefault();tag=a.dataset.t;try{localStorage.setItem('tdx-tag',tag)}catch(_){}render()});
+document.getElementById('optl').addEventListener('click',ev=>{ev.preventDefault();document.getElementById('opts').scrollIntoView({block:'center'})});
+document.getElementById('toplinks').innerHTML=['Home Assistant|home','Switch 2|consoles','Tesla|cars','CAN bus|cars','Elektron|music','FM-1|music','Bambu|pcs','LG TVs|tvs','Robot Vacuums|home','Kindle|ereaders'].map(x=>{const[a,b]=x.split('|');return '<a href="#'+b+'" data-q="'+a+'">'+a+'</a>'}).join(' - ')+'<br><a href="#new">What&#39;s New</a> - <a href="#ai">AI Picks</a> - <a href="#fight">Today&#39;s Pushback</a> - <b><a href="#repos">Code</a></b> - <b><a href="#health">Repo Health</a></b>';
+document.getElementById('toplinks').addEventListener('click',ev=>{const a=ev.target.closest('a[data-q]');if(!a)return;ev.preventDefault();q.value=a.dataset.q;render()});
+document.getElementById('foot').innerHTML='<span class="k">Browse by kind</span> '+Object.entries(TAGX).map(([k,v])=>'<a href="#top" data-t="'+k+'">'+v+'</a>').join(' - ')+'<br><span class="k">Hot devices</span> '+['Jeep Cherokee','DJI Romo','SP-404MKII','Model:Cycles','FM-1','Nest Thermostat','AirPort'].map(w=>'<a href="#top" data-q="'+w+'">'+w+'</a>').join(' - ');
+document.getElementById('foot').addEventListener('click',ev=>{const a=ev.target.closest('a');if(!a)return;if(a.dataset.t){ev.preventDefault();tag=a.dataset.t;render()}else if(a.dataset.q){ev.preventDefault();q.value=a.dataset.q;render()}});
+document.getElementById('f').addEventListener('submit',ev=>{ev.preventDefault();render()});
+function home(){
+ const C=null; // weekly column lives in the PR report since the repo-only rule (27 Nov 2026)
+ view.innerHTML=(C?'<div class="col"><div class="colh">This Week in Teardowns <span>'+esc(C.date)+'</span></div><p><b>'+esc(C.title)+'.</b> '+esc(C.body[0])+' <a href="#column">Full column...</a></p></div>':'')+'<ul class="cats">'+CATS.filter(c=>n(c.id)).map(c=>{const subs=c.subs.filter(s=>n(c.id,s)).slice(0,3);return '<li><div class="h"><a href="#'+c.id+'">'+esc(c.name)+'</a>'+(XTRA[c.id]?' <span class="x">[<a href="#'+c.id+'">Xtra!</a>]</span>':'')+'</div><div class="s">'+subs.map(s=>'<a href="#'+c.id+'" data-s="'+esc(s)+'">'+esc(s)+'</a>').join(', ')+'...</div></li>'}).join('')+'<li><div class="h"><a href="#repos">Code Repositories</a></div><div class="s"><a href="#repos">GitHub</a>, <a href="#repos">GitLab</a>, <a href="#ai">AI-Assisted</a>...</div></li></ul>';
+}
+function cat(id,focus){
+ const c=catOf(id);const list=E.filter(e=>e.c===id&&pass(e));
+ view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>'+esc(c.name)+'</b> <span class="count">('+list.length+' listings)</span></p><p>'+esc(c.blurb)+'</p><h3>Categories</h3><ul class="subcats">'+c.subs.map((s,k)=>n(id,s)?'<li><a href="#'+id+'" data-jump="g'+k+'">'+esc(s)+'</a> ('+n(id,s)+')</li>':'').join('')+'</ul>'+
+ (list.length?c.subs.map((s,k)=>{const g=list.filter(e=>e.s===s);return g.length?'<h3 id="g'+k+'">'+esc(s)+'</h3><ul class="sites">'+g.map(e=>site(e,false)).join('')+'</ul>':''}).join(''):'<p>No listings under this filter. <a href="#'+id+'" data-t="all">Show everything</a>.</p>');
+ if(focus){const el=document.getElementById('g'+c.subs.indexOf(focus));if(el)el.scrollIntoView()}else window.scrollTo(0,0);
+}
+function flat(title,list,blurb){view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>'+title+'</b> <span class="count">('+list.length+' listings)</span></p>'+(blurb?'<p>'+blurb+'</p>':'')+'<ul class="sites">'+list.map(e=>site(e,true)).join('')+'</ul>';window.scrollTo(0,0)}
+function columns(){view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>This Week in Teardowns</b> <span class="count">('+COLUMNS.length+' columns)</span></p>'+COLUMNS.map(C=>'<h3>'+esc(C.date)+': '+esc(C.title)+'</h3>'+C.body.map(p=>'<p>'+esc(p)+'</p>').join('')+(C.links&&C.links.length?'<p class="where">Read more: '+C.links.map(([t,u])=>'<a href="'+esc(u)+'">'+esc(t)+'</a>').join(' - ')+'</p>':'')).join('');window.scrollTo(0,0)}
+function repos(){const all=E.filter(e=>!e.arch&&e.gh.length);view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>Code Repositories</b> <span class="count">('+new Set(all.flatMap(e=>e.gh)).size+' repositories)</span></p><p>Every public repository in the index, by category. Each one was checked to exist on '+esc(CHECKED)+'. <a href="#health">Repo Health: all repos rated, sortable</a>.</p>'+CATS.map(c=>{const g=all.filter(e=>e.c===c.id);return g.length?'<h3>'+esc(c.name)+'</h3><ul class="sites">'+g.map(e=>'<li><a class="t" href="'+esc(e.u)+'">'+esc(e.t)+'</a>'+repoLinks(e)+'</li>').join('')+'</ul>':''}).join('');window.scrollTo(0,0)}
+function about(){view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>About this Index</b></p><p>A directory of maintained, open code you can apply to hardware you own: custom firmware, jailbreaks and roots for your own device, apps, drivers, Home Assistant integrations, editors, mods and repair tools, across cars, consoles, synthesizers, televisions, vacuums, appliances, e-readers, printers and devices whose makers shut the servers off.</p><p><b>Inclusion rule:</b> every listing links to a GitHub repository with a commit or release in the last twelve months that an owner can install, flash, run or build. News, blog posts, lawsuits, write-ups, proof-of-concept exploits, datasets and novelty ports are not listed. Tools for theft, emissions or activation-lock bypass, paid-feature unlocks, DRM removal and medical dosing are never listed; PS5 exploit tools are left out.</p><p>The list is re-checked every week: a repo that goes quiet for a year, is archived or stops being something owners can use drops off. The Repo Health page shows the last commit of every repo.</p>'+legend();window.scrollTo(0,0)}
+const legend=()=>'<h3 id="how">How to Read a Listing</h3><ul class="legend"><li><span class="new">NEW!</span> reported in October or November 2026</li><li><span class="ai">AI</span> a coding agent or LLM did part of the work, according to the source</li><li>[GitHub: owner/repo] public code, checked to exist</li><li>Repo health, after each repo: <span class="hs hs-active">active</span> commits in the last 90 days; <span class="hs hs-maintained">maintained</span> commits or a release this year; <span class="hs hs-finished">finished</span> quiet code but maintainers still answer; <span class="hs hs-quiet">quiet</span> no commits for a year, long history with releases; <span class="hs hs-stalled">stalled</span> no commits for a year; <span class="hs hs-moved">moved</span> / <span class="hs hs-archived">archived</span> look for the successor. Then reach (human devs this year, forks with their own work, merged outside pull requests) and warnings: <i>single-author</i>, <i>burst-then-stop</i> (most of a year of work in one month), <i>no-release</i> (shown for mods only), <i>no-licence</i>. Stars are not counted.</li><li>(date; kinds) when it was reported and what sort of work it is: Security, Firmware &amp; Homebrew, Repair, Pushback</li></ul>';
+function search(term){
+ const w=term.toLowerCase().split(/\s+/).filter(Boolean);
+ const cats=CATS.flatMap(c=>c.subs.map(s=>({c,s}))).filter(({c,s})=>n(c.id,s)&&w.every(x=>(c.name+' '+s).toLowerCase().includes(x)));
+ const hits=E.filter(pass).filter(e=>w.every(x=>(e.t+' '+e.x+' '+e.s+' '+catOf(e.c).name+' '+e.gh.join(' ')).toLowerCase().includes(x)));
+ view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>Search Results</b> for <i>'+esc(term)+'</i></p><h3>Category Matches ('+cats.length+')</h3>'+(cats.length?'<ul class="sites">'+cats.map(({c,s})=>'<li><a href="#'+c.id+'" data-s="'+esc(s)+'">'+esc(c.name)+': '+esc(s)+'</a></li>').join('')+'</ul>':'<p>None.</p>')+'<h3>Site Matches ('+hits.length+')</h3>'+(hits.length?'<ul class="sites">'+hits.map(e=>site(e,true)).join('')+'</ul>':'<p>No sites matched. Try a brand like <i>LG</i>, a device like <i>FM-1</i>, or a tool like <i>Codex</i>.</p>');
+}
+view.addEventListener('click',ev=>{const a=ev.target.closest('a');if(!a)return;if(a.dataset.jump){ev.preventDefault();const el=document.getElementById(a.dataset.jump);if(el)el.scrollIntoView()}else if(a.dataset.s){pending=a.dataset.s;q.value='';if(location.hash==='#'+a.getAttribute('href').slice(1)){ev.preventDefault();render()}}else if(a.dataset.t){ev.preventDefault();tag=a.dataset.t;render()}});
+let hsort='status',hfil='';
+const HORD=['active','maintained','finished','quiet','stalled','moved','archived','unreachable'];
+function healthPage(){const rows=[];for(const e of E){if(e.arch)continue;for(const r of e.gh){if(!rows.some(x=>x.r===r))rows.push({r,e,h:H[r]||{s:'unchecked',f:[],d:null,a:null,k:null,p:null}})}}
+ const cnt={};rows.forEach(x=>cnt[x.h.s]=(cnt[x.h.s]||0)+1);const fl={};rows.forEach(x=>x.h.f.forEach(f=>fl[f]=(fl[f]||0)+1));
+ let list=rows.filter(x=>!hfil||x.h.s===hfil||x.h.f.includes(hfil));
+ const key={status:x=>HORD.indexOf(x.h.s)*1e9-(x.h.d?Date.parse(x.h.d)/864e5:0),last:x=>-(x.h.d?Date.parse(x.h.d):0),devs:x=>-(x.h.a||0),repo:x=>x.r.toLowerCase(),cat:x=>catOf(x.e.c).name}[hsort];
+ list.sort((a,b)=>{const x=key(a),y=key(b);return x<y?-1:x>y?1:0});
+ const any=Object.values(H)[0];
+ view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>Repo Health</b> <span class="count">('+list.length+' of '+rows.length+' repositories)</span></p><p>Every linked repository, rated from its git history'+(any?' on '+esc(any.c):'')+'. Status by last commit: <b>active</b> within 90 days, <b>maintained</b> within a year, <b>quiet</b> older but with a long history and tagged versions, <b>stalled</b> otherwise. Devs = human commit authors in the last 12 months. Forks, outside pull requests, licence and archived/moved status are added by the GitHub API in the weekly run.</p><p class="hfil">Show: <a href="#health" data-hf=""'+(hfil?'':' class="on"')+'>All ('+rows.length+')</a>'+HORD.filter(s=>cnt[s]).map(s=>' - <a href="#health" data-hf="'+s+'"'+(hfil===s?' class="on"':'')+'>'+s+' ('+cnt[s]+')</a>').join('')+Object.keys(fl).sort().map(f=>' - <a href="#health" data-hf="'+f+'"'+(hfil===f?' class="on"':'')+'><i>'+f+'</i> ('+fl[f]+')</a>').join('')+'</p>'+
+ '<table class="ht"><tr>'+[['repo','Repository'],['status','Status'],['last','Last commit'],['devs','Devs'],['','Forks / PRs*'],['','Warnings'],['cat','Listing']].map(([k,t])=>'<th>'+(k?'<a href="#health" data-hs="'+k+'">'+t+(hsort===k?' &#9660;':'')+'</a>':t)+'</th>').join('')+'</tr>'+
+ list.map(({r,e,h})=>{const gl=r.startsWith('gitlab:');const pth=gl?r.slice(7):r;return '<tr><td><a href="https://'+(gl?'gitlab.com/':'github.com/')+esc(pth)+'">'+esc(pth)+'</a></td><td><span class="hs hs-'+h.s+'" title="'+esc(HS[h.s]||'')+'">'+h.s+'</span></td><td>'+(h.d||'')+'</td><td>'+(h.a??'')+'</td><td>'+(h.k==null&&h.p==null?'<span class="hr" title="filled by the GitHub API in the weekly run"><span class="hr">after API run</span>ndash;</span>':(h.k||0)+' / '+(h.p||0))+'</td><td class="hf">'+h.f.join(', ')+'</td><td><a href="#'+e.c+'" data-s="'+esc(e.s)+'">'+esc(catOf(e.c).name)+'</a>: '+esc(e.t)+'</td></tr>'}).join('')+'</table>';window.scrollTo(0,0)}
+view.addEventListener('click',ev=>{const a=ev.target.closest('a[data-hs],a[data-hf]');if(!a)return;ev.preventDefault();if(a.dataset.hs)hsort=a.dataset.hs;else hfil=a.dataset.hf;healthPage()});
+const raw=(f)=>E.filter(e=>!e.arch&&f(e)).length;
+function emptyUnderFilter(h,term){if(tag==='all')return false;
+ if(term){const w=term.toLowerCase().split(/\s+/).filter(Boolean);const m=e=>w.every(x=>(e.t+' '+e.x+' '+e.s+' '+catOf(e.c).name+' '+e.gh.join(' ')).toLowerCase().includes(x));return !E.filter(pass).some(m)&&raw(m)>0}
+ if(catOf(h)){const f=pending?e=>e.c===h&&e.s===pending:e=>e.c===h;return !E.filter(pass).some(f)&&raw(f)>0}
+ if(h==='new'){return !E.filter(pass).some(e=>NEWRX.test(e.d))}
+ return false}
+function render(){
+ const term0=q.value.trim(),h0=location.hash.slice(1);let was=null;
+ if(emptyUnderFilter(h0,term0)){was=tag;tag='all'}
+ opts();
+ const term=q.value.trim();
+ if(term){search(term);resetNote(was);return}
+ const h=location.hash.slice(1);
+ if(catOf(h)){cat(h,pending);pending=null}
+ else if(h==='new')flat('What&#39;s New',E.filter(e=>NEWRX.test(e.d)&&pass(e)),'Everything reported in October and November 2026.');
+ else if(h==='ai')flat('AI Picks',E.filter(e=>!e.arch&&e.tags.includes('ai')),'Work where a coding agent or chatbot did part of the reverse engineering, according to the source.');
+ else if(h==='fight')flat('Today&#39;s Pushback',E.filter(e=>!e.arch&&e.tags.includes('fight')),'Takedowns, forum bans, API shutdowns and forced updates.');
+ else if(h==='repos')repos();
+ else if(h==='health')healthPage();
+ else if(h==='column')columns();
+ else if(h==='archive')flat('Archive',E.filter(e=>e.arch),'Older or resolved listings, kept for reference.');
+ else if(h==='about'||h==='how'){about();if(h==='how')document.getElementById('how').scrollIntoView()}
+ else home();
+ resetNote(was);
+}
+function resetNote(was){if(!was)return;const c=view.querySelector('.crumb');const html='<p class="note">Nothing here under the <b>'+esc(TAGX[was]||was)+'</b> filter, so the filter is now <b>Everything</b>.</p>';c?c.insertAdjacentHTML('afterend',html):view.insertAdjacentHTML('afterbegin',html);try{localStorage.setItem('tdx-tag','all')}catch(_){}}
+window.addEventListener('hashchange',()=>{q.value='';render()});
+// Same-page links fire no hashchange: re-render ourselves. Clear restored search text on load.
+document.addEventListener('click',ev=>{const a=ev.target.closest('a[href^="#"]');if(!a||ev.defaultPrevented||ev.metaKey||ev.ctrlKey)return;const h=a.getAttribute('href');if(h===location.hash||(h==='#top'&&!location.hash)){ev.preventDefault();q.value='';if(h!=='#how')window.scrollTo(0,0);render()}});
+window.addEventListener('load',()=>{if(q.value){q.value='';render()}});
+try{const t=localStorage.getItem('tdx-tag');if(t&&(t==='all'||TAGX[t]))tag=t}catch(_){}
+document.getElementById('chk').textContent=CHECKED;
+if(!E.some(e=>e.arch))document.querySelectorAll('a[href="#archive"]').forEach(a=>{const t=a.nextSibling;if(t&&t.nodeType===3)t.remove();a.remove()});
+render();
+/* scrolling headlines: plain JS, requestAnimationFrame; never blocks the page */
+try{(()=>{
+ const box=document.getElementById('tick'),strip=document.getElementById('tickStrip'),btn=document.getElementById('tickBtn');
+ const mon=d=>/^Nov/.test(d)?2:/^Oct/.test(d)?1:0;
+ const items=E.filter(e=>!e.arch&&NEWRX.test(e.d)).sort((a,b)=>mon(b.d)-mon(a.d)||a.i-b.i);
+ if(!items.length){box.hidden=true;return}
+ const one=items.map(e=>'<a href="'+esc(e.u)+'"><i>'+esc(e.d.toUpperCase())+'</i> '+esc(e.t)+'</a>').join('');
+ strip.innerHTML=one+'<span aria-hidden="true" style="display:inline-flex;flex:none">'+one.replace(/<a /g,'<a tabindex="-1" ')+'</span>';
+ const still=window.matchMedia&&window.requestAnimationFrame?matchMedia('(prefers-reduced-motion: reduce)'):{matches:true};
+ let x=0,half=0,last=0,hold=false,paused=false;
+ const SPEED=55;
+ const measure=()=>{half=strip.scrollWidth/2};
+ const frame=t=>{
+  const dt=last?Math.min(t-last,100)/1000:0;last=t;
+  if(!hold&&!paused&&!still.matches&&half>0){x-=SPEED*dt;if(-x>=half)x+=half;strip.style.transform='translateX('+x.toFixed(1)+'px)'}
+  requestAnimationFrame(frame);
+ };
+ const setStill=()=>{box.classList.toggle('still',still.matches);btn.hidden=still.matches;if(still.matches){x=0;strip.style.transform=''}};
+ box.addEventListener('mouseenter',()=>{hold=true});
+ box.addEventListener('mouseleave',()=>{hold=false});
+ box.addEventListener('focusin',ev=>{if(ev.target!==btn)hold=true});
+ box.addEventListener('focusout',()=>{hold=false});
+ btn.addEventListener('click',()=>{paused=!paused;btn.innerHTML=paused?'&#9654;':'&#10073;&#10073;';btn.setAttribute('aria-label',paused?'Play headlines':'Pause headlines')});
+ if(still.addEventListener)still.addEventListener('change',setStill);
+ if(window.ResizeObserver){const ro=new ResizeObserver(measure);ro.observe(strip)}else window.addEventListener('resize',measure);
+ setStill();measure();if(window.requestAnimationFrame)requestAnimationFrame(frame);
+})()}catch(err){const t=document.getElementById('tick');if(t)t.hidden=true}
+}
+</script>
+</body>
+</html>

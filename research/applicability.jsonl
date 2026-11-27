@@ -1,0 +1,629 @@
+{"repo": "007revad/Synology_HDD_db", "apply": "yes", "kind": "mod-plugin", "why": "Script adds drives to Synology compatibility DB"}
+{"repo": "0xMH/fichero-printer", "apply": "yes", "kind": "app-client", "why": "Web GUI and CLI for Fichero D11s label printer"}
+{"repo": "14sea/Cyclone_CRAM_Mapper", "apply": "no", "kind": "writeup", "why": "FPGA bitstream reverse-engineering research"}
+{"repo": "18nelli18/Modded-Cycles", "apply": "yes", "kind": "firmware", "why": "Community OS for Model:Cycles via web flasher"}
+{"repo": "ADevWithAnIdea/agx-re", "apply": "no", "kind": "writeup", "why": "Reverse-engineering research on Apple AGX GPU"}
+{"repo": "AL-255/FM-1-RE", "apply": "no", "kind": "writeup", "why": "Firmware RE research; main has no firmware"}
+{"repo": "AR-D-R/BYD-Multi-Patcher", "apply": "yes", "kind": "mod-plugin", "why": "Patches Spotify, Waze, ABRP for BYD head units"}
+{"repo": "AgOpenGPS-Official/AgOpenGPS", "apply": "yes", "kind": "app-client", "why": "Autosteer and section control software for tractors"}
+{"repo": "AgOpenGPS-Official/Boards", "apply": "yes", "kind": "hardware-mod", "why": "PCB and firmware for AgOpenGPS hardware"}
+{"repo": "AlexTransit/vender", "apply": "yes", "kind": "firmware", "why": "Open vending machine controller software"}
+{"repo": "AlexxIT/go2rtc", "apply": "yes", "kind": "integration", "why": "Local camera streaming app supporting many camera protocols"}
+{"repo": "AndBondStyle/niimprint", "apply": "yes", "kind": "app-client", "why": "Python client for Niimbot label printers"}
+{"repo": "Anime4000/RTL960x", "apply": "yes", "kind": "firmware", "why": "Modded firmware and tools for RTL960x GPON sticks"}
+{"repo": "Ansub/tv-detox", "apply": "yes", "kind": "debloat", "why": "Guided debloat scripts and launcher for old Android TVs"}
+{"repo": "Arksine/moonraker", "apply": "yes", "kind": "app-client", "why": "API server for Klipper printers"}
+{"repo": "AsahiLinux/linux", "apply": "yes", "kind": "os", "why": "Asahi kernel for Apple Silicon Macs"}
+{"repo": "AsahiLinux/m1n1", "apply": "yes", "kind": "firmware", "why": "Bootloader for Linux on Apple Silicon"}
+{"repo": "Asmir1975/homeconnect_local_hass-UI", "apply": "yes", "kind": "integration", "why": "Local Home Assistant integration for Bosch/Siemens/Neff appliances"}
+{"repo": "AsteroidOS/AsteroidOSSync", "apply": "yes", "kind": "app-client", "why": "Android sync app for AsteroidOS watches"}
+{"repo": "AsteroidOS/asteroid", "apply": "yes", "kind": "os", "why": "Open smartwatch OS for old Wear OS watches"}
+{"repo": "Atmosphere-NX/Atmosphere", "apply": "yes", "kind": "firmware", "why": "Custom firmware for Nintendo Switch"}
+{"repo": "BandarLabs/Cobalt", "apply": "yes", "kind": "mod-plugin", "why": "App store, launcher and runtime installed on Kobo readers"}
+{"repo": "Bouni/BSH-Board", "apply": "yes", "kind": "hardware-mod", "why": "PCB to interface ESPHome with BSH appliance D-Bus"}
+{"repo": "Bretteroo/Sonora", "apply": "yes", "kind": "app-client", "why": "Self-hosted web controller for Sonos"}
+{"repo": "CE-Programming/toolchain", "apply": "yes", "kind": "library", "why": "Toolchain to build programs for TI-84 Plus CE"}
+{"repo": "CSS-Electronics/can-bus-reverse-engineering-skills", "apply": "yes", "kind": "other", "why": "Agent skills to decode own car's CAN signals"}
+{"repo": "CUB3D/ipod_sun", "apply": "no", "kind": "poc", "why": "Code-execution exploit for iPod nano 6G/7G"}
+{"repo": "CauldronDevelopmentLLC/oh-brother", "apply": "yes", "kind": "repair-tool", "why": "Cross-platform Brother printer firmware updater"}
+{"repo": "Cd1s/EngineX-OS", "apply": "yes", "kind": "os", "why": "Custom OS for Denon, Numark, Rane standalone units"}
+{"repo": "ChiaraCannolee/thermal-pocket-printer-basic", "apply": "yes", "kind": "app-client", "why": "CLI and web app to print to DP-L1S printer"}
+{"repo": "ChrisTitusTech/lg-debloat", "apply": "yes", "kind": "debloat", "why": "Debloat script and custom Home for rooted LG TVs"}
+{"repo": "ClemensElflein/OpenMower", "apply": "yes", "kind": "hardware-mod", "why": "Hardware and software to retrofit robot mowers with RTK"}
+{"repo": "ClemensElflein/open_mower_ros", "apply": "yes", "kind": "firmware", "why": "ROS software stack running on OpenMower robots"}
+{"repo": "CrealityOfficial/K1_Series_Klipper", "apply": "yes", "kind": "firmware", "why": "Klipper source for Creality K1 printers"}
+{"repo": "DangerousPrototypes/BusPirate5-firmware", "apply": "yes", "kind": "firmware", "why": "Firmware for Bus Pirate 5 and 6"}
+{"repo": "Dasharo/coreboot", "apply": "yes", "kind": "firmware", "why": "Open coreboot firmware for supported PCs"}
+{"repo": "DeadActive/hortator", "apply": "yes", "kind": "firmware", "why": "Drum-machine custom firmware for FM-1 with web installer"}
+{"repo": "DeathCamel58/denon-reverse-engineering", "apply": "no", "kind": "writeup", "why": "Documentation site on Denon/inMusic firmware"}
+{"repo": "DeebotUniverse/client.py", "apply": "yes", "kind": "library", "why": "Python client library for Ecovacs Deebot vacuums"}
+{"repo": "Deep-Symmetry/beat-link", "apply": "yes", "kind": "library", "why": "Java library talking to Pioneer DJ Link players"}
+{"repo": "Deep-Symmetry/beat-link-trigger", "apply": "yes", "kind": "integration", "why": "Bridges Pioneer DJ gear to lighting, video, DAWs"}
+{"repo": "Deep-Symmetry/crate-digger", "apply": "yes", "kind": "library", "why": "Library fetching and parsing rekordbox exports from players"}
+{"repo": "Deep-Symmetry/dysentery", "apply": "no", "kind": "poc", "why": "Protocol exploration and packet analysis tool"}
+{"repo": "Doridian/OpenBambuAPI", "apply": "no", "kind": "writeup", "why": "Protocol documentation for Bambu printers"}
+{"repo": "EleDes/RIGOL_DHO800-900_MHO900_Webcontrol", "apply": "yes", "kind": "mod-plugin", "why": "Modified Webcontrol app for Rigol scopes"}
+{"repo": "EliseZeroTwo/ml1hax", "apply": "no", "kind": "poc", "why": "Tegra X2 and Magic Leap exploits with write-ups"}
+{"repo": "Empi9245/Sidee", "apply": "yes", "kind": "app-client", "why": "Local tool installing web-app launcher tiles on VIDAA TVs"}
+{"repo": "FULU-Foundation/OrcaSlicer-bambulab", "apply": "yes", "kind": "app-client", "why": "OrcaSlicer fork restoring Bambu network printing"}
+{"repo": "Fardin7798/Spider-Tv-Launcher", "apply": "yes", "kind": "app-client", "why": "Lightweight ad-free Android TV launcher with debloat"}
+{"repo": "Free-Ink/freeink-sdk", "apply": "yes", "kind": "library", "why": "SDK for building firmware for e-paper readers"}
+{"repo": "GRiMMBIENT/grimm", "apply": "yes", "kind": "firmware", "why": "Dark-ambient custom firmware for FM-1"}
+{"repo": "GaryOderNichts/OpenDMCUFirm", "apply": "yes", "kind": "firmware", "why": "Replacement Wii U DMCU firmware fixing colour bleed"}
+{"repo": "GaryOderNichts/evWii", "apply": "yes", "kind": "mod-plugin", "why": "Aroma plugin improving Wii U vWii mode"}
+{"repo": "Gathin23/cleanyourtv", "apply": "yes", "kind": "debloat", "why": "ADB debloat kit and launcher for Android TVs"}
+{"repo": "Gezine/CivSwitch", "apply": "no", "kind": "poc", "why": "exploit proof of concept"}
+{"repo": "Gezine/Y2JB", "apply": "no", "kind": "excluded-safety", "why": "editor rule: PS5 news-only / leaked keys"}
+{"repo": "Ghillermo/CIRCUITS-HACKS-RC", "apply": "no", "kind": "other", "why": "Empty redirect stub; project moved to another repo"}
+{"repo": "GlasgowEmbedded/glasgow", "apply": "yes", "kind": "app-client", "why": "Software for Glasgow interface tool"}
+{"repo": "GravityLinux/linux", "apply": "no", "kind": "other", "why": "Unsupported research kernel fork, not owner-ready"}
+{"repo": "HexRaysSA/ida-mcp", "apply": "no", "kind": "other", "why": "IDA MCP server for reverse engineering"}
+{"repo": "HoerTech-gGmbH/openMHA", "apply": "yes", "kind": "library", "why": "Open hearing-aid signal processing software"}
+{"repo": "Holzhaus/rekordcrate", "apply": "yes", "kind": "library", "why": "Rust library and CLI parsing CDJ USB exports"}
+{"repo": "Hypfer/Valetudo", "apply": "yes", "kind": "app-client", "why": "Local-only cloud replacement for robot vacuums"}
+{"repo": "Hypfer/valetudo-companion", "apply": "yes", "kind": "app-client", "why": "Android app to find and provision Valetudo robots"}
+{"repo": "Hypfer/valetudo-crl200s-root", "apply": "yes", "kind": "jailbreak-root", "why": "Root tooling for CRL-200S-based vacuums"}
+{"repo": "Hypfer/valetudo-helper-felroot", "apply": "yes", "kind": "jailbreak-root", "why": "FEL tool for rooting vacuum robots for Valetudo"}
+{"repo": "ID-VerNe/dilink-auto-android", "apply": "yes", "kind": "app-client", "why": "Maintained DiLink-Auto fork tuned for DiLink 4.0 cars"}
+{"repo": "InfiniTimeOrg/InfiniSim", "apply": "no", "kind": "other", "why": "PC simulator for InfiniTime development"}
+{"repo": "InfiniTimeOrg/InfiniTime", "apply": "yes", "kind": "firmware", "why": "Open firmware for PineTime"}
+{"repo": "Ircama/ELM327-emulator", "apply": "no", "kind": "other", "why": "Emulates an OBD adapter and ECUs for testing"}
+{"repo": "ItsRiprod/DeskThing", "apply": "yes", "kind": "os", "why": "Alternative OS/desk assistant for Car Thing"}
+{"repo": "JoeyEamigh/flashthing", "apply": "yes", "kind": "repair-tool", "why": "Tool to flash the Spotify Car Thing"}
+{"repo": "JohanDegraeve/xdripswift", "apply": "yes", "kind": "app-client", "why": "iOS CGM display app"}
+{"repo": "Jon-Vii/marigold-os", "apply": "yes", "kind": "firmware", "why": "Open firmware for Xteink X4 and X3"}
+{"repo": "JurajNyiri/HomeAssistant-Tapo-Control", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for Tapo cameras and doorbells"}
+{"repo": "Keitark/fm1-doom", "apply": "no", "kind": "novelty", "why": "Doom port on FM-1, unverified on hardware"}
+{"repo": "Keitark/fm1-nes", "apply": "no", "kind": "novelty", "why": "NES emulator example port on synth; dev reference"}
+{"repo": "KevinOBytes/remoteku", "apply": "yes", "kind": "app-client", "why": "Desktop Roku remote over ECP"}
+{"repo": "Keychron/zgm", "apply": "yes", "kind": "firmware", "why": "Open firmware for gaming mice"}
+{"repo": "KindleModding/AdBreak", "apply": "yes", "kind": "jailbreak-root", "why": "Kindle jailbreak for ad-supported models"}
+{"repo": "KindleModding/Hotfix", "apply": "yes", "kind": "mod-plugin", "why": "Post-jailbreak hotfix toolkit for Kindles"}
+{"repo": "KindleModding/Shadow", "apply": "yes", "kind": "jailbreak-root", "why": "Kindle MTP jailbreak"}
+{"repo": "KindleModding/SpiderCat", "apply": "yes", "kind": "jailbreak-root", "why": "Builds Kindle jailbreak book"}
+{"repo": "KindleModding/WinterBreak", "apply": "yes", "kind": "jailbreak-root", "why": "Kindle jailbreak"}
+{"repo": "KindleModding/Winterbreak2", "apply": "yes", "kind": "jailbreak-root", "why": "Kindle jailbreak for older firmware"}
+{"repo": "KindleModding/kindlemodding.github.io", "apply": "no", "kind": "writeup", "why": "Kindle modding wiki website"}
+{"repo": "KindleModding/repo", "apply": "yes", "kind": "mod-plugin", "why": "Package repository for jailbroken Kindles"}
+{"repo": "Klangfeld-Labs/DOOM-OS", "apply": "yes", "kind": "firmware", "why": "Custom firmware for Roland SP-404MK2"}
+{"repo": "Klipper3d/klipper", "apply": "yes", "kind": "firmware", "why": "3D printer firmware"}
+{"repo": "Knight1/vanmoof-bms", "apply": "yes", "kind": "repair-tool", "why": "Diagnostic/control tool for VanMoof batteries"}
+{"repo": "Kuberwastaken/hp-laser-1008a-macos", "apply": "yes", "kind": "driver", "why": "Native macOS driver for HP Laser 1008a"}
+{"repo": "LaurieWired/GhidraMCP", "apply": "no", "kind": "other", "why": "Generic Ghidra MCP server for reverse engineering"}
+{"repo": "Leggin/dirigera", "apply": "yes", "kind": "library", "why": "Python client for IKEA DIRIGERA hub local API"}
+{"repo": "LiamSnow/opensleep", "apply": "yes", "kind": "firmware", "why": "Replacement firmware for Eight Sleep Pod 3"}
+{"repo": "LineageOS/android", "apply": "yes", "kind": "os", "why": "LineageOS Android ROM manifest"}
+{"repo": "LinuxMD/linuxmd", "apply": "no", "kind": "novelty", "why": "Linux on Sega Mega Drive novelty port"}
+{"repo": "LoopKit/G7SensorKit", "apply": "no", "kind": "excluded-safety", "why": "CGM plugin for Loop insulin dosing app"}
+{"repo": "LoopKit/LibreTransmitter", "apply": "no", "kind": "excluded-safety", "why": "CGM plugin for Loop insulin dosing app"}
+{"repo": "LoopKit/Loop", "apply": "no", "kind": "excluded-safety", "why": "Automated insulin delivery app"}
+{"repo": "LoopKit/LoopWorkspace", "apply": "no", "kind": "excluded-safety", "why": "Builds automated insulin dosing app"}
+{"repo": "LoopKit/OmniBLE", "apply": "no", "kind": "excluded-safety", "why": "Insulin pump manager for dosing apps"}
+{"repo": "LoopKit/OmnipodKit", "apply": "no", "kind": "excluded-safety", "why": "Omnipod pump manager for dosing apps"}
+{"repo": "Louisvdw/dbus-serialbattery", "apply": "no", "kind": "other", "why": "Archived; development moved to mr-manuel fork"}
+{"repo": "MKesenheimer/fault-injection-library", "apply": "no", "kind": "other", "why": "Fault-injection attack toolchain"}
+{"repo": "Malvineous/behringerctl", "apply": "yes", "kind": "app-client", "why": "CLI to control Behringer DEQ2496 over MIDI"}
+{"repo": "MaximeRivest/Riddle", "apply": "no", "kind": "novelty", "why": "LLM diary demo on reMarkable, novelty"}
+{"repo": "MojoOli/open3e-ha", "apply": "yes", "kind": "integration", "why": "HA integration for Viessmann via open3e"}
+{"repo": "MrChromebox/scripts", "apply": "yes", "kind": "firmware", "why": "Firmware utility to flash UEFI on Chromebooks"}
+{"repo": "MultiMote/niimblue", "apply": "yes", "kind": "app-client", "why": "Web UI to design and print on NIIMBOT printers"}
+{"repo": "MultiMote/niimbluelib", "apply": "yes", "kind": "library", "why": "Library implementing NIIMBOT printer protocol"}
+{"repo": "MusicTribeOpenSource/0700-AAM", "apply": "no", "kind": "other", "why": "Vendor source drop; hardware not yet shipped"}
+{"repo": "MusicTribeOpenSource/0716-AAF", "apply": "no", "kind": "other", "why": "Vendor source drop; incomplete, no firmware release"}
+{"repo": "MustardOS/internal", "apply": "yes", "kind": "os", "why": "Core of muOS custom OS for handhelds"}
+{"repo": "NVIDIA/open-gpu-kernel-modules", "apply": "yes", "kind": "driver", "why": "Open NVIDIA GPU kernel driver"}
+{"repo": "NationalSecurityAgency/ghidra", "apply": "no", "kind": "other", "why": "General reverse-engineering framework"}
+{"repo": "NightscoutFoundation/xDrip", "apply": "yes", "kind": "app-client", "why": "Android CGM data app"}
+{"repo": "NoobyGains/stremio-vidaa-tv", "apply": "yes", "kind": "app-client", "why": "Patched Stremio client for VIDAA TVs and projectors"}
+{"repo": "NordicSemiconductor/nRF-Sniffer-for-802.15.4", "apply": "no", "kind": "other", "why": "Packet sniffer for protocol analysis"}
+{"repo": "Open-Agriculture/AgIsoStack-plus-plus", "apply": "yes", "kind": "library", "why": "Open ISOBUS library for tractors and implements"}
+{"repo": "OpenCentauri/cc-fw-tools", "apply": "yes", "kind": "jailbreak-root", "why": "Firmware tools to jailbreak Centauri Carbon"}
+{"repo": "OpenCentauri/cosmos", "apply": "yes", "kind": "firmware", "why": "Open Klipper firmware for Centauri Carbon"}
+{"repo": "OpenIPC/firmware", "apply": "yes", "kind": "firmware", "why": "Open alternative firmware for IP cameras"}
+{"repo": "OpenIPC/wiki", "apply": "no", "kind": "writeup", "why": "Documentation wiki for OpenIPC"}
+{"repo": "OpenMixerProject/OpenX32", "apply": "yes", "kind": "firmware", "why": "Open firmware/Linux for Behringer X32 mixer"}
+{"repo": "OpenMixerProject/StageConnect", "apply": "yes", "kind": "library", "why": "Arduino library for Behringer StageConnect devices"}
+{"repo": "OpenPrinting/cups", "apply": "yes", "kind": "driver", "why": "Standard open printing system for printers"}
+{"repo": "OpenPrinting/gutenprint-printer-app", "apply": "yes", "kind": "driver", "why": "Gutenprint Printer Application for inkjets and more"}
+{"repo": "OpenPrinting/pappl-retrofit", "apply": "yes", "kind": "library", "why": "Wraps classic CUPS drivers as Printer Applications"}
+{"repo": "OpenPrinting/ps-printer-app", "apply": "yes", "kind": "driver", "why": "Printer Application for PostScript printers"}
+{"repo": "PSP-Archive/ARK-4", "apply": "no", "kind": "firmware", "why": "Archived; project moved to ARK-5"}
+{"repo": "PSPReverse/PSPTool", "apply": "no", "kind": "poc", "why": "Research tool for AMD PSP firmware analysis"}
+{"repo": "PedroKTFC/esphome-tesla-ble", "apply": "yes", "kind": "integration", "why": "ESPHome Tesla BLE fork with extra controls"}
+{"repo": "PenumbraOS/humane-system-hook", "apply": "yes", "kind": "mod-plugin", "why": "Hooks Ai Pin software to local server"}
+{"repo": "PenumbraOS/mabl", "apply": "no", "kind": "other", "why": "Deprecated exploit path, superseded by humane-system-hook"}
+{"repo": "PenumbraOS/pinitd", "apply": "no", "kind": "excluded-safety", "why": "editor rule: PS5 news-only / leaked keys"}
+{"repo": "PenumbraOS/sdk", "apply": "no", "kind": "other", "why": "Deprecated exploit path, superseded by humane-system-hook"}
+{"repo": "Python-roborock/local_roborock_server", "apply": "yes", "kind": "app-client", "why": "Local replacement for Roborock cloud backend"}
+{"repo": "Python-roborock/python-roborock", "apply": "yes", "kind": "library", "why": "Python library controlling Roborock vacuums"}
+{"repo": "Quill-OS/quill", "apply": "no", "kind": "os", "why": "Abandoned; maintainers say no support, moved to PineNote"}
+{"repo": "R91g/arotherm-genia-ebusd", "apply": "yes", "kind": "integration", "why": "HA integration for Vaillant heat pumps via ebusd"}
+{"repo": "ROCKNIX/distribution", "apply": "yes", "kind": "os", "why": "Linux distribution for retro handhelds"}
+{"repo": "ReFirmLabs/binwalk", "apply": "no", "kind": "other", "why": "Firmware analysis and extraction tool"}
+{"repo": "RobertD502/home-assistant-iocare", "apply": "yes", "kind": "integration", "why": "HA integration for Coway purifiers"}
+{"repo": "Rockbox/rockbox", "apply": "yes", "kind": "firmware", "why": "Rockbox open firmware for portable players"}
+{"repo": "RootMyTV/RootMyTV.github.io", "apply": "yes", "kind": "jailbreak-root", "why": "Owner root exploit installing Homebrew Channel on webOS"}
+{"repo": "RyanCafc/PS5-14.22-Research", "apply": "no", "kind": "writeup", "why": "Security research log, not a jailbreak"}
+{"repo": "SAIC-iSmart-API/saic-python-client-ng", "apply": "yes", "kind": "library", "why": "Python client for MG iSMART API"}
+{"repo": "ScandentLLC/tv070wxm-hat", "apply": "yes", "kind": "hardware-mod", "why": "HAT and bracket to reuse Steam Deck LCD on Pi"}
+{"repo": "SimulPiscator/AirSane", "apply": "yes", "kind": "integration", "why": "Shares SANE scanners over AirScan/eSCL"}
+{"repo": "Sir68k/cfw-mz-rh1", "apply": "yes", "kind": "firmware", "why": "Custom firmware for Sony MZ-RH1 MiniDisc"}
+{"repo": "Snapmaker/u1-fluidd", "apply": "yes", "kind": "app-client", "why": "Fluidd web UI fork for Snapmaker U1"}
+{"repo": "Snapmaker/u1-klipper", "apply": "yes", "kind": "firmware", "why": "Klipper source for Snapmaker U1"}
+{"repo": "Snapmaker/u1-moonraker", "apply": "yes", "kind": "app-client", "why": "Moonraker fork for Snapmaker U1"}
+{"repo": "SoCo/SoCo", "apply": "yes", "kind": "library", "why": "Python library to control Sonos speakers"}
+{"repo": "StroopwafelCFW/minute_minute", "apply": "yes", "kind": "firmware", "why": "Wii U boot1 replacement with backup/restore"}
+{"repo": "Sw3Defy/Creality-Helper-Script-Wiki-K2-Plus", "apply": "yes", "kind": "mod-plugin", "why": "Helper script to mod Creality K2 Plus"}
+{"repo": "TA2k/ioBroker.byd", "apply": "yes", "kind": "integration", "why": "ioBroker adapter for BYD cars"}
+{"repo": "TBSniller/piccap", "apply": "yes", "kind": "integration", "why": "Ambilight capture app for rooted LG TVs"}
+{"repo": "TJGigs/Bose-SoundTouch-Hybrid", "apply": "yes", "kind": "integration", "why": "Private SoundTouch cloud replacement service"}
+{"repo": "Tasshack/dreame-vacuum", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for Dreame vacuums"}
+{"repo": "Teslemetry/python-tesla-fleet-api", "apply": "yes", "kind": "library", "why": "Python Tesla Fleet API and BLE library"}
+{"repo": "TheKikGen/MPC-LiveXplore", "apply": "yes", "kind": "jailbreak-root", "why": "SSH, root and boot-script hacks for MPC/Force"}
+{"repo": "TinyGregAudio/Model-TG", "apply": "yes", "kind": "firmware", "why": "Firmware additions for Model:Cycles"}
+{"repo": "TomBadash/MouseControl", "apply": "yes", "kind": "app-client", "why": "Local Logitech mouse remapper replacing Options+"}
+{"repo": "Tubbritt/S56K-Expanded-Edition", "apply": "yes", "kind": "firmware", "why": "Expanded firmware for Akai S5000/S6000"}
+{"repo": "Tympan/Tympan_Library", "apply": "yes", "kind": "library", "why": "Library to program Tympan audio device"}
+{"repo": "Tympan/Tympan_Rev_F_Hardware", "apply": "yes", "kind": "hardware-mod", "why": "Open hardware design files for Tympan"}
+{"repo": "UpsilonNumworks/Upsilon", "apply": "yes", "kind": "os", "why": "Community OS for NumWorks calculators"}
+{"repo": "Wack0/entii-for-workcubes", "apply": "no", "kind": "novelty", "why": "Windows NT port for GameCube/Wii"}
+{"repo": "Wack0/paid-the-beak", "apply": "yes", "kind": "repair-tool", "why": "Coldboot exploit used to unbrick Wii U consoles"}
+{"repo": "WiiLink24/NewsChannel", "apply": "yes", "kind": "app-client", "why": "Replacement server for Wii News Channel"}
+{"repo": "WonderLantern/nikon-fw-key-tool", "apply": "no", "kind": "other", "why": "Firmware decryption/repack tool for developers, not owners"}
+{"repo": "WonderLantern/wonder-lantern-z30", "apply": "yes", "kind": "firmware", "why": "Firmware extension loader and features for Nikon Z30"}
+{"repo": "WonderLantern/wonder-lantern-z5", "apply": "yes", "kind": "firmware", "why": "Feature-extension firmware patch for Nikon Z5"}
+{"repo": "WorldLinkStudio/mpcsample", "apply": "yes", "kind": "editor", "why": "App for building MPC Sample kits"}
+{"repo": "X1Plus/X1Plus", "apply": "yes", "kind": "firmware", "why": "Community firmware for Bambu X1"}
+{"repo": "XCQi/Nikon-1-custom-firmware", "apply": "yes", "kind": "firmware", "why": "Custom firmware adding features to Nikon 1 J5"}
+{"repo": "XinmiaoZhao/NikonFirmwarePatch", "apply": "yes", "kind": "firmware", "why": "Feature-extension firmware patch for Nikon Z8"}
+{"repo": "YvanTT/arTIfiCE", "apply": "yes", "kind": "jailbreak-root", "why": "Jailbreak restoring ASM programs on TI CE"}
+{"repo": "Zac-Kyoti/octatrack-kyoti-fw", "apply": "yes", "kind": "firmware", "why": "Custom Octatrack firmware builds from own OS"}
+{"repo": "Zephkek/Asus-ROG-Aml-Deep-Dive", "apply": "no", "kind": "writeup", "why": "Write-up of ASUS ACPI DPC stall"}
+{"repo": "a-mcego/granite", "apply": "no", "kind": "other", "why": "Generic PC emulator"}
+{"repo": "ab1428x/mpcsample-kit-converter", "apply": "yes", "kind": "converter", "why": "Converts MPC expansions into MPC Sample projects"}
+{"repo": "abaeyens/qemu-expeed", "apply": "no", "kind": "novelty", "why": "Emulator of Nikon firmware for research"}
+{"repo": "abmantis/whirlpool-sixth-sense", "apply": "yes", "kind": "library", "why": "Python API and CLI for Whirlpool/Maytag appliances"}
+{"repo": "akappner/MieleRESTServer", "apply": "yes", "kind": "app-client", "why": "Local REST server controlling Miele@home appliances"}
+{"repo": "albaintor/homeassistant_electrolux_status", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for Electrolux/AEG appliances"}
+{"repo": "amalahama/smk37-firmware-custom-mod", "apply": "yes", "kind": "firmware", "why": "Custom SMK-37 Pro firmware with flasher and ASIO driver"}
+{"repo": "andersonlucasg3/dilink-auto-android", "apply": "yes", "kind": "app-client", "why": "Phone app mirroring onto DiLink screens, released APKs"}
+{"repo": "andronedev/carminat-tomtom-live-re", "apply": "no", "kind": "writeup", "why": "README-only reverse engineering write-up of Carminat unit"}
+{"repo": "anszom/rethink", "apply": "yes", "kind": "app-client", "why": "Local ThinQ cloud replacement bridging LG appliances to MQTT"}
+{"repo": "antonic901/xbmc4xbox-redux", "apply": "yes", "kind": "app-client", "why": "Media center for original Xbox, nightly releases"}
+{"repo": "anubhavmalhotra/r2d2-tv", "apply": "yes", "kind": "app-client", "why": "Local home screen, browser and voice assistant for rooted webOS"}
+{"repo": "argrento/huami-token", "apply": "yes", "kind": "app-client", "why": "Gets watch keys for Gadgetbridge pairing"}
+{"repo": "arin-s/DOOMBUDS-JS", "apply": "no", "kind": "novelty", "why": "Web front end for DOOM on earbuds"}
+{"repo": "arin-s/DOOMBuds", "apply": "no", "kind": "novelty", "why": "DOOM port on PineBuds Pro earbuds"}
+{"repo": "arpena/hpa4911", "apply": "yes", "kind": "integration", "why": "Local HA integration for BGH Smart HVAC"}
+{"repo": "asivery/netmd-exploits", "apply": "yes", "kind": "library", "why": "Exploit library powering extra NetMD features in Web MiniDisc"}
+{"repo": "asivery/rm-appload", "apply": "yes", "kind": "mod-plugin", "why": "xovi extension launcher for custom reMarkable apps"}
+{"repo": "asivery/webminidisc", "apply": "yes", "kind": "app-client", "why": "Browser app to transfer audio to NetMD recorders"}
+{"repo": "asivery/xovi", "apply": "yes", "kind": "mod-plugin", "why": "Extension framework that runs on reMarkable"}
+{"repo": "auracast-research/race-toolkit", "apply": "no", "kind": "poc", "why": "Security research toolkit for Airoha RACE flaws"}
+{"repo": "awwaiid/ghostwriter", "apply": "no", "kind": "novelty", "why": "Experimental LLM write-back demo on reMarkable"}
+{"repo": "azw413/TernOS", "apply": "yes", "kind": "os", "why": "PalmOS-like OS flashable to Xteink X4 and M5Paper"}
+{"repo": "bassmaster187/TeslaLogger", "apply": "yes", "kind": "app-client", "why": "Self-hosted Tesla/Lucid data logger"}
+{"repo": "benny-sparra/fm1-dx7-patch-importer", "apply": "yes", "kind": "editor", "why": "Browser voice editor and librarian for FM-1"}
+{"repo": "bigbag/papyrix-reader", "apply": "yes", "kind": "firmware", "why": "Alternative firmware for Xteink and similar readers"}
+{"repo": "bimmerconnected/bimmer_connected", "apply": "no", "kind": "library", "why": "README says library no longer works after BMW block"}
+{"repo": "bitfocus/companion-module-behringer-x32", "apply": "yes", "kind": "integration", "why": "Companion module controlling X32"}
+{"repo": "bkkbrls-del/midisc", "apply": "yes", "kind": "mod-plugin", "why": "Octatrack OS patch adding MIDI scene locks"}
+{"repo": "blackmagic-debug/blackmagic", "apply": "no", "kind": "other", "why": "Moved to Codeberg; GitHub copy not maintained"}
+{"repo": "blakeblackshear/frigate", "apply": "yes", "kind": "app-client", "why": "Local NVR with object detection for owners' IP cameras"}
+{"repo": "bobaoapae/haval-app-tool-multimidia", "apply": "yes", "kind": "app-client", "why": "App tool for Haval/GWM multimedia head units"}
+{"repo": "bobbydigitales/move-anything", "apply": "yes", "kind": "mod-plugin", "why": "Framework running custom scripts on owner's Ableton Move"}
+{"repo": "boonkerz/open3e-esp32", "apply": "yes", "kind": "firmware", "why": "ESP32 gateway firmware reading Viessmann CAN to MQTT"}
+{"repo": "bropat/eufy-security-client", "apply": "no", "kind": "other", "why": "README says unmaintained or superseded"}
+{"repo": "bruestel/HomeCap", "apply": "no", "kind": "poc", "why": "Traffic interception and decryption sniffer for research"}
+{"repo": "bruestel/bsh-dbus-adapter", "apply": "yes", "kind": "firmware", "why": "ESP32 firmware reading BSH appliance D-Bus to MQTT"}
+{"repo": "bruestel/homeconnect-profile-downloader", "apply": "yes", "kind": "app-client", "why": "Fetches appliance profiles enabling local Home Connect control"}
+{"repo": "bryankeller/wiiMac", "apply": "no", "kind": "novelty", "why": "Mac OS X Cheetah boot on Wii, novelty port"}
+{"repo": "bryantysinger/octa-bt-pt", "apply": "yes", "kind": "mod-plugin", "why": "Octatrack parameter-default OS patch tool"}
+{"repo": "bullitt186/ha-stiebel-control", "apply": "yes", "kind": "firmware", "why": "ESPHome firmware controlling Stiebel Eltron heat pumps"}
+{"repo": "c3d/db48x", "apply": "yes", "kind": "firmware", "why": "RPL calculator firmware for SwissMicros calculators"}
+{"repo": "cakehonolulu/linux_ports", "apply": "no", "kind": "novelty", "why": "Linux ports to Jaguar and 32X"}
+{"repo": "canboat/canboat", "apply": "yes", "kind": "app-client", "why": "NMEA 2000 tools for boat CAN networks"}
+{"repo": "candle-usb/candleLight_fw", "apply": "yes", "kind": "firmware", "why": "Firmware for USB-CAN adapters"}
+{"repo": "cantools/cantools", "apply": "yes", "kind": "library", "why": "CAN DBC decoding tools in Python"}
+{"repo": "carteakey/alvidaa", "apply": "yes", "kind": "app-client", "why": "Ad-free VIDAA launcher plus owner root paths"}
+{"repo": "cdump/radiacode", "apply": "yes", "kind": "library", "why": "Python library for RadiaCode detectors"}
+{"repo": "cedbossneo/Mowgli", "apply": "yes", "kind": "firmware", "why": "Custom mainboard firmware for YardForce mowers"}
+{"repo": "charlesvestal/fm1-x0x", "apply": "yes", "kind": "firmware", "why": "Groovebox firmware for FM-1 with web installer"}
+{"repo": "charlesvestal/schwung", "apply": "yes", "kind": "mod-plugin", "why": "Framework running custom instruments on Ableton Move"}
+{"repo": "chris-hinds/sonos-controller", "apply": "yes", "kind": "app-client", "why": "Local-first iOS controller for Sonos"}
+{"repo": "chris-mc1/homeconnect_local_hass", "apply": "yes", "kind": "integration", "why": "Local Home Assistant integration for Home Connect appliances"}
+{"repo": "christofmuc/KnobKraft-orm", "apply": "yes", "kind": "editor", "why": "SysEx librarian for hardware synths"}
+{"repo": "chrkir/hcv", "apply": "yes", "kind": "hardware-mod", "why": "Buildable CAN adapter for Vitocal heat pumps"}
+{"repo": "cicloid/awesome-fm-1", "apply": "no", "kind": "list", "why": "Awesome-list of FM-1 resources"}
+{"repo": "clearbluejar/pyghidra-mcp", "apply": "no", "kind": "other", "why": "Ghidra MCP server for reverse engineering"}
+{"repo": "cmgrayb/hass-dyson", "apply": "yes", "kind": "integration", "why": "HA integration for Dyson fans and purifiers"}
+{"repo": "cobanov/tv", "apply": "yes", "kind": "debloat", "why": "ADB cleanup prompt owners hand to an agent for Android TV"}
+{"repo": "codetiger/VacuumRobot", "apply": "no", "kind": "writeup", "why": "Reverse-engineering research notes for CRL-200S"}
+{"repo": "codykociemba/NoLongerEvil-Thermostat", "apply": "yes", "kind": "firmware", "why": "Replacement firmware and installer for old Nests"}
+{"repo": "codykociemba/NoLongerEvil-docs", "apply": "no", "kind": "writeup", "why": "Documentation site for NoLongerEvil"}
+{"repo": "collin80/ESP32RET", "apply": "yes", "kind": "firmware", "why": "CAN tool firmware for ESP32 boards"}
+{"repo": "collin80/SavvyCAN", "apply": "yes", "kind": "app-client", "why": "CAN capture and analysis tool for own vehicle"}
+{"repo": "commaai/opendbc", "apply": "yes", "kind": "library", "why": "Python/CAN library to read and control cars"}
+{"repo": "commaai/openpilot", "apply": "yes", "kind": "os", "why": "Driver assistance software installed on comma device"}
+{"repo": "commaai/panda", "apply": "yes", "kind": "firmware", "why": "CAN interface firmware and library for cars"}
+{"repo": "computerequipmentgroup/equip-1", "apply": "yes", "kind": "hardware-mod", "why": "Open DV recorder build for FireWire camcorders"}
+{"repo": "copy/v86", "apply": "no", "kind": "other", "why": "Generic x86 emulator, not device-specific"}
+{"repo": "coredevices/hardware", "apply": "no", "kind": "other", "why": "Reference hardware design files, not an owner mod"}
+{"repo": "coredevices/mobileapp", "apply": "yes", "kind": "app-client", "why": "Companion app for Pebble watches"}
+{"repo": "coredevices/pebbleos", "apply": "yes", "kind": "os", "why": "Open PebbleOS firmware for Pebble watches"}
+{"repo": "cpypwn/mac2jb", "apply": "yes", "kind": "jailbreak-root", "why": "Mac app that jailbreaks the Switch 2"}
+{"repo": "crosspoint-reader/crosspoint-reader", "apply": "yes", "kind": "firmware", "why": "Open e-reader firmware for Xteink and ESP32 readers"}
+{"repo": "cybercase/netmd-js", "apply": "yes", "kind": "library", "why": "JS library and CLI for NetMD MiniDisc devices"}
+{"repo": "czietz/fm1-firmware-patcher", "apply": "yes", "kind": "mod-plugin", "why": "Script patching owner's stock FM-1 firmware with fixes"}
+{"repo": "czietz/fm1-read-voice", "apply": "yes", "kind": "app-client", "why": "Reads current voice from FM-1 over USB MIDI"}
+{"repo": "dalathegreat/BYD-Battery-Emulator-For-Gen24", "apply": "yes", "kind": "firmware", "why": "Same Battery-Emulator firmware for home inverters"}
+{"repo": "dalathegreat/Battery-Emulator", "apply": "yes", "kind": "firmware", "why": "Firmware bridging EV packs to home inverters"}
+{"repo": "dalathegreat/Nissan-LEAF-Battery-Upgrade", "apply": "yes", "kind": "firmware", "why": "CAN-bridge firmware for Leaf battery upgrades"}
+{"repo": "dalathegreat/leaf_can_bus_messages", "apply": "no", "kind": "dataset", "why": "DBC message database for Nissan Leaf"}
+{"repo": "dangerous/prophet-rev4-mods", "apply": "yes", "kind": "mod-plugin", "why": "Firmware patch adding arp and sequencer to Prophet Rev4"}
+{"repo": "daniel5151/clicky", "apply": "no", "kind": "novelty", "why": "iPod emulator, not ready for general use"}
+{"repo": "danvratil/samsung-tv-adspoofer", "apply": "yes", "kind": "app-client", "why": "Local ad-server replacement showing own photos on Samsung TV"}
+{"repo": "davidamomusic/fm-fam", "apply": "yes", "kind": "firmware", "why": "DFAM-style drum synth firmware for FM-1"}
+{"repo": "davidferlay/octatrack-manager", "apply": "yes", "kind": "app-client", "why": "Desktop manager for Octatrack projects"}
+{"repo": "dbrant/ftape", "apply": "yes", "kind": "driver", "why": "Linux driver for floppy tape drives"}
+{"repo": "deborahgu/soundcork", "apply": "yes", "kind": "integration", "why": "Local replacement API for Bose SoundTouch servers"}
+{"repo": "dgreif/ring", "apply": "yes", "kind": "library", "why": "Ring client API and homebridge plugin"}
+{"repo": "dj0abr/bmw-mqtt-bridge", "apply": "yes", "kind": "integration", "why": "BMW CarData to local MQTT bridge"}
+{"repo": "dobemad/MPK249", "apply": "yes", "kind": "editor", "why": "Preset editor for Akai MPK2 controllers"}
+{"repo": "drpaneas/libgodc", "apply": "yes", "kind": "library", "why": "Go runtime for Dreamcast homebrew"}
+{"repo": "drumkilla/elektron-model-tweaks", "apply": "yes", "kind": "mod-plugin", "why": "Firmware mods for Model:Cycles and Samples"}
+{"repo": "dsp56300/gearmulator", "apply": "no", "kind": "other", "why": "Plugin emulator of synths, not applied to owned device"}
+{"repo": "dylanljones/pyrekordbox", "apply": "yes", "kind": "library", "why": "Python package for rekordbox databases and device exports"}
+{"repo": "e-m-b-a/emba", "apply": "no", "kind": "other", "why": "Firmware security analyzer"}
+{"repo": "echavet/MitsubishiCN105ESPHome", "apply": "yes", "kind": "firmware", "why": "ESPHome local control of Mitsubishi heat pumps"}
+{"repo": "eigger/hass-niimbot", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for Niimbot printers"}
+{"repo": "elekloader/elekloader", "apply": "yes", "kind": "mod-plugin", "why": "Mod loader building custom Elektron OS"}
+{"repo": "emuyia/ems-monomachine-firmware", "apply": "yes", "kind": "firmware", "why": "Community firmware for Monomachine"}
+{"repo": "erica-synths/lxr-desktop-app", "apply": "yes", "kind": "firmware", "why": "Open LXR V2 firmware owners can build and install"}
+{"repo": "ericpardee/fire-hd-ownership", "apply": "no", "kind": "writeup", "why": "Story and write-up of rooting a Fire HD 10"}
+{"repo": "etaHEN/etaHEN", "apply": "no", "kind": "excluded-safety", "why": "editor rule: PS5 news-only / leaked keys"}
+{"repo": "evanpurkhiser/prolink-connect", "apply": "yes", "kind": "library", "why": "TypeScript Pro DJ Link library for CDJ status, metadata"}
+{"repo": "evcc-io/evcc", "apply": "yes", "kind": "integration", "why": "Local EV charge controller with vehicle integrations"}
+{"repo": "fabienmillet/WiiFin", "apply": "yes", "kind": "app-client", "why": "Jellyfin client homebrew for Wii"}
+{"repo": "facebook/meta-wearables-dat-android", "apply": "yes", "kind": "library", "why": "SDK to connect apps to Meta glasses"}
+{"repo": "flashrom/flashrom", "apply": "yes", "kind": "repair-tool", "why": "Reads and writes flash chips for reflashing"}
+{"repo": "flipperdevices/flipperzero-firmware", "apply": "yes", "kind": "firmware", "why": "Official Flipper Zero firmware"}
+{"repo": "fluidd-core/fluidd", "apply": "yes", "kind": "app-client", "why": "Web interface for Klipper printers"}
+{"repo": "freelender/nam-to-zoom", "apply": "yes", "kind": "converter", "why": "Converts NAM captures into Zoom pedal effects and installs them"}
+{"repo": "freemyipod/qemu", "apply": "no", "kind": "other", "why": "QEMU fork emulating iPods for research"}
+{"repo": "frida/frida", "apply": "no", "kind": "other", "why": "Dynamic instrumentation toolkit for researchers"}
+{"repo": "fujihack/fujihack", "apply": "no", "kind": "other", "why": "Reverse-engineering research project for Fujifilm cameras"}
+{"repo": "gary909/JT4000M-MIDI-EDITOR", "apply": "yes", "kind": "editor", "why": "Browser MIDI editor for JT-4000M"}
+{"repo": "geappliances/home-assistant-adapter", "apply": "yes", "kind": "firmware", "why": "Firmware for GE's FirstBuild Home Assistant adapter"}
+{"repo": "gekkekoe/esphome-ecodan-hp", "apply": "yes", "kind": "integration", "why": "ESPHome CN105 control for Mitsubishi Ecodan heat pumps"}
+{"repo": "gesellix/Bose-SoundTouch", "apply": "yes", "kind": "integration", "why": "Local replacement for shut-down Bose SoundTouch cloud"}
+{"repo": "gligli/p600fw", "apply": "yes", "kind": "firmware", "why": "Replacement CPU firmware for Prophet 600"}
+{"repo": "gonzalop/bambulan", "apply": "yes", "kind": "app-client", "why": "LAN library, CLI and dashboard for Bambu printers"}
+{"repo": "google/security-research", "apply": "no", "kind": "poc", "why": "Security advisories and proof-of-concepts"}
+{"repo": "grandideastudio/jtagulator", "apply": "no", "kind": "other", "why": "Hardware hacking tool for finding debug ports"}
+{"repo": "grandsummoner/fm-1-helper", "apply": "yes", "kind": "editor", "why": "Web SysEx bank curator that sends banks to FM-1"}
+{"repo": "greatscottgadgets/cynthion", "apply": "no", "kind": "other", "why": "USB test and analysis instrument"}
+{"repo": "greatscottgadgets/facedancer", "apply": "no", "kind": "other", "why": "USB device emulation for research"}
+{"repo": "greatscottgadgets/packetry", "apply": "no", "kind": "other", "why": "USB protocol analysis application"}
+{"repo": "greghesp/ha-bambulab", "apply": "yes", "kind": "integration", "why": "HA integration for Bambu Lab printers"}
+{"repo": "gregtwallace/brother-cert", "apply": "yes", "kind": "app-client", "why": "CLI installs SSL certificate on Brother printer"}
+{"repo": "grimdoomer/Xbox360BadUpdate", "apply": "yes", "kind": "jailbreak-root", "why": "Software hypervisor exploit to run homebrew on Xbox 360"}
+{"repo": "gtxaspec/wz_mini_hacks", "apply": "no", "kind": "other", "why": "README says unmaintained or superseded"}
+{"repo": "gvigroux/hon", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for hOn cloud appliances"}
+{"repo": "gwerneckp/vidaa-tv-spyware", "apply": "no", "kind": "writeup", "why": "Investigation write-up of Hisense TV tracking"}
+{"repo": "h0m3us3r/w1700k-sdr", "apply": "yes", "kind": "firmware", "why": "Turns owner's W1700K router into SDR receiver"}
+{"repo": "hack-gpon/hack-gpon.github.io", "apply": "no", "kind": "writeup", "why": "Wiki about GPON ONTs and SFP sticks"}
+{"repo": "hardbyte/python-can", "apply": "yes", "kind": "library", "why": "Python CAN bus library"}
+{"repo": "hcpy2-0/hcpy", "apply": "yes", "kind": "integration", "why": "Local Home Connect appliance control and MQTT bridge"}
+{"repo": "hextreeio/faultier", "apply": "no", "kind": "other", "why": "Fault-injection research framework"}
+{"repo": "hj-oja/vdcf", "apply": "yes", "kind": "firmware", "why": "Custom firmware for Korg volca drum"}
+{"repo": "hn/bsh-home-appliances", "apply": "yes", "kind": "integration", "why": "D-Bus tools and ESPHome components for BSH appliances"}
+{"repo": "httptoolkit/frida-interception-and-unpinning", "apply": "no", "kind": "poc", "why": "Frida scripts for HTTPS interception research"}
+{"repo": "httptoolkit/httptoolkit", "apply": "no", "kind": "other", "why": "General HTTP debugging tool"}
+{"repo": "hugelton/Felucca", "apply": "no", "kind": "firmware", "why": "README says not actively maintained; moved to Fune"}
+{"repo": "hugelton/Felucca-Engines", "apply": "no", "kind": "library", "why": "DSP engine code for firmware authors, not owner tool"}
+{"repo": "hugelton/felucca-bsp", "apply": "yes", "kind": "library", "why": "Board support base for custom M-VAVE firmware"}
+{"repo": "hugobatista/lg-tv-ad-block", "apply": "yes", "kind": "debloat", "why": "Hosts blocklist for LG TV ads and telemetry"}
+{"repo": "humblemuzzu/dumbtv", "apply": "yes", "kind": "debloat", "why": "Reversible ADB cleanup and launcher for Fire TV"}
+{"repo": "hunterirving/pico-crossing", "apply": "yes", "kind": "mod-plugin", "why": "Pico keyboard hacks for Animal Crossing on GameCube"}
+{"repo": "i-soxi/even-g2-protocol", "apply": "no", "kind": "writeup", "why": "BLE protocol documentation for G2 glasses"}
+{"repo": "iBotPeaches/Apktool", "apply": "no", "kind": "other", "why": "Android app reverse-engineering tool"}
+{"repo": "iDoka/awesome-canbus", "apply": "no", "kind": "list", "why": "Curated awesome-list of CAN resources"}
+{"repo": "idisposable/docker-wyze-bridge", "apply": "yes", "kind": "integration", "why": "Local RTSP/WebRTC bridge for Wyze cameras"}
+{"repo": "ilyakurdyukov/smartlink_flash", "apply": "yes", "kind": "repair-tool", "why": "Firmware dumper/flasher for cheap Jointbees MP3 players"}
+{"repo": "imaznation/lametric-recovery", "apply": "yes", "kind": "repair-tool", "why": "Revives bricked LaMetric Time over USB"}
+{"repo": "inmusic-software/mpc-plugin-builder-sdk", "apply": "yes", "kind": "mod-plugin", "why": "SDK to build and install MPC plugins"}
+{"repo": "irpina/digiemu", "apply": "no", "kind": "other", "why": "PC emulator of Elektron devices"}
+{"repo": "isod89/sloop-fm1", "apply": "yes", "kind": "firmware", "why": "Groovebox firmware for FM-1"}
+{"repo": "izivkov/CasioGShockSmartSync", "apply": "yes", "kind": "app-client", "why": "App for Casio watches without Casio ID"}
+{"repo": "izivkov/GShockAPI", "apply": "yes", "kind": "library", "why": "Library to talk to G-Shock watches"}
+{"repo": "j-kaltes/Juggluco", "apply": "yes", "kind": "app-client", "why": "Reads glucose sensors over Bluetooth"}
+{"repo": "j3threejay/blackbox-mod", "apply": "yes", "kind": "mod-plugin", "why": "Feature patch for owner's 1010music Blackbox firmware"}
+{"repo": "jakehandy/h1", "apply": "yes", "kind": "firmware", "why": "Custom FM-1 firmware with sixteen instruments"}
+{"repo": "jarczakpawel/OrcaSlicer-bambulab", "apply": "no", "kind": "writeup", "why": "README notes about takedown and firmware locks"}
+{"repo": "jasonacox/tinytuya", "apply": "yes", "kind": "library", "why": "Python local control of Tuya devices"}
+{"repo": "jaydens-tasty-slop/auto-rockbox", "apply": "no", "kind": "other", "why": "Developer test bench for porting Rockbox"}
+{"repo": "jbatonnet/Rinkhals", "apply": "no", "kind": "other", "why": "Deprecated; moved to rinkhals-community repo"}
+{"repo": "jbeghtol/openmoxie", "apply": "yes", "kind": "app-client", "why": "Local server to run Moxie robot after shutdown"}
+{"repo": "jbschooley/Virtual-FM-1", "apply": "yes", "kind": "app-client", "why": "Plugin/app that edits and syncs presets with FM-1"}
+{"repo": "jeremywillans/ha-rest980-roomba", "apply": "yes", "kind": "integration", "why": "Home Assistant config for Roomba via rest980"}
+{"repo": "jetkvm/kvm", "apply": "yes", "kind": "firmware", "why": "Open firmware for JetKVM device"}
+{"repo": "jjohnsen/esphome-altherma", "apply": "yes", "kind": "integration", "why": "ESPHome component monitoring Daikin Altherma via X10A"}
+{"repo": "jkaberg/hass-byd-vehicle", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for BYD cars"}
+{"repo": "jkaberg/pyBYD", "apply": "yes", "kind": "library", "why": "Python client for BYD vehicle API"}
+{"repo": "jmamma/MCL", "apply": "yes", "kind": "firmware", "why": "Sequencer firmware for MegaCommand with Machinedrum"}
+{"repo": "jmamma/MDX", "apply": "yes", "kind": "firmware", "why": "Extended Machinedrum firmware downloads"}
+{"repo": "joelanders/gearmulator-md-mm", "apply": "no", "kind": "other", "why": "Emulator plugin of Machinedrum/Monomachine"}
+{"repo": "joelanders/mc68k-md-mm", "apply": "no", "kind": "other", "why": "CPU emulation core for emulator; no README"}
+{"repo": "joeycastillo/Sensor-Watch", "apply": "yes", "kind": "hardware-mod", "why": "Replacement board for Casio F-91W"}
+{"repo": "joeycastillo/second-movement", "apply": "yes", "kind": "firmware", "why": "Firmware for Sensor Watch"}
+{"repo": "john30/ebusd", "apply": "yes", "kind": "app-client", "why": "eBUS daemon for owner heating systems"}
+{"repo": "johnnyh1975/ha_roomba_plus", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for Roomba and Braava"}
+{"repo": "johnnyh1975/roombapy-prime", "apply": "yes", "kind": "library", "why": "Python client for iRobot cloud, V4 and Classic robots"}
+{"repo": "jopohl/urh", "apply": "no", "kind": "other", "why": "Radio protocol investigation and fuzzing suite"}
+{"repo": "juanjiant-bit/JIANT", "apply": "yes", "kind": "firmware", "why": "Alternative performance firmware for FM-1 with installer and editor"}
+{"repo": "juergenH87/python-can-j1939", "apply": "yes", "kind": "library", "why": "SAE J1939 Python stack"}
+{"repo": "julius-d/ueberboese-api", "apply": "yes", "kind": "integration", "why": "Self-hosted SoundTouch cloud replacement"}
+{"repo": "julius-d/ueberboese-app", "apply": "yes", "kind": "app-client", "why": "Companion app controlling SoundTouch speakers"}
+{"repo": "justjake/fujimod", "apply": "no", "kind": "other", "why": "Developer tooling; the mod itself is not open"}
+{"repo": "jwoglom/controlX2", "apply": "no", "kind": "excluded-safety", "why": "App modifying insulin pump delivery"}
+{"repo": "jwoglom/pumpX2", "apply": "no", "kind": "excluded-safety", "why": "Insulin pump control protocol library"}
+{"repo": "kalanihelekunihi/evenRealities-openCFW", "apply": "no", "kind": "dataset", "why": "Firmware decompilation project, incomplete"}
+{"repo": "kavishdevar/librepods", "apply": "yes", "kind": "app-client", "why": "AirPods features on Linux and Android"}
+{"repo": "keremimo/melodee", "apply": "yes", "kind": "firmware", "why": "Multi-engine synth firmware for FM-1 with installer"}
+{"repo": "keremimo/melodee-sample", "apply": "yes", "kind": "app-client", "why": "Replacement groovebox app for MPC Sample"}
+{"repo": "kinsamanka/OpenStick-Builder", "apply": "yes", "kind": "os", "why": "Builds Debian images for LTE dongles"}
+{"repo": "kiu/BaSHi", "apply": "yes", "kind": "hardware-mod", "why": "Isolated ESP32 D-Bus adapter PCB for BSH appliances"}
+{"repo": "koalazak/dorita980", "apply": "yes", "kind": "library", "why": "Node.js library for local Roomba control"}
+{"repo": "koreader/koreader", "apply": "yes", "kind": "app-client", "why": "Document reader for e-ink devices"}
+{"repo": "korginc/logue-sdk", "apply": "yes", "kind": "library", "why": "SDK to build custom oscillators/effects for Korg synths"}
+{"repo": "kunalkhosla/ecoplug-homeassistant", "apply": "yes", "kind": "integration", "why": "Local Home Assistant integration for ECO Plug smart plugs"}
+{"repo": "kurogedelic/FM-1-transporter", "apply": "yes", "kind": "repair-tool", "why": "Flash read/write and unbrick tool for FM-1"}
+{"repo": "labelle-org/labelle", "apply": "yes", "kind": "app-client", "why": "Open label printing software for Dymo printers"}
+{"repo": "lalzart/digitakt-ii-firmware-research-public", "apply": "no", "kind": "writeup", "why": "Firmware architecture research, no installable patch"}
+{"repo": "lamemakes/pilot-drive", "apply": "no", "kind": "app-client", "why": "Development moved to Codeberg; GitHub repo not maintained"}
+{"repo": "leftouterjoins/EpilogDriver", "apply": "yes", "kind": "driver", "why": "macOS app and driver for Epilog Zing lasers"}
+{"repo": "lemonjesus/S5L8702-FMISS-Tools", "apply": "no", "kind": "writeup", "why": "Reverse-engineering notes and tools for nano 3G coprocessor"}
+{"repo": "lemonjesus/iPod-n3g-16gb", "apply": "yes", "kind": "hardware-mod", "why": "Firmware patcher for 16GB NAND swap in nano 3G"}
+{"repo": "librick/ic1101", "apply": "no", "kind": "excluded-safety", "why": "editor rule: PS5 news-only / leaked keys"}
+{"repo": "linux-can/can-utils", "apply": "yes", "kind": "app-client", "why": "SocketCAN command-line utilities"}
+{"repo": "loopandlearn/LoopFollow", "apply": "yes", "kind": "app-client", "why": "Remote glucose/loop monitoring app, no dosing"}
+{"repo": "loopandlearn/lnl-scripts", "apply": "no", "kind": "excluded-safety", "why": "Build scripts for insulin dosing apps"}
+{"repo": "loopj/wavephoenix", "apply": "yes", "kind": "hardware-mod", "why": "Open replacement WaveBird receiver hardware and firmware"}
+{"repo": "luckfox-eng29/kvm", "apply": "yes", "kind": "firmware", "why": "Software for Luckfox PicoKVM"}
+{"repo": "m-dwyer/digikit", "apply": "yes", "kind": "firmware", "why": "Module runtime firmware for Digitakt II/Digitone II"}
+{"repo": "m-vave/fm1_open", "apply": "yes", "kind": "firmware", "why": "Open FM-1 firmware with workbench updater"}
+{"repo": "m45k/open500", "apply": "yes", "kind": "mod-plugin", "why": "Add-on pages loader for Akai MPC500"}
+{"repo": "maderix/ANE", "apply": "no", "kind": "poc", "why": "Research proof of concept for ANE training"}
+{"repo": "mainsail-crew/mainsail", "apply": "yes", "kind": "app-client", "why": "Web interface for Klipper printers"}
+{"repo": "make-all/tuya-local", "apply": "yes", "kind": "integration", "why": "Home Assistant local Tuya integration"}
+{"repo": "man15h/tellyscope", "apply": "yes", "kind": "debloat", "why": "Phone app to debloat and manage Android TVs over ADB"}
+{"repo": "man15h/tellyscope-devices", "apply": "no", "kind": "dataset", "why": "Debloat list data feed consumed by Tellyscope app"}
+{"repo": "mandiclab/djc-diy", "apply": "no", "kind": "other", "why": "Build-from-scratch DIY controller, not for an owned device"}
+{"repo": "marconvcm/sony-device-center", "apply": "yes", "kind": "app-client", "why": "Desktop app and CLI for Sony headphones"}
+{"repo": "mariannefeng/kindle-hax", "apply": "yes", "kind": "app-client", "why": "Bus arrival dashboard that runs on a jailbroken Kindle"}
+{"repo": "mariotaku/moonlight-tv", "apply": "yes", "kind": "app-client", "why": "Moonlight game-streaming client for webOS TVs"}
+{"repo": "markandrus/octemu", "apply": "no", "kind": "other", "why": "Octatrack emulator for firmware development"}
+{"repo": "maximerivest/remagic", "apply": "yes", "kind": "debloat", "why": "Setup kit for developer mode and launcher on reMarkable"}
+{"repo": "maximqaxd/wince-dc", "apply": "no", "kind": "novelty", "why": "Windows CE desktop demo on Dreamcast"}
+{"repo": "mbillow/localthings", "apply": "yes", "kind": "integration", "why": "Local Home Assistant integration for Samsung appliances"}
+{"repo": "mcspencehouse/logue-app", "apply": "yes", "kind": "app-client", "why": "Owner app for Honda Prologue EV"}
+{"repo": "meatpiHQ/wican-fw", "apply": "yes", "kind": "firmware", "why": "Open firmware for WiCAN OBD adapters"}
+{"repo": "medampire/HAKAI", "apply": "yes", "kind": "mod-plugin", "why": "Add-on payloads and apps for MPC devices"}
+{"repo": "medusalix/FreeMDU", "apply": "yes", "kind": "repair-tool", "why": "Open diagnostic adapter and tools for Miele appliances"}
+{"repo": "mega-yfue/eufy-sdk", "apply": "yes", "kind": "library", "why": "TypeScript SDK for eufy devices and live media"}
+{"repo": "merbanan/rtl_433", "apply": "yes", "kind": "integration", "why": "Receives data from own 433/868 MHz sensors"}
+{"repo": "mestela/schwung-sophie", "apply": "yes", "kind": "mod-plugin", "why": "Synth module for Ableton Move via Schwung"}
+{"repo": "mgc8/bairelay", "apply": "yes", "kind": "integration", "why": "Local RTSP/MQTT bridge for Reolink battery cameras"}
+{"repo": "mgschwan/viture_virtual_display", "apply": "yes", "kind": "app-client", "why": "Virtual display software for Viture glasses"}
+{"repo": "mguaylam/esphome-gea", "apply": "yes", "kind": "integration", "why": "ESPHome component for GE appliances over GEA bus"}
+{"repo": "mhzsajan/ns2jb", "apply": "yes", "kind": "jailbreak-root", "why": "Switch 2 exploit with owner steps; base for homebrew tools"}
+{"repo": "michaelrsweet/lprint", "apply": "yes", "kind": "driver", "why": "Printer application for label and receipt printers"}
+{"repo": "michaelrsweet/pappl", "apply": "yes", "kind": "library", "why": "Framework for CUPS printer applications"}
+{"repo": "mihirgupta0900/tv-home", "apply": "yes", "kind": "debloat", "why": "Android TV debloat scripts and minimal launcher"}
+{"repo": "mira-thing/mira-releases", "apply": "yes", "kind": "firmware", "why": "Standalone Car Thing firmware releases"}
+{"repo": "mischa85/elektron-firmware-tool", "apply": "yes", "kind": "converter", "why": "CLI to inspect and rebuild Elektron OS files"}
+{"repo": "mitanshu7/tailscale_kual", "apply": "yes", "kind": "mod-plugin", "why": "Tailscale on jailbroken Kindle via KUAL"}
+{"repo": "mitmproxy/mitmproxy", "apply": "no", "kind": "other", "why": "General HTTPS intercepting proxy"}
+{"repo": "mixxxdj/mixxx", "apply": "yes", "kind": "app-client", "why": "Open DJ software driving owners' DJ controllers"}
+{"repo": "mogrinz/AMT630A", "apply": "yes", "kind": "library", "why": "Arduino library driving AMT630A monitor OSD"}
+{"repo": "mos9527/SonyHeadphonesClient", "apply": "yes", "kind": "app-client", "why": "Desktop client for Sony headphone settings"}
+{"repo": "mplnck/logitech-pop-revive", "apply": "yes", "kind": "firmware", "why": "Replacement firmware for dead Logitech POP buttons"}
+{"repo": "mr-manuel/venus-os_dbus-serialbattery", "apply": "yes", "kind": "driver", "why": "Venus OS driver for DIY BMS batteries"}
+{"repo": "mrexodia/ida-pro-mcp", "apply": "no", "kind": "other", "why": "IDA MCP server for reverse engineering"}
+{"repo": "mrhaydendp/Fire-Tools", "apply": "yes", "kind": "debloat", "why": "Debloat and Google services installer for Fire tablets"}
+{"repo": "mriscoc/Sparrow-Extended-GUI-for-RIGOL-DHO800_DHO900", "apply": "yes", "kind": "mod-plugin", "why": "Extended UI for Rigol DHO oscilloscopes"}
+{"repo": "mrmees/openauto-pro-community", "apply": "no", "kind": "archive", "why": "Recovered binaries and analysis; no usable rebuild yet"}
+{"repo": "mulcmu/esphome-ge-laundry-uart", "apply": "yes", "kind": "hardware-mod", "why": "ESP32 adapter PCB and firmware for GE laundry"}
+{"repo": "mxldyn/octamax", "apply": "yes", "kind": "mod-plugin", "why": "Octatrack OS toolkit producing reversible mods to flash"}
+{"repo": "mzulali/xj-scanner", "apply": "yes", "kind": "app-client", "why": "Arduino plus laptop scanner for owner's 1991-95 Jeep ECU"}
+{"repo": "narqo/freebsd-brcmfmac", "apply": "yes", "kind": "driver", "why": "FreeBSD Wi-Fi driver for Broadcom adapters"}
+{"repo": "natestraub/custom-android-tv-launcher", "apply": "yes", "kind": "app-client", "why": "Fast custom Android TV launcher meant to be adapted"}
+{"repo": "naturarum/dn2-cfw", "apply": "yes", "kind": "firmware", "why": "Custom firmware for Digitone II"}
+{"repo": "newaetech/chipwhisperer", "apply": "no", "kind": "other", "why": "Side-channel attack research toolchain"}
+{"repo": "newaetech/chipwhisperer-husky", "apply": "no", "kind": "other", "why": "Side-channel research hardware"}
+{"repo": "newaetech/chipwhisperer-jupyter", "apply": "no", "kind": "other", "why": "Side-channel course notebooks"}
+{"repo": "nightscout/AndroidAPS", "apply": "no", "kind": "excluded-safety", "why": "Automated insulin delivery app"}
+{"repo": "nightscout/Trio", "apply": "no", "kind": "excluded-safety", "why": "Automated insulin delivery app"}
+{"repo": "nightscout/cgm-remote-monitor", "apply": "yes", "kind": "app-client", "why": "Self-hosted CGM data cloud"}
+{"repo": "nightscout/nightscout-connect", "apply": "yes", "kind": "integration", "why": "Syncs diabetes clouds into Nightscout"}
+{"repo": "nightscout/nightscout.github.io", "apply": "no", "kind": "writeup", "why": "Nightscout documentation site"}
+{"repo": "nightscout/trio-docs", "apply": "no", "kind": "writeup", "why": "Documentation for Trio"}
+{"repo": "niklassheth/agx-re", "apply": "no", "kind": "writeup", "why": "Reverse-engineering research on Apple AGX GPU"}
+{"repo": "niklassheth/mesa", "apply": "no", "kind": "other", "why": "Unsupported research fork, not usable by owners"}
+{"repo": "nodestark/mdb-esp32-cashless", "apply": "yes", "kind": "hardware-mod", "why": "ESP32 MDB cashless board for vending machines"}
+{"repo": "nsaintot/cdj3k-mods", "apply": "yes", "kind": "mod-plugin", "why": "Installable QoL mods for CDJ-3000"}
+{"repo": "nsaintot/stemd", "apply": "yes", "kind": "app-client", "why": "Local stem server used by CDJ-3000 mods"}
+{"repo": "ntfargo/Relapse-Exploit", "apply": "no", "kind": "excluded-safety", "why": "editor rule: PS5 news-only / leaked keys"}
+{"repo": "numworks/epsilon", "apply": "yes", "kind": "os", "why": "NumWorks calculator OS, buildable as custom firmware"}
+{"repo": "offici5l/MiUnlockTool", "apply": "yes", "kind": "jailbreak-root", "why": "Unlocks Xiaomi bootloader on own phone"}
+{"repo": "onekey-sec/unblob", "apply": "no", "kind": "other", "why": "Binary blob extraction for analysis"}
+{"repo": "oosexgang/hackios-xnu-kernel", "apply": "no", "kind": "novelty", "why": "XNU/iOS port onto Qualcomm phones"}
+{"repo": "op1hacks/op1repacker", "apply": "yes", "kind": "mod-plugin", "why": "Unpacks, mods and repacks OP-1 firmware"}
+{"repo": "opa334/Dopamine", "apply": "yes", "kind": "jailbreak-root", "why": "iOS jailbreak"}
+{"repo": "open-mpc/mpc-vst-plugins", "apply": "yes", "kind": "mod-plugin", "why": "Plugin toolchain, catalog and installer for MPC"}
+{"repo": "open-mpc/plugin-manager", "apply": "yes", "kind": "mod-plugin", "why": "On-device MPC plugin manager"}
+{"repo": "open-x4-epaper/community-sdk", "apply": "yes", "kind": "library", "why": "Community SDK for Xteink X4 firmware"}
+{"repo": "open3e/open3e", "apply": "yes", "kind": "app-client", "why": "Reads/writes Viessmann E3 devices over CAN"}
+{"repo": "openSIL/openSIL", "apply": "no", "kind": "other", "why": "Proof-of-concept library, not for production firmware"}
+{"repo": "opencardev/crankshaft", "apply": "yes", "kind": "os", "why": "Turnkey Pi Android Auto head unit distribution"}
+{"repo": "opencardev/openauto", "apply": "yes", "kind": "app-client", "why": "Android Auto head unit software for Raspberry Pi"}
+{"repo": "opencloudtouch/opencloudtouch", "apply": "yes", "kind": "integration", "why": "Local control for SoundTouch after cloud shutdown"}
+{"repo": "openlgtv/epk2extract", "apply": "yes", "kind": "converter", "why": "Extracts and converts LG TV firmware and file formats"}
+{"repo": "openocd-org/openocd", "apply": "yes", "kind": "repair-tool", "why": "JTAG/SWD debug and flashing server"}
+{"repo": "openrepair/data", "apply": "no", "kind": "dataset", "why": "Community repair dataset"}
+{"repo": "openvehicles/Open-Vehicle-Monitoring-System-3", "apply": "yes", "kind": "firmware", "why": "OBD module firmware for vehicle monitoring and control"}
+{"repo": "openwrt/luci", "apply": "yes", "kind": "app-client", "why": "OpenWrt web configuration interface"}
+{"repo": "openwrt/openwrt", "apply": "yes", "kind": "os", "why": "Open router firmware OS"}
+{"repo": "orrpunk-art/virtual-mpc-sample", "apply": "no", "kind": "other", "why": "QEMU emulator of MPC Sample for dev"}
+{"repo": "osx360/osx360-drivers", "apply": "no", "kind": "novelty", "why": "Early Mac OS X on Xbox 360 port"}
+{"repo": "othermod/PSPi-Version-6", "apply": "yes", "kind": "hardware-mod", "why": "Replacement Pi mainboard for PSP 1000"}
+{"repo": "pLabs5/pLinux5-NG", "apply": "no", "kind": "os", "why": "README says development stopped; unstable, can brick"}
+{"repo": "palera1n/palera1n", "apply": "yes", "kind": "jailbreak-root", "why": "iOS jailbreak for A8-A11 devices"}
+{"repo": "paoloantinori/local_smarthinq1", "apply": "yes", "kind": "app-client", "why": "Local server replacing LG cloud for ThinQ1 appliances"}
+{"repo": "paulwieland/ratgdo", "apply": "yes", "kind": "firmware", "why": "Open firmware for local garage opener control board"}
+{"repo": "paxx12-snapmaker-u1/SnapmakerU1-Extended-Firmware", "apply": "yes", "kind": "firmware", "why": "Custom firmware adding SSH and extras to U1"}
+{"repo": "pgaskin/NickelMenu", "apply": "yes", "kind": "mod-plugin", "why": "Custom menu launcher installed on Kobo e-readers"}
+{"repo": "pgaskin/kobopatch", "apply": "yes", "kind": "mod-plugin", "why": "Patching system for Kobo firmware"}
+{"repo": "pickysysadmin/logitech-harmony-ir-archive", "apply": "no", "kind": "dataset", "why": "Archive of Harmony IR codes"}
+{"repo": "pikvm/pikvm", "apply": "yes", "kind": "os", "why": "DIY Raspberry Pi IP-KVM"}
+{"repo": "pklaus/brother_ql", "apply": "yes", "kind": "library", "why": "Python package to drive Brother QL label printers"}
+{"repo": "pmaillot/X32-Behringer", "apply": "yes", "kind": "app-client", "why": "OSC utilities for X32 mixer"}
+{"repo": "poad42/smolvlm_rk3588_full_npu_native", "apply": "no", "kind": "novelty", "why": "Model on RK3588 NPU demo"}
+{"repo": "polyend/tracker-ce", "apply": "yes", "kind": "firmware", "why": "Community edition firmware for Polyend Tracker"}
+{"repo": "prusa3d/Prusa-Firmware-Buddy", "apply": "yes", "kind": "firmware", "why": "Firmware for Prusa 32-bit printers"}
+{"repo": "prusa3d/PrusaSlicer", "apply": "yes", "kind": "app-client", "why": "Slicer that sends jobs to printers"}
+{"repo": "ps5-linux/ps5-linux-loader", "apply": "no", "kind": "excluded-safety", "why": "editor rule: PS5 news-only / leaked keys"}
+{"repo": "pschmitt/roombapy", "apply": "yes", "kind": "library", "why": "Python library for local Roomba control"}
+{"repo": "pyocd/pyOCD", "apply": "yes", "kind": "repair-tool", "why": "Tool for programming and debugging Cortex-M chips"}
+{"repo": "pywemo/pywemo", "apply": "yes", "kind": "library", "why": "Python library to set up and control WeMo"}
+{"repo": "quantum5/InsydeH2O-extractor-2", "apply": "yes", "kind": "repair-tool", "why": "Extracts Insyde BIOS images for reflashing"}
+{"repo": "queengooborg/OpenTag3D", "apply": "no", "kind": "writeup", "why": "Filament RFID standard specification website"}
+{"repo": "radiohagen/octatrack-modules", "apply": "yes", "kind": "mod-plugin", "why": "Octatrack firmware modules for octabam"}
+{"repo": "raomin/ESPAltherma", "apply": "yes", "kind": "firmware", "why": "ESP firmware reading Daikin Altherma heat pumps to MQTT"}
+{"repo": "ratgdo/esphome-ratgdo", "apply": "yes", "kind": "integration", "why": "ESPHome firmware for ratgdo garage door boards"}
+{"repo": "ratgdo/homekit-ratgdo", "apply": "yes", "kind": "firmware", "why": "HomeKit alternative firmware for ratgdo boards"}
+{"repo": "ravensclawx/HBLauncher", "apply": "yes", "kind": "mod-plugin", "why": "Homebrew launcher and SDK for Switch 2"}
+{"repo": "ravensclawx/ftpd-sb", "apply": "yes", "kind": "mod-plugin", "why": "Homebrew FTP server for Switch 2 launcher"}
+{"repo": "redballoonsecurity/ofrak", "apply": "no", "kind": "other", "why": "Binary reverse-engineering and analysis platform"}
+{"repo": "repeat98/modwerk", "apply": "yes", "kind": "mod-plugin", "why": "Browser builder and SDK for Elektron mods"}
+{"repo": "reschcloud/marstek_venus_e_modbus_home_assistant", "apply": "yes", "kind": "integration", "why": "HA Modbus config for Marstek Venus E battery"}
+{"repo": "reticulatedpines/magiclantern_simplified", "apply": "yes", "kind": "mod-plugin", "why": "Magic Lantern add-on software for Canon DSLRs"}
+{"repo": "rinkhals-community/Rinkhals", "apply": "yes", "kind": "firmware", "why": "Custom firmware for Anycubic Kobra printers"}
+{"repo": "rmitchellscott/xovi-qmd-extensions", "apply": "yes", "kind": "mod-plugin", "why": "QoL extensions for reMarkable xochitl interface"}
+{"repo": "robbins/tp-link-decrypt", "apply": "no", "kind": "other", "why": "TP-Link firmware decryption tool for research"}
+{"repo": "robinostlund/homeassistant-volkswagencarnet", "apply": "yes", "kind": "integration", "why": "Home Assistant VW Connect integration, actively maintained"}
+{"repo": "rockbox-y1/rockbox", "apply": "yes", "kind": "firmware", "why": "Rockbox ROM for Innioasis Y1"}
+{"repo": "ronangaillard/fs200-classic-mac", "apply": "yes", "kind": "driver", "why": "Classic Mac SCSI driver for Epson FilmScan 200"}
+{"repo": "rytilahti/python-miio", "apply": "yes", "kind": "library", "why": "Library and CLI controlling Xiaomi miIO/MIoT devices"}
+{"repo": "safijari/openpuck", "apply": "yes", "kind": "firmware", "why": "Replacement puck firmware for Steam Controller 2"}
+{"repo": "sailingnaturali/signalk-mcp", "apply": "yes", "kind": "integration", "why": "MCP server and CLI for a boat's SignalK"}
+{"repo": "sailingnaturali/signalk-ntfy-relay", "apply": "yes", "kind": "mod-plugin", "why": "Signal K plugin routing notifications"}
+{"repo": "sambanks/octabam", "apply": "yes", "kind": "firmware", "why": "Community firmware remixer for Octatrack"}
+{"repo": "sammycdubs/dreo-rf-control", "apply": "yes", "kind": "integration", "why": "ESP32 RF-to-MQTT bridge for Dreo ceiling fan"}
+{"repo": "samstaton/pro800", "apply": "yes", "kind": "editor", "why": "Pro 800 SysEx web editor and tuning patches"}
+{"repo": "scottjg/coway-local", "apply": "yes", "kind": "integration", "why": "Local HA control of Coway purifiers without cloud"}
+{"repo": "sensepost/objection", "apply": "no", "kind": "other", "why": "Mobile security assessment toolkit"}
+{"repo": "seun-novodev/android-tv-debloat-toolkit", "apply": "no", "kind": "other", "why": "README says unmaintained or superseded"}
+{"repo": "shadps4-emu/shadPS4", "apply": "no", "kind": "other", "why": "PC emulator of PS4, not applied to owned device"}
+{"repo": "shihabal3amri/DiPlay", "apply": "yes", "kind": "app-client", "why": "CarPlay receiver app installed on BYD head units"}
+{"repo": "shooking/ZoomPedalFun", "apply": "no", "kind": "writeup", "why": "Grab-bag of research notes and experiment scripts"}
+{"repo": "simbasjungles/free-my-tv", "apply": "yes", "kind": "app-client", "why": "Ad-free home screen for Google TV, webOS, Tizen"}
+{"repo": "simmsb/at32f4xx-hal", "apply": "no", "kind": "other", "why": "Generic MCU HAL, maker's supporting code"}
+{"repo": "simmsb/egret-can-flasher", "apply": "yes", "kind": "repair-tool", "why": "ESP32 CAN flasher for Egret display unit"}
+{"repo": "simmsb/scooter-display", "apply": "yes", "kind": "firmware", "why": "Custom display firmware for Egret GT scooter"}
+{"repo": "sipeed/NanoKVM", "apply": "yes", "kind": "firmware", "why": "Open software for NanoKVM devices"}
+{"repo": "siraben/ti84p-re", "apply": "no", "kind": "writeup", "why": "Reverse-engineering reference for TI-84 Plus OS"}
+{"repo": "skylot/jadx", "apply": "no", "kind": "other", "why": "Android decompiler for analysis"}
+{"repo": "snarebes/SampQOL-OS", "apply": "yes", "kind": "mod-plugin", "why": "SD-card mod adding workflow to MPC Sample"}
+{"repo": "sneakinhysteria/EarFix", "apply": "yes", "kind": "app-client", "why": "Audio plugin for audiogram-based hearing correction"}
+{"repo": "soejrd/digisophie", "apply": "yes", "kind": "mod-plugin", "why": "Synth machine mod for Digitakt Mk1"}
+{"repo": "soyersoyer/sysex-controls", "apply": "yes", "kind": "editor", "why": "Linux configurator for Akai/Arturia/Korg controllers"}
+{"repo": "sparky8512/starlink-grpc-tools", "apply": "yes", "kind": "app-client", "why": "Tools to read and control Starlink dish"}
+{"repo": "spuder/OpenSpool", "apply": "yes", "kind": "hardware-mod", "why": "DIY NFC filament tags for Bambu printers"}
+{"repo": "starkillerOG/reolink_aio", "apply": "yes", "kind": "library", "why": "Python library for Reolink cameras and NVRs"}
+{"repo": "starman-tech/mousepods", "apply": "yes", "kind": "app-client", "why": "AirPods head tracking app on Linux"}
+{"repo": "stevene1919/vidaa", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for VIDAA TVs"}
+{"repo": "suboss87/my-kids-tv", "apply": "yes", "kind": "app-client", "why": "Kid-focused replacement home screen for Android, webOS, Tizen TVs"}
+{"repo": "summershrimp/NikonUnlock", "apply": "no", "kind": "excluded-safety", "why": "Unlocks HDMI RAW, a paid Nikon feature"}
+{"repo": "switchbrew/libnx", "apply": "yes", "kind": "library", "why": "Switch homebrew userland library"}
+{"repo": "syxanash/DiZZi", "apply": "yes", "kind": "app-client", "why": "Desktop app reading Beybattle Pass launch data over BLE"}
+{"repo": "tahnok/colmi_r02_client", "apply": "yes", "kind": "app-client", "why": "Offline client for Colmi R02 rings"}
+{"repo": "tanguymossion/saic_ismart", "apply": "yes", "kind": "library", "why": "Dart client for MG/SAIC iSmart API"}
+{"repo": "tarikcampos/MPC-Sample-Toolkit", "apply": "yes", "kind": "editor", "why": "Toolkit to create and edit MPC Sample projects"}
+{"repo": "tcgoetz/GarminDB", "apply": "yes", "kind": "app-client", "why": "Downloads Garmin data into local database"}
+{"repo": "teslamate-org/teslamate", "apply": "yes", "kind": "app-client", "why": "Self-hosted Tesla data logger"}
+{"repo": "teslamotors/fleet-telemetry", "apply": "yes", "kind": "integration", "why": "Self-hostable Tesla telemetry server for owners"}
+{"repo": "teslamotors/vehicle-command", "apply": "yes", "kind": "library", "why": "Tesla command SDK and CLI incl. BLE"}
+{"repo": "teufelaudio/mynd-app", "apply": "yes", "kind": "app-client", "why": "Bluetooth controller app for Teufel MYND"}
+{"repo": "teufelaudio/mynd-firmware", "apply": "yes", "kind": "firmware", "why": "Open firmware for Teufel MYND speaker"}
+{"repo": "themactep/thingino-firmware", "apply": "yes", "kind": "firmware", "why": "Open firmware for Ingenic IP cameras"}
+{"repo": "themanro/ZoomMultistompZDL", "apply": "yes", "kind": "mod-plugin", "why": "Custom effects and browser editor installed on Zoom pedals"}
+{"repo": "thinglabsoss/superbird-tool", "apply": "no", "kind": "other", "why": "README says unmaintained or superseded"}
+{"repo": "throwaway31265/free-sleep", "apply": "yes", "kind": "app-client", "why": "Local control software for Eight Sleep Pods"}
+{"repo": "throwaway96/chariot-autoroot", "apply": "yes", "kind": "jailbreak-root", "why": "Root tool for webOS 1 LG TVs"}
+{"repo": "throwaway96/dejavuln-autoroot", "apply": "yes", "kind": "jailbreak-root", "why": "USB autoroot tool for LG webOS TVs"}
+{"repo": "throwaway96/faultmanager-autoroot", "apply": "yes", "kind": "jailbreak-root", "why": "Root script for LG webOS 4.0+ TVs"}
+{"repo": "throwaway96/mvpd-autoroot", "apply": "yes", "kind": "jailbreak-root", "why": "Root script for webOS 1 to 3.4.2 TVs"}
+{"repo": "tidepool-org/Loop", "apply": "no", "kind": "excluded-safety", "why": "Automated insulin delivery app"}
+{"repo": "tidepool-org/LoopKit", "apply": "no", "kind": "excluded-safety", "why": "Frameworks for closed-loop insulin dosing"}
+{"repo": "tiehfood/ha-miele-at-lan", "apply": "yes", "kind": "integration", "why": "Local Home Assistant integration for Miele appliances"}
+{"repo": "tigard-tools/tigard", "apply": "yes", "kind": "hardware-mod", "why": "Open FT2232H board for UART, SPI, JTAG"}
+{"repo": "timhastie/octatrick-modules", "apply": "yes", "kind": "mod-plugin", "why": "Firmware modules for Octatrack via octabam"}
+{"repo": "tinygrad/tinygrad", "apply": "yes", "kind": "driver", "why": "Includes eGPU driver usable on Arm Macs"}
+{"repo": "tis24dev/addhOn", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for Haier hOn appliances"}
+{"repo": "toltec-dev/toltec", "apply": "no", "kind": "other", "why": "Archived package repo, superseded by Vellum"}
+{"repo": "tombabolewski/ha-vidaa-tv", "apply": "yes", "kind": "integration", "why": "Home Assistant component for VIDAA TVs, no cloud"}
+{"repo": "tombabolewski/vidaa-control", "apply": "yes", "kind": "library", "why": "Python library and CLI for local VIDAA TV control"}
+{"repo": "tommyb3ll/FlowCE", "apply": "yes", "kind": "app-client", "why": "Computer algebra apps for TI-84 Plus CE"}
+{"repo": "toniebox-reverse-engineering/teddycloud", "apply": "yes", "kind": "app-client", "why": "Local replacement server for Toniebox cloud"}
+{"repo": "tracelistener/aira-switcher", "apply": "no", "kind": "excluded-safety", "why": "Converts Aira unit into other paid models"}
+{"repo": "transcendentsoftware-jd/JiboExperiments", "apply": "yes", "kind": "app-client", "why": "Self-hostable OpenJibo cloud for Jibo robots"}
+{"repo": "tsightler/honstar-mqtt", "apply": "no", "kind": "integration", "why": "README says no longer maintained"}
+{"repo": "tsightler/ring-mqtt", "apply": "yes", "kind": "integration", "why": "MQTT bridge for Ring devices to Home Assistant"}
+{"repo": "tstapler/CrossInk", "apply": "yes", "kind": "firmware", "why": "CrossPoint fork firmware for Xteink X3/X4"}
+{"repo": "tubist2004/ESP32_D-Bus_Adapter", "apply": "yes", "kind": "hardware-mod", "why": "ESP32 D-Bus adapter hardware for BSH appliances"}
+{"repo": "tylermcm/WonderLanternZ7", "apply": "yes", "kind": "firmware", "why": "Firmware extensions for original Nikon Z7"}
+{"repo": "udhaykumarbala/cleanyourtv-app", "apply": "yes", "kind": "debloat", "why": "Phone app that debloats Android TVs over ADB"}
+{"repo": "unixorn/internet-of-trash", "apply": "no", "kind": "list", "why": "List of IoT devices to avoid"}
+{"repo": "unknown321/wampy", "apply": "yes", "kind": "mod-plugin", "why": "Interface addon for Sony Walkman players"}
+{"repo": "usenocturne/nocturne", "apply": "yes", "kind": "firmware", "why": "Replacement firmware for Spotify Car Thing"}
+{"repo": "usetrmnl/byos_sinatra", "apply": "yes", "kind": "integration", "why": "Self-hosted server for TRMNL devices"}
+{"repo": "usetrmnl/firmware", "apply": "yes", "kind": "firmware", "why": "Firmware for TRMNL e-ink display"}
+{"repo": "usr-ein/TriMixxx", "apply": "yes", "kind": "hardware-mod", "why": "Rebuilds CDJ internals around Raspberry Pi running Mixxx"}
+{"repo": "usr-ein/mixxx", "apply": "no", "kind": "other", "why": "Personal fork of upstream Mixxx DJ software"}
+{"repo": "vacuula/fang", "apply": "yes", "kind": "firmware", "why": "Local control of Neato vacuums"}
+{"repo": "vedderb/bldc", "apply": "yes", "kind": "firmware", "why": "VESC motor controller firmware"}
+{"repo": "vedderb/vesc_tool", "apply": "yes", "kind": "app-client", "why": "Configuration tool for VESC controllers"}
+{"repo": "vellum-dev/vellum", "apply": "yes", "kind": "app-client", "why": "Package manager for reMarkable tablets"}
+{"repo": "vikrapivin/nano5g_bootstub", "apply": "yes", "kind": "jailbreak-root", "why": "Untethered boot into Rockbox on iPod nano 5G"}
+{"repo": "vikrapivin/nano5g_emCORE", "apply": "yes", "kind": "firmware", "why": "emCORE boot kernel for iPod nano 5G"}
+{"repo": "vivier/phomemo-tools", "apply": "yes", "kind": "driver", "why": "Linux CUPS driver for Phomemo thermal printers"}
+{"repo": "warrenrees/ha_vidaatv", "apply": "yes", "kind": "integration", "why": "Home Assistant integration for Hisense/VIDAA TVs"}
+{"repo": "warrenrees/myhisense-tv", "apply": "yes", "kind": "library", "why": "Python library and MQTT bridge controlling VIDAA TVs"}
+{"repo": "webosbrew/apps-repo", "apply": "no", "kind": "list", "why": "Package index and website source for homebrew apps"}
+{"repo": "webosbrew/dev-manager-desktop", "apply": "yes", "kind": "app-client", "why": "Desktop tool to install apps on webOS TVs"}
+{"repo": "webosbrew/hyperion-webos", "apply": "yes", "kind": "integration", "why": "Screen grabber feeding Hyperion ambilight from webOS TVs"}
+{"repo": "webosbrew/webos-homebrew-channel", "apply": "yes", "kind": "app-client", "why": "Homebrew package manager and root services for webOS TVs"}
+{"repo": "webosbrew/youtube-webos", "apply": "yes", "kind": "app-client", "why": "Ad-free YouTube app for webOS TVs"}
+{"repo": "weinzii/vidaa-edge", "apply": "yes", "kind": "app-client", "why": "VIDAA toolkit with PWA installer and remote control"}
+{"repo": "wheregoes/byd-apps", "apply": "yes", "kind": "app-client", "why": "Installable APKs for BYD DiLink 3 head units"}
+{"repo": "wheregoes/byd-dolphin-hacking", "apply": "no", "kind": "writeup", "why": "Research and RE notes on BYD Dolphin head unit"}
+{"repo": "wltechblog/thingino-installers", "apply": "yes", "kind": "firmware", "why": "SD card installers flashing Thingino onto cameras"}
+{"repo": "wshobson/agents", "apply": "no", "kind": "other", "why": "AI coding agent plugins, unrelated to devices"}
+{"repo": "xaskasdf/ps2-llm", "apply": "no", "kind": "novelty", "why": "LLM demo running on PS2"}
+{"repo": "xn--nding-jua/DDX3216", "apply": "no", "kind": "novelty", "why": "Homemade BIOS booting DOS on mixer"}
+{"repo": "xtech/fw-openmower-v2", "apply": "yes", "kind": "firmware", "why": "Firmware for OpenMower xCore board across mower platforms"}
+{"repo": "y1-community/Innioasis-Updater", "apply": "no", "kind": "other", "why": "Hosts website pages; the updater lives elsewhere"}
+{"repo": "yash-srivastava/Overdrive-release", "apply": "yes", "kind": "app-client", "why": "Dashcam and sentry mode APK for BYD head units"}
+{"repo": "yehia-mamdouh/Hisense-Smart-TV-Security-Research", "apply": "no", "kind": "poc", "why": "Vulnerability research findings on VIDAA TV"}
+{"repo": "yoziru/esphome-tesla-ble", "apply": "yes", "kind": "integration", "why": "ESPHome ESP32 BLE control for Tesla"}
+{"repo": "yoziru/tesla-ble", "apply": "yes", "kind": "library", "why": "C++ library for local Tesla BLE control"}
+{"repo": "ytulsiani/furrytails-api", "apply": "yes", "kind": "app-client", "why": "Dockerized local wrapper for litter box cloud API; no README"}
+{"repo": "yuliskov/SmartTube", "apply": "yes", "kind": "app-client", "why": "Open-source ad-free media client for Android TVs"}
+{"repo": "zane-programs/reversing-with-claude-code", "apply": "no", "kind": "writeup", "why": "Talk companion with RE notes and malware analysis"}
+{"repo": "zednaked/jangada", "apply": "yes", "kind": "firmware", "why": "Felucca-based synth firmware fork for FM-1"}
+{"repo": "zenfyrdev/bootloader-unlock-wall-of-shame", "apply": "no", "kind": "list", "why": "List of brands blocking bootloader unlocks"}
+{"repo": "zephyrproject-rtos/zephyr", "apply": "no", "kind": "other", "why": "General RTOS, not device-specific"}
+{"repo": "zinja-coder/jadx-ai-mcp", "apply": "no", "kind": "other", "why": "LLM APK analysis plugin"}
+{"repo": "zynthian/zynthian-ui", "apply": "yes", "kind": "app-client", "why": "UI software for Zynthian open synth box"}
