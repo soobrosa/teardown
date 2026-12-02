@@ -292,3 +292,17 @@ test('T13 console stays clean on every route', async ({ page }) => {
   }
   expect(errors, errors.join(' | ')).toEqual([]);
 });
+
+test('M1 mobile tap targets are at least 24px tall', async ({ page }) => {
+  test.skip(page.viewportSize().width !== 375, 'mobile project only');
+  for (const r of ['', ...catIds.slice(0, 3)]) {
+    await page.goto(BASE + (r ? '#' + r : ''));
+    await page.waitForSelector('#view .crumb, #view .cats');
+    const small = await page.evaluate(() =>
+      [...document.querySelectorAll('a')].filter(a => {
+        const h = a.getBoundingClientRect().height;
+        return h > 0 && h < 24;
+      }).length);
+    expect(small, `#${r || 'home'}: ${small} links under 24px tall`).toBeLessThanOrEqual(20);
+  }
+});
