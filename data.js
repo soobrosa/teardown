@@ -8,8 +8,15 @@ const CHECKED='26 November 2026';
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const [_d,_m,_y]=CHECKED.split(' ');
 const _mi=MONTHS.indexOf(_m.slice(0,3)), _yr=+_y;
-const NEWRX=_mi>0 ? new RegExp('('+MONTHS[_mi-1]+'|'+MONTHS[_mi]+') '+_yr)
-                  : new RegExp('('+MONTHS[11]+' '+(_yr-1)+'|'+MONTHS[0]+' '+_yr+')');
+// The two "new" months ending at CHECKED, handling the Dec -> Jan rollover. The page
+// reads NEWMONTHS for the ticker sort and NEWBLURB for the What's New page, so nothing
+// else needs a hand edit when the month turns.
+const _FULL=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const NEWMONTHS=_mi>0?{prev:MONTHS[_mi-1]+' '+_yr,cur:MONTHS[_mi]+' '+_yr}
+                     :{prev:MONTHS[11]+' '+(_yr-1),cur:MONTHS[0]+' '+_yr};
+const NEWBLURB=(()=>{const[pm,py]=NEWMONTHS.prev.split(' '),[cm,cy]=NEWMONTHS.cur.split(' '),f=m=>_FULL[MONTHS.indexOf(m)];
+ return py===cy?f(pm)+' and '+f(cm)+' '+cy:f(pm)+' '+py+' and '+f(cm)+' '+cy})();
+const NEWRX=new RegExp('('+NEWMONTHS.prev+'|'+NEWMONTHS.cur+')');
 const CATS=[
 {"id":"cars","name":"Cars & telematics","blurb":"Head units, engine computers, owner apps and the fight over vehicle data.","subs":["Owner hacks","Head units","Apps & APIs","Telematics & security","Data access fights","CAN bus & diagnostics","Tesla"]},
 {"id":"consoles","name":"Game consoles","blurb":"PS5 and Switch 2 jailbreaks, Linux on PS5, and Sony’s firmware race.","subs":["PlayStation 5","Nintendo Switch 2","Xbox","Valve","Nintendo classics","PlayStation classics","Retro & handhelds"]},
