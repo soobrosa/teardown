@@ -41,13 +41,29 @@ Review the pull request and merge it. GitHub Pages then publishes the update.
 
 To steer future runs, delete rows you don't want before merging, or add a line under "Standing instructions from the editor" in `journal.md`. The next run reads both.
 
+## Build & test
+
+The pipeline is: `data.js` → `scripts/repo-health.mjs` → `scripts/prerender.mjs` → tests. The weekly refresh edits only `data.js`; everything else is derived.
+
+```bash
+npm install                           # jsdom + Playwright
+node scripts/repo-health.mjs --write  # rate every repo (about 90 s for ~420 repos)
+npm run prerender                     # rewrite the JS-free snapshot in index.html and all.html (never hand-edit them)
+npm run check                         # prerender --check: fails if index.html is stale vs data.js
+npm test                              # Playwright: link suite, date rollover, no-JS rendering, at two viewports
+npm run test:page                     # jsdom route check used by the weekly refresh
+```
+
+`npm run check` is what keeps data.js and the page in sync: a change to `data.js` without a `npm run prerender` fails CI (`.github/workflows/test.yml`, which also runs on every push or PR touching the data or page). `scripts/prerender.mjs` also writes the head metadata (description, canonical, Open Graph) with the checked-on date. Never hand-edit `index.html`'s `<!--pr:...-->` regions, `health.js` or `all.html`.
+
 ## Run it locally
 
 ```bash
-npm i --no-save jsdom@24
+npm install                           # was: npm i --no-save jsdom@24
 node scripts/check-repos.mjs        # validate data.js and all repos
 node scripts/test-page.mjs          # render test
 node scripts/repo-health.mjs --write  # repo health labels (about 90 s for ~420 repos)
+npm run prerender                     # rebuild the JS-free snapshot after editing data.js
 npx serve .                         # or open index.html via any static server
 ```
 

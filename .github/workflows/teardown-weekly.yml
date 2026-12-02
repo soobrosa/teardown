@@ -48,6 +48,9 @@ jobs:
       - name: Prune to maintained, applicable repos (inclusion rule)
         run: node scripts/prune.mjs --write
 
+      - name: Prerender (JS-free snapshot, all.html, head metadata)
+        run: node scripts/prerender.mjs
+
       - name: Final check (fails the run if data.js is broken)
         run: |
           node scripts/check-repos.mjs
@@ -66,6 +69,7 @@ jobs:
             index.html
             health.js
             health.json
+            all.html
             journal.md
             profiles/
             scripts/

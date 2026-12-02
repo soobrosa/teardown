@@ -11,6 +11,7 @@ export default defineConfig({
     url: 'http://127.0.0.1:4173/',
     reuseExistingServer: true,
   },
+  reporter: process.env.CI ? [['github'], ['html', { open: 'never' }]] : [['list']],
   projects: [
     { name: 'desktop', use: { viewport: { width: 1280, height: 800 } } },
     { name: 'mobile', use: { viewport: { width: 375, height: 812 } } },

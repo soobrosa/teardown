@@ -4,6 +4,8 @@
   "description": "Teardown Index: open code for the hardware you own",
   "type": "module",
   "scripts": {
+    "prerender": "node scripts/prerender.mjs",
+    "check": "node scripts/prerender.mjs --check",
     "test:page": "node scripts/test-page.mjs",
     "test": "playwright test"
   },
