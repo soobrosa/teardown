@@ -57,6 +57,9 @@ hr.short{width:85%;margin:14px auto}
 .count{font-size:15px;color:#333}
 h3{font:bold 18px "Times New Roman",serif;margin:18px 0 6px;background:#dcdcdc;padding:2px 6px}
 .subcats{columns:2;column-gap:40px;margin:8px 0 0;padding-left:22px}
+/* Room to scroll: the last subcategory heading must reach the top of the screen
+   when its jump link is used, so category pages get a scroll tail. */
+.page:has(.subcats){padding-bottom:380px}
 .subcats li{break-inside:avoid;margin-bottom:4px}
 @media(max-width:620px){.subcats{columns:1}}
 ul.sites{padding-left:22px;margin:6px 0}
@@ -95,13 +98,13 @@ table.ht{border-collapse:collapse;width:100%;font-size:14px}table.ht th,table.ht
 <div class="page">
  <div class="mast">
   <div class="btns">
-   <a class="btn" href="#new"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#9ab"/><stop offset="1" stop-color="#456"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#g1)" stroke="#333"/><path d="M28 11l4.5 10 11 1-8.3 7.4 2.5 10.8L28 34.5l-9.7 5.7 2.5-10.8L12.5 22l11-1z" fill="#ffd400" stroke="#8a6d00"/></svg>New</a>
-   <a class="btn" href="#ai"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g2" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff8c0"/><stop offset=".55" stop-color="#e8c84a"/><stop offset="1" stop-color="#8a6d00"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#g2)" stroke="#333"/><rect x="15" y="19" width="26" height="20" rx="4" fill="#ddd" stroke="#222" stroke-width="2"/><circle cx="23" cy="28" r="3" fill="#cc0000"/><circle cx="33" cy="28" r="3" fill="#cc0000"/><path d="M28 19v-6M24 34h8" stroke="#222" stroke-width="2"/><circle cx="28" cy="12" r="2" fill="#222"/></svg>AI Picks</a>
+   <a class="btn" href="#new"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="ic-new" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#9ab"/><stop offset="1" stop-color="#456"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#ic-new)" stroke="#333"/><path d="M28 11l4.5 10 11 1-8.3 7.4 2.5 10.8L28 34.5l-9.7 5.7 2.5-10.8L12.5 22l11-1z" fill="#ffd400" stroke="#8a6d00"/></svg>New</a>
+   <a class="btn" href="#ai"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="ic-ai" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff8c0"/><stop offset=".55" stop-color="#e8c84a"/><stop offset="1" stop-color="#8a6d00"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#ic-ai)" stroke="#333"/><rect x="15" y="19" width="26" height="20" rx="4" fill="#ddd" stroke="#222" stroke-width="2"/><circle cx="23" cy="28" r="3" fill="#cc0000"/><circle cx="33" cy="28" r="3" fill="#cc0000"/><path d="M28 19v-6M24 34h8" stroke="#222" stroke-width="2"/><circle cx="28" cy="12" r="2" fill="#222"/></svg>AI Picks</a>
   </div>
   <a class="word" href="#top"><b>Teardown&nbsp;Index</b><small>open code for the hardware you own</small></a>
   <div class="btns">
-   <a class="btn" href="#fight"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g3" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#e88"/><stop offset="1" stop-color="#822"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#g3)" stroke="#333"/><rect x="14" y="16" width="28" height="22" fill="#fff" stroke="#222"/><path d="M17 21h22M17 25h22M17 29h14M17 33h18" stroke="#444"/><path d="M31 41l9-15 4 2-9 15z" fill="#222"/></svg>Pushback</a>
-   <a class="btn" href="#repos"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g4" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#e0f0ff"/><stop offset=".55" stop-color="#58c"/><stop offset="1" stop-color="#124"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#g4)" stroke="#333"/><path d="M20 20l-7 8 7 8M36 20l7 8-7 8M31 17l-6 22" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round"/></svg>Code</a>
+   <a class="btn" href="#fight"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="ic-fight" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#e88"/><stop offset="1" stop-color="#822"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#ic-fight)" stroke="#333"/><rect x="14" y="16" width="28" height="22" fill="#fff" stroke="#222"/><path d="M17 21h22M17 25h22M17 29h14M17 33h18" stroke="#444"/><path d="M31 41l9-15 4 2-9 15z" fill="#222"/></svg>Pushback</a>
+   <a class="btn" href="#repos"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="ic-code" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#e0f0ff"/><stop offset=".55" stop-color="#58c"/><stop offset="1" stop-color="#124"/></radialGradient></defs><circle cx="28" cy="28" r="26" fill="url(#ic-code)" stroke="#333"/><path d="M20 20l-7 8 7 8M36 20l7 8-7 8M31 17l-6 22" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round"/></svg>Code</a>
   </div>
  </div>
  <div class="ads">
@@ -127,8 +130,10 @@ table.ht{border-collapse:collapse;width:100%;font-size:14px}table.ht th,table.ht
 const TAGX={ai:'AI-assisted',sec:'Security',mod:'Firmware & Homebrew',repair:'Repair',fight:'Pushback'};
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const catOf=id=>CATS.find(c=>c.id===id);
+const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+const subId=(cid,s)=>'sub-'+cid+'-'+slug(s);
 const view=document.getElementById('view'),q=document.getElementById('q');
-let tag='all',pending=null;
+let tag='all';
 const pass=e=>!e.arch&&(tag==='all'||e.tags.includes(tag));
 const n=(c,s)=>E.filter(e=>e.c===c&&(!s||e.s===s)&&pass(e)).length;
 const H=(typeof HEALTH!=='undefined')?HEALTH:{};
@@ -141,19 +146,19 @@ function opts(){document.getElementById('opts').innerHTML='Show: '+[['all','Ever
 document.getElementById('opts').addEventListener('click',ev=>{const a=ev.target.closest('a[data-t]');if(!a)return;ev.preventDefault();tag=a.dataset.t;try{localStorage.setItem('tdx-tag',tag)}catch(_){}render()});
 document.getElementById('optl').addEventListener('click',ev=>{ev.preventDefault();document.getElementById('opts').scrollIntoView({block:'center'})});
 document.getElementById('toplinks').innerHTML=['Home Assistant|home','Switch 2|consoles','Tesla|cars','CAN bus|cars','Elektron|music','FM-1|music','Bambu|pcs','LG TVs|tvs','Robot Vacuums|home','Kindle|ereaders'].map(x=>{const[a,b]=x.split('|');return '<a href="#'+b+'" data-q="'+a+'">'+a+'</a>'}).join(' - ')+'<br><a href="#new">What&#39;s New</a> - <a href="#ai">AI Picks</a> - <a href="#fight">Today&#39;s Pushback</a> - <b><a href="#repos">Code</a></b> - <b><a href="#health">Repo Health</a></b>';
-document.getElementById('toplinks').addEventListener('click',ev=>{const a=ev.target.closest('a[data-q]');if(!a)return;ev.preventDefault();q.value=a.dataset.q;render()});
-document.getElementById('foot').innerHTML='<span class="k">Browse by kind</span> '+Object.entries(TAGX).map(([k,v])=>'<a href="#top" data-t="'+k+'">'+v+'</a>').join(' - ')+'<br><span class="k">Hot devices</span> '+['Jeep Cherokee','DJI Romo','SP-404MKII','Model:Cycles','FM-1','Nest Thermostat','AirPort'].map(w=>'<a href="#top" data-q="'+w+'">'+w+'</a>').join(' - ');
-document.getElementById('foot').addEventListener('click',ev=>{const a=ev.target.closest('a');if(!a)return;if(a.dataset.t){ev.preventDefault();tag=a.dataset.t;render()}else if(a.dataset.q){ev.preventDefault();q.value=a.dataset.q;render()}});
-document.getElementById('f').addEventListener('submit',ev=>{ev.preventDefault();render()});
+document.getElementById('toplinks').addEventListener('click',ev=>{const a=ev.target.closest('a[data-q]');if(!a)return;ev.preventDefault();const h='#q='+encodeURIComponent(a.dataset.q);if(location.hash===h)render();else location.hash=h});
+document.getElementById('foot').innerHTML='<span class="k">Browse by kind</span> '+Object.entries(TAGX).map(([k,v])=>'<a href="#top" data-t="'+k+'">'+v+'</a>').join(' - ')+'<br><span class="k">Hot devices</span> '+['Jeep Cherokee','KOReader','SP-404MKII','Model:Cycles','FM-1','Nest Thermostat','Steam Deck'].map(w=>'<a href="#top" data-q="'+w+'">'+w+'</a>').join(' - ');
+document.getElementById('foot').addEventListener('click',ev=>{const a=ev.target.closest('a');if(!a)return;if(a.dataset.t){ev.preventDefault();tag=a.dataset.t;render()}else if(a.dataset.q){ev.preventDefault();const h='#q='+encodeURIComponent(a.dataset.q);if(location.hash===h)render();else location.hash=h}});
+document.getElementById('f').addEventListener('submit',ev=>{ev.preventDefault();const t=q.value.trim();if(t){const h='#q='+encodeURIComponent(t);if(location.hash===h)render();else location.hash=h}else if(location.hash.slice(1).startsWith('q='))location.hash='#top';else render()});
 function home(){
  const C=null; // weekly column lives in the PR report since the repo-only rule (27 Nov 2026)
- view.innerHTML=(C?'<div class="col"><div class="colh">This Week in Teardowns <span>'+esc(C.date)+'</span></div><p><b>'+esc(C.title)+'.</b> '+esc(C.body[0])+' <a href="#column">Full column...</a></p></div>':'')+'<ul class="cats">'+CATS.filter(c=>n(c.id)).map(c=>{const subs=c.subs.filter(s=>n(c.id,s)).slice(0,3);return '<li><div class="h"><a href="#'+c.id+'">'+esc(c.name)+'</a>'+(XTRA[c.id]?' <span class="x">[<a href="#'+c.id+'">Xtra!</a>]</span>':'')+'</div><div class="s">'+subs.map(s=>'<a href="#'+c.id+'" data-s="'+esc(s)+'">'+esc(s)+'</a>').join(', ')+'...</div></li>'}).join('')+'<li><div class="h"><a href="#repos">Code Repositories</a></div><div class="s"><a href="#repos">GitHub</a>, <a href="#repos">GitLab</a>, <a href="#ai">AI-Assisted</a>...</div></li></ul>';
+ view.innerHTML=(C?'<div class="col"><div class="colh">This Week in Teardowns <span>'+esc(C.date)+'</span></div><p><b>'+esc(C.title)+'.</b> '+esc(C.body[0])+' <a href="#column">Full column...</a></p></div>':'')+'<ul class="cats">'+CATS.filter(c=>n(c.id)).map(c=>{const subs=c.subs.filter(s=>n(c.id,s)).slice(0,3);return '<li><div class="h"><a href="#'+c.id+'">'+esc(c.name)+'</a>'+(XTRA[c.id]?' <span class="x">[<a href="#'+c.id+'">Xtra!</a>]</span>':'')+'</div><div class="s">'+subs.map(s=>'<a href="#'+c.id+'/'+slug(s)+'" data-s="'+esc(s)+'">'+esc(s)+'</a>').join(', ')+'...</div></li>'}).join('')+'<li><div class="h"><a href="#repos">Code Repositories</a></div><div class="s"><a href="#repos">GitHub</a>, <a href="#repos">GitLab</a>, <a href="#ai">AI-Assisted</a>...</div></li></ul>';
 }
 function cat(id,focus){
  const c=catOf(id);const list=E.filter(e=>e.c===id&&pass(e));
- view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>'+esc(c.name)+'</b> <span class="count">('+list.length+' listings)</span></p><p>'+esc(c.blurb)+'</p><h3>Categories</h3><ul class="subcats">'+c.subs.map((s,k)=>n(id,s)?'<li><a href="#'+id+'" data-jump="g'+k+'">'+esc(s)+'</a> ('+n(id,s)+')</li>':'').join('')+'</ul>'+
- (list.length?c.subs.map((s,k)=>{const g=list.filter(e=>e.s===s);return g.length?'<h3 id="g'+k+'">'+esc(s)+'</h3><ul class="sites">'+g.map(e=>site(e,false)).join('')+'</ul>':''}).join(''):'<p>No listings under this filter. <a href="#'+id+'" data-t="all">Show everything</a>.</p>');
- if(focus){const el=document.getElementById('g'+c.subs.indexOf(focus));if(el)el.scrollIntoView()}else window.scrollTo(0,0);
+ view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>'+esc(c.name)+'</b> <span class="count">('+list.length+' listings)</span></p><p>'+esc(c.blurb)+'</p><h3>Categories</h3><ul class="subcats">'+c.subs.map(s=>n(id,s)?'<li><a href="#'+id+'/'+slug(s)+'" data-jump="'+subId(id,s)+'">'+esc(s)+'</a> ('+n(id,s)+')</li>':'').join('')+'</ul>'+
+ (list.length?c.subs.map(s=>{const g=list.filter(e=>e.s===s);return g.length?'<h3 id="'+subId(id,s)+'">'+esc(s)+'</h3><ul class="sites">'+g.map(e=>site(e,false)).join('')+'</ul>':''}).join(''):'<p>No listings under this filter. <a href="#'+id+'" data-t="all">Show everything</a>.</p>');
+ if(focus){const el=document.getElementById(subId(id,focus));if(el)el.scrollIntoView()}else window.scrollTo(0,0);
 }
 function flat(title,list,blurb){view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>'+title+'</b> <span class="count">('+list.length+' listings)</span></p>'+(blurb?'<p>'+blurb+'</p>':'')+'<ul class="sites">'+list.map(e=>site(e,true)).join('')+'</ul>';window.scrollTo(0,0)}
 function columns(){view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>This Week in Teardowns</b> <span class="count">('+COLUMNS.length+' columns)</span></p>'+COLUMNS.map(C=>'<h3>'+esc(C.date)+': '+esc(C.title)+'</h3>'+C.body.map(p=>'<p>'+esc(p)+'</p>').join('')+(C.links&&C.links.length?'<p class="where">Read more: '+C.links.map(([t,u])=>'<a href="'+esc(u)+'">'+esc(t)+'</a>').join(' - ')+'</p>':'')).join('');window.scrollTo(0,0)}
@@ -164,9 +169,9 @@ function search(term){
  const w=term.toLowerCase().split(/\s+/).filter(Boolean);
  const cats=CATS.flatMap(c=>c.subs.map(s=>({c,s}))).filter(({c,s})=>n(c.id,s)&&w.every(x=>(c.name+' '+s).toLowerCase().includes(x)));
  const hits=E.filter(pass).filter(e=>w.every(x=>(e.t+' '+e.x+' '+e.s+' '+catOf(e.c).name+' '+e.gh.join(' ')).toLowerCase().includes(x)));
- view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>Search Results</b> for <i>'+esc(term)+'</i></p><h3>Category Matches ('+cats.length+')</h3>'+(cats.length?'<ul class="sites">'+cats.map(({c,s})=>'<li><a href="#'+c.id+'" data-s="'+esc(s)+'">'+esc(c.name)+': '+esc(s)+'</a></li>').join('')+'</ul>':'<p>None.</p>')+'<h3>Site Matches ('+hits.length+')</h3>'+(hits.length?'<ul class="sites">'+hits.map(e=>site(e,true)).join('')+'</ul>':'<p>No sites matched. Try a brand like <i>LG</i>, a device like <i>FM-1</i>, or a tool like <i>Codex</i>.</p>');
+ view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>Search Results</b> for <i>'+esc(term)+'</i></p><h3>Category Matches ('+cats.length+')</h3>'+(cats.length?'<ul class="sites">'+cats.map(({c,s})=>'<li><a href="#'+c.id+'/'+slug(s)+'" data-s="'+esc(s)+'">'+esc(c.name)+': '+esc(s)+'</a></li>').join('')+'</ul>':'<p>None.</p>')+'<h3>Site Matches ('+hits.length+')</h3>'+(hits.length?'<ul class="sites">'+hits.map(e=>site(e,true)).join('')+'</ul>':'<p>No sites matched. Try a brand like <i>LG</i>, a device like <i>FM-1</i>, or a tool like <i>Codex</i>.</p>');
 }
-view.addEventListener('click',ev=>{const a=ev.target.closest('a');if(!a)return;if(a.dataset.jump){ev.preventDefault();const el=document.getElementById(a.dataset.jump);if(el)el.scrollIntoView()}else if(a.dataset.s){pending=a.dataset.s;q.value='';if(location.hash==='#'+a.getAttribute('href').slice(1)){ev.preventDefault();render()}}else if(a.dataset.t){ev.preventDefault();tag=a.dataset.t;render()}});
+view.addEventListener('click',ev=>{const a=ev.target.closest('a[data-t]');if(!a)return;ev.preventDefault();tag=a.dataset.t;render()});
 let hsort='status',hfil='';
 const HORD=['active','maintained','finished','quiet','stalled','moved','archived','unreachable'];
 function healthPage(){const rows=[];for(const e of E){if(e.arch)continue;for(const r of e.gh){if(!rows.some(x=>x.r===r))rows.push({r,e,h:H[r]||{s:'unchecked',f:[],d:null,a:null,k:null,p:null}})}}
@@ -177,22 +182,24 @@ function healthPage(){const rows=[];for(const e of E){if(e.arch)continue;for(con
  const any=Object.values(H)[0];
  view.innerHTML='<p class="crumb"><a href="#top">Top</a>:<b>Repo Health</b> <span class="count">('+list.length+' of '+rows.length+' repositories)</span></p><p>Every linked repository, rated from its git history'+(any?' on '+esc(any.c):'')+'. Status by last commit: <b>active</b> within 90 days, <b>maintained</b> within a year, <b>quiet</b> older but with a long history and tagged versions, <b>stalled</b> otherwise. Devs = human commit authors in the last 12 months. Forks, outside pull requests, licence and archived/moved status are added by the GitHub API in the weekly run.</p><p class="hfil">Show: <a href="#health" data-hf=""'+(hfil?'':' class="on"')+'>All ('+rows.length+')</a>'+HORD.filter(s=>cnt[s]).map(s=>' - <a href="#health" data-hf="'+s+'"'+(hfil===s?' class="on"':'')+'>'+s+' ('+cnt[s]+')</a>').join('')+Object.keys(fl).sort().map(f=>' - <a href="#health" data-hf="'+f+'"'+(hfil===f?' class="on"':'')+'><i>'+f+'</i> ('+fl[f]+')</a>').join('')+'</p>'+
  '<table class="ht"><tr>'+[['repo','Repository'],['status','Status'],['last','Last commit'],['devs','Devs'],['','Forks / PRs*'],['','Warnings'],['cat','Listing']].map(([k,t])=>'<th>'+(k?'<a href="#health" data-hs="'+k+'">'+t+(hsort===k?' &#9660;':'')+'</a>':t)+'</th>').join('')+'</tr>'+
- list.map(({r,e,h})=>{const gl=r.startsWith('gitlab:');const pth=gl?r.slice(7):r;return '<tr><td><a href="https://'+(gl?'gitlab.com/':'github.com/')+esc(pth)+'">'+esc(pth)+'</a></td><td><span class="hs hs-'+h.s+'" title="'+esc(HS[h.s]||'')+'">'+h.s+'</span></td><td>'+(h.d||'')+'</td><td>'+(h.a??'')+'</td><td>'+(h.k==null&&h.p==null?'<span class="hr" title="filled by the GitHub API in the weekly run"><span class="hr">after API run</span>ndash;</span>':(h.k||0)+' / '+(h.p||0))+'</td><td class="hf">'+h.f.join(', ')+'</td><td><a href="#'+e.c+'" data-s="'+esc(e.s)+'">'+esc(catOf(e.c).name)+'</a>: '+esc(e.t)+'</td></tr>'}).join('')+'</table>';window.scrollTo(0,0)}
+ list.map(({r,e,h})=>{const gl=r.startsWith('gitlab:');const pth=gl?r.slice(7):r;return '<tr><td><a href="https://'+(gl?'gitlab.com/':'github.com/')+esc(pth)+'">'+esc(pth)+'</a></td><td><span class="hs hs-'+h.s+'" title="'+esc(HS[h.s]||'')+'">'+h.s+'</span></td><td>'+(h.d||'')+'</td><td>'+(h.a??'')+'</td><td>'+(h.k==null&&h.p==null?'<span class="hr" title="filled by the GitHub API in the weekly run"><span class="hr">after API run</span>ndash;</span>':(h.k||0)+' / '+(h.p||0))+'</td><td class="hf">'+h.f.join(', ')+'</td><td><a href="#'+e.c+'/'+slug(e.s)+'" data-s="'+esc(e.s)+'">'+esc(catOf(e.c).name)+'</a>: '+esc(e.t)+'</td></tr>'}).join('')+'</table>';window.scrollTo(0,0)}
 view.addEventListener('click',ev=>{const a=ev.target.closest('a[data-hs],a[data-hf]');if(!a)return;ev.preventDefault();if(a.dataset.hs)hsort=a.dataset.hs;else hfil=a.dataset.hf;healthPage()});
 const raw=(f)=>E.filter(e=>!e.arch&&f(e)).length;
 function emptyUnderFilter(h,term){if(tag==='all')return false;
  if(term){const w=term.toLowerCase().split(/\s+/).filter(Boolean);const m=e=>w.every(x=>(e.t+' '+e.x+' '+e.s+' '+catOf(e.c).name+' '+e.gh.join(' ')).toLowerCase().includes(x));return !E.filter(pass).some(m)&&raw(m)>0}
- if(catOf(h)){const f=pending?e=>e.c===h&&e.s===pending:e=>e.c===h;return !E.filter(pass).some(f)&&raw(f)>0}
+ const i=h.indexOf('/'),cid=i>-1?h.slice(0,i):h,sub=i>-1?h.slice(i+1):null;
+ if(catOf(cid)){const f=sub?e=>e.c===cid&&slug(e.s)===sub:e=>e.c===cid;return !E.filter(pass).some(f)&&raw(f)>0}
  if(h==='new'){return !E.filter(pass).some(e=>NEWRX.test(e.d))}
  return false}
 function render(){
- const term0=q.value.trim(),h0=location.hash.slice(1);let was=null;
- if(emptyUnderFilter(h0,term0)){was=tag;tag='all'}
+ const h0=location.hash.slice(1),qm=h0.startsWith('q=')?(t=>{try{return decodeURIComponent(t)}catch(_){return t}})(h0.slice(2)):'';let was=null,lost=false;
+ q.value=qm;
+ if(emptyUnderFilter(h0,qm)){was=tag;tag='all'}
  opts();
  const term=q.value.trim();
  if(term){search(term);resetNote(was);return}
- const h=location.hash.slice(1);
- if(catOf(h)){cat(h,pending);pending=null}
+ const i=h0.indexOf('/'),h=i>-1?h0.slice(0,i):h0,sub=i>-1?h0.slice(i+1):null;
+ if(catOf(h))cat(h,sub);
  else if(h==='new')flat('What&#39;s New',E.filter(e=>NEWRX.test(e.d)&&pass(e)),'Everything reported in October and November 2026.');
  else if(h==='ai')flat('AI Picks',E.filter(e=>!e.arch&&e.tags.includes('ai')),'Work where a coding agent or chatbot did part of the reverse engineering, according to the source.');
  else if(h==='fight')flat('Today&#39;s Pushback',E.filter(e=>!e.arch&&e.tags.includes('fight')),'Takedowns, forum bans, API shutdowns and forced updates.');
@@ -201,14 +208,19 @@ function render(){
  else if(h==='column')columns();
  else if(h==='archive')flat('Archive',E.filter(e=>e.arch),'Older or resolved listings, kept for reference.');
  else if(h==='about'||h==='how'){about();if(h==='how')document.getElementById('how').scrollIntoView()}
- else home();
+ else if(h==='top'||h==='')home();
+ else{home();lost=true}
  resetNote(was);
+ if(lost){view.insertAdjacentHTML('afterbegin','<p class="note">Page not found &mdash; showing the index.</p>');try{history.replaceState(null,'',location.pathname+location.search+'#top')}catch(_){}}
 }
 function resetNote(was){if(!was)return;const c=view.querySelector('.crumb');const html='<p class="note">Nothing here under the <b>'+esc(TAGX[was]||was)+'</b> filter, so the filter is now <b>Everything</b>.</p>';c?c.insertAdjacentHTML('afterend',html):view.insertAdjacentHTML('afterbegin',html);try{localStorage.setItem('tdx-tag','all')}catch(_){}}
-window.addEventListener('hashchange',()=>{q.value='';render()});
-// Same-page links fire no hashchange: re-render ourselves. Clear restored search text on load.
-document.addEventListener('click',ev=>{const a=ev.target.closest('a[href^="#"]');if(!a||ev.defaultPrevented||ev.metaKey||ev.ctrlKey)return;const h=a.getAttribute('href');if(h===location.hash||(h==='#top'&&!location.hash)){ev.preventDefault();q.value='';if(h!=='#how')window.scrollTo(0,0);render()}});
-window.addEventListener('load',()=>{if(q.value){q.value='';render()}});
+// Back/forward keeps the scroll position of the view it returns to; render() replaces
+// the DOM, so remember the scroll offset per hash and put it back after re-rendering.
+let curHash=location.hash;const scrollPos={};
+window.addEventListener('hashchange',()=>{scrollPos[curHash]=window.scrollY;curHash=location.hash;render();const y=scrollPos[curHash];if(y!=null)window.scrollTo(0,y)});
+try{history.scrollRestoration='manual'}catch(_){}
+// Same-page links fire no hashchange: re-render ourselves.
+document.addEventListener('click',ev=>{const a=ev.target.closest('a[href^="#"]');if(!a||ev.defaultPrevented||ev.metaKey||ev.ctrlKey)return;const h=a.getAttribute('href');if(h===location.hash||(h==='#top'&&!location.hash)){ev.preventDefault();if(h!=='#how')window.scrollTo(0,0);render()}});
 try{const t=localStorage.getItem('tdx-tag');if(t&&(t==='all'||TAGX[t]))tag=t}catch(_){}
 document.getElementById('chk').textContent=CHECKED;
 if(!E.some(e=>e.arch))document.querySelectorAll('a[href="#archive"]').forEach(a=>{const t=a.nextSibling;if(t&&t.nodeType===3)t.remove();a.remove()});
