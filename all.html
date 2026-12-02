@@ -94,6 +94,14 @@ table.ht{border-collapse:collapse;width:100%;font-size:14px}table.ht th,table.ht
 .ticker.still .win{overflow-x:auto}
 .legend{font-size:15px;margin:10px auto 0;max-width:620px}
 .legend li{margin-bottom:4px}
+/* WCAG 2.2, 2.5.8: tap targets at least 24px tall on phones. Nav links get real
+   layout padding; links inside running prose keep display:inline so text does not
+   reflow, and only their hit box grows. Kept after the base rules so the padding wins. */
+@media(max-width:620px){
+.links a,.opts a,a.opts,.cats .s a,.subcats a{display:inline-block;padding:4px 0;line-height:1.4}
+ul.sites a,.crumb a,.ads a.big,.x a{padding:4px 0}
+.ticker .strip a{padding:4px 18px}
+.ticker button{min-width:32px;min-height:32px}}
 </style>
 </head>
 <body>
