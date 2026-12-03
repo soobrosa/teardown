@@ -101,6 +101,8 @@ table.ht{border-collapse:collapse;width:100%;font-size:14px}table.ht th,table.ht
 .ticker.still .win{overflow-x:auto}
 .legend{font-size:15px;margin:10px auto 0;max-width:620px}
 .legend li{margin-bottom:4px}
+#topBtn{position:fixed;right:12px;bottom:12px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:#000;color:#fff;font:bold 22px/1 Verdana,Arial,sans-serif;border:2px outset #666;text-decoration:none;z-index:20}
+#topBtn:focus-visible{outline:2px dotted #ff0;outline-offset:-4px}
 /* WCAG 2.2, 2.5.8: tap targets at least 24px tall on phones. Nav links get real
    layout padding; links inside running prose keep display:inline so text does not
    reflow, and only their hit box grows. Kept after the base rules so the padding wins. */
@@ -152,6 +154,7 @@ Show: <a href="#top" data-t="all" class="on">Everything</a> - <a href="#top" dat
 26 November 2026
 <!--/pr:chk--></span>. Some projects can brick hardware or break local law; read their own warnings first.</p>
 </div>
+<a href="#top" id="topBtn" aria-label="Back to top" hidden>&#8593;</a>
 <script src="data.js"></script>
 <script src="health.js"></script>
 <script>
@@ -281,6 +284,15 @@ try{(()=>{
  if(window.ResizeObserver){const ro=new ResizeObserver(measure);ro.observe(strip)}else window.addEventListener('resize',measure);
  setStill();measure();if(window.requestAnimationFrame)requestAnimationFrame(frame);
 })()}catch(err){const t=document.getElementById('tick');if(t)t.hidden=true}
+/* back-to-top arrow: shows once the page is scrolled (e.g. after a deep link like
+   #consoles/nintendo-classics), scrolls to the top of the current view without
+   changing the hash. Without JS it stays hidden; all.html has its own static one. */
+{const topBtn=document.getElementById('topBtn');
+ if(topBtn){const rmd=()=>window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  topBtn.addEventListener('click',ev=>{ev.preventDefault();window.scrollTo({top:0,behavior:rmd()?'auto':'smooth'})});
+  const topVis=()=>{topBtn.hidden=window.scrollY<=300};
+  window.addEventListener('scroll',topVis,{passive:true});
+  topVis()}}
 }
 </script>
 </body>
