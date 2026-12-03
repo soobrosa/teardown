@@ -68,3 +68,37 @@ Output: one row per thin sub in `research/thin-subs.json` → verdict + target. 
 3. Step 2 on the ~12 brand/device-type subs that plausibly have scenes (Roland, Samsung, Kobo, Brother, HP, Korg, Teenage Engineering, iPhone & iOS, NAS & storage, Air & climate, Beds & fitness, Smart glasses & XR).
 4. Step 3 recall test.
 5. Step 4 table → editor sign-off → execution.
+
+## Result (3 December 2026)
+
+Steps 0–2 executed; verdicts in `research/thin-subs-verdicts.json`, merged into `research/thin-subs.json` by `scripts/thin-subs.mjs`.
+
+**Recall test (Step 3):** with single-brand queries the protocol finds the known scenes — Akai (dozens of active MPC/Force plugin and firmware repos), Hisense/VIDAA (`carteakey/alvidaa` ★117) — but **missed Behringer's OpenX32 even with relaxed queries**, matching the earlier round's lesson: GitHub repo search alone is not a source, the full five-source protocol (topics, code search, awesome-lists) is required before any zero is trusted.
+
+**Protocol lesson added:** `gh search repos` ANDs all terms; "behringer x32 open" returned nothing while the scene exists. Query = brand name alone or brand + one qualifier.
+
+**Verdicts:** 53 thin subs → **11 GROW, 7 RETIRE, 1 MERGE, 34 KEEP**.
+
+- GROW (verified scenes, enter the weekly research queue first): Roland, Korg, Teenage Engineering, Samsung TVs, Beds & fitness (Eight Sleep / BedJet), NAS & storage (Xpenology), iPhone & iOS, Smart glasses & XR (Brilliant Labs Halo), Kobo, reMarkable, Brother.
+- RETIRE (7, of which 5 have zero rows): The wave, Vizio/Sony & others, Classics, Research (bikes), Laws & policy, Regulators & law, Right-to-repair policy — all policy/lifecycle buckets the repo-only inclusion rule starves by construction.
+- MERGE (1): cars/Telematics & security → CAN bus & diagnostics.
+- KEEP (34): signposts worth keeping; 12 carry queue candidates (Xbox, Valve, Roku, Fire TV, robot mowers, OSCAR/CPAP, John Deere, Fire tablets, Ableton Move, Galaxy bootloader, arcade, AC local control).
+
+**Awaiting editor sign-off:** the data surgery is small — 4 rows move, 8 subs leave `data.js`. GROW cells join the weekly queue via the standing instructions in `journal.md`.
+
+## Result (3 December 2026)
+
+Steps 0-2 executed; verdicts in `research/thin-subs-verdicts.json`, merged into `research/thin-subs.json` by `scripts/thin-subs.mjs`.
+
+**Recall test (Step 3):** with single-brand queries the protocol finds the known scenes - Akai (dozens of active MPC/Force plugin and firmware repos), Hisense/VIDAA (`carteakey/alvidaa` star 117) - but **missed the Behringer OpenX32 scene even with relaxed queries**, matching the earlier round's lesson: GitHub repo search alone is not a source; the full five-source protocol (topics, code search, awesome-lists) is required before any zero is trusted.
+
+**Protocol lesson added:** `gh search repos` ANDs all terms; "behringer x32 open" returned nothing while the scene exists. Query = brand name alone or brand + one qualifier.
+
+**Verdicts:** 53 thin subs -> **11 GROW, 7 RETIRE, 1 MERGE, 34 KEEP**.
+
+- GROW (verified scenes, enter the weekly research queue first): Roland, Korg, Teenage Engineering, Samsung TVs, Beds & fitness (Eight Sleep / BedJet), NAS & storage (Xpenology), iPhone & iOS, Smart glasses & XR (Brilliant Labs Halo), Kobo, reMarkable, Brother.
+- RETIRE (7, of which 5 have zero rows): The wave, Vizio/Sony & others, Classics, Research (bikes), Laws & policy, Regulators & law, Right-to-repair policy - all policy/lifecycle buckets the repo-only inclusion rule starves by construction.
+- MERGE (1): cars/Telematics & security -> CAN bus & diagnostics.
+- KEEP (34): signposts worth keeping; 12 carry queue candidates (Xbox, Valve, Roku, Fire TV, robot mowers, OSCAR/CPAP, John Deere, Fire tablets, Ableton Move, Galaxy bootloader, arcade, AC local control).
+
+**Awaiting editor sign-off:** the data surgery is small - 4 rows move, 8 subs leave `data.js`. GROW cells join the weekly queue via the standing instructions in `journal.md`.
