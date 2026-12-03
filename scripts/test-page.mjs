@@ -16,13 +16,13 @@ const html = readFileSync(new URL('index.html', root), 'utf8')
   const out=[];const tags=['all',...Object.keys(TAGX)];
   const routes=['top',...CATS.map(c=>c.id),'new','ai','fight','repos','health','column','archive','about'];
   const count=()=>view.querySelectorAll('.sites li, table.ht tr + tr').length;
-  let curT='all';const go=(h,s,qq)=>{tag=curT;q.value=qq||'';pending=s||null;history.replaceState(null,'','#'+h);render();return count()};
+  let curT='all';const go=(h,s,qq)=>{tag=curT;history.replaceState(null,'','#'+(qq?'q='+encodeURIComponent(qq):(s&&catOf(h.split('/')[0])&&!h.includes('/')?h+'/'+slug(s):h)));render();return count()};
   for(const t of tags){curT=t;tag=t;const seen=new Set();
     for(const r of routes){go(r);
       const links=[...document.querySelectorAll('a')].filter(a=>(a.getAttribute('href')||'').startsWith('#')||a.dataset.q).map(a=>({h:(a.getAttribute('href')||'#').slice(1),s:a.dataset.s,qq:a.dataset.q,skip:!!(a.dataset.t||a.dataset.jump||a.dataset.hs||a.dataset.hf),text:a.textContent.trim().slice(0,40),where:a.closest('#view')?'view':(a.closest('[id]')||{}).id}));
       for(const a of links){if(a.skip)continue;const key=a.h+'|'+(a.s||'')+'|'+(a.qq||'');if(seen.has(key))continue;seen.add(key);
         const n=go(a.h,a.s,a.qq);let hidden=false;
-        if(a.s&&catOf(a.h)){hidden=!view.querySelector('#g'+catOf(a.h).subs.indexOf(a.s))}
+        if(a.s&&!a.qq&&catOf(a.h.split('/')[0])){const cc=catOf(a.h.split('/')[0]);hidden=!view.querySelector('#sub-'+cc.id+'-'+slug(a.s))}
         if(!['top','about','how','column','home',''].includes(a.h)&&(n===0||hidden))out.push({tag:t,from:r,where:a.where,text:a.text,target:key,n,hidden});
       }}}
   tag='all';return out};
