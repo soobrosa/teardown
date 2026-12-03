@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03",
- "total": 94,
+ "total": 86,
  "subs": [
   {
    "cat": "cars",
@@ -40,20 +40,6 @@
   {
    "cat": "cars",
    "catName": "Cars & telematics",
-   "sub": "Telematics & security",
-   "rows": 1,
-   "repos": 1,
-   "newest": "Jan 2022",
-   "duplicateName": false,
-   "thin": true,
-   "type": "theme",
-   "verdict": "MERGE",
-   "target": "cars/CAN bus & diagnostics",
-   "evidence": "theme sub with 1 row that fits the CAN bus scope"
-  },
-  {
-   "cat": "cars",
-   "catName": "Cars & telematics",
    "sub": "Data access fights",
    "rows": 3,
    "repos": 4,
@@ -66,8 +52,8 @@
    "cat": "cars",
    "catName": "Cars & telematics",
    "sub": "CAN bus & diagnostics",
-   "rows": 12,
-   "repos": 16,
+   "rows": 13,
+   "repos": 17,
    "newest": "May–Aug 2026",
    "duplicateName": false,
    "thin": false,
@@ -230,26 +216,12 @@
    "cat": "music",
    "catName": "Music gear",
    "sub": "Other gear",
-   "rows": 3,
-   "repos": 3,
+   "rows": 4,
+   "repos": 4,
    "newest": "Oct 2026",
    "duplicateName": false,
    "thin": false,
    "type": null
-  },
-  {
-   "cat": "music",
-   "catName": "Music gear",
-   "sub": "The wave",
-   "rows": 1,
-   "repos": 1,
-   "newest": "Oct 2026",
-   "duplicateName": false,
-   "thin": true,
-   "type": "lifecycle",
-   "verdict": "RETIRE",
-   "target": "brand subs",
-   "evidence": "dated lifecycle bucket (autumn 2026 wave); its 1 row moves to the brand sub it belongs to"
   },
   {
    "cat": "music",
@@ -372,20 +344,6 @@
    "type": "brand",
    "verdict": "KEEP",
    "evidence": "unverified; queue (rokudev scene)"
-  },
-  {
-   "cat": "tvs",
-   "catName": "Smart TVs",
-   "sub": "Vizio, Sony & others",
-   "rows": 0,
-   "repos": 0,
-   "newest": null,
-   "duplicateName": false,
-   "thin": true,
-   "type": "brand",
-   "verdict": "RETIRE",
-   "target": "tvs/Android & Google TV",
-   "evidence": "0 rows; Sony TVs are Google TV rows; no open Vizio scene"
   },
   {
    "cat": "tvs",
@@ -563,20 +521,6 @@
    "duplicateName": false,
    "thin": false,
    "type": null
-  },
-  {
-   "cat": "pcs",
-   "catName": "Computers & peripherals",
-   "sub": "Classics",
-   "rows": 0,
-   "repos": 0,
-   "newest": null,
-   "duplicateName": false,
-   "thin": true,
-   "type": "lifecycle",
-   "verdict": "RETIRE",
-   "target": "consoles/Retro & handhelds",
-   "evidence": "0 rows; retro computing mods belong in the existing retro sub"
   },
   {
    "cat": "pcs",
@@ -884,19 +828,6 @@
   {
    "cat": "bikes",
    "catName": "E-bikes, scooters & motorcycles",
-   "sub": "Research",
-   "rows": 0,
-   "repos": 0,
-   "newest": null,
-   "duplicateName": false,
-   "thin": true,
-   "type": "theme",
-   "verdict": "RETIRE",
-   "evidence": "0 rows; research pieces without owner-applicable repos"
-  },
-  {
-   "cat": "bikes",
-   "catName": "E-bikes, scooters & motorcycles",
    "sub": "Owner hacks",
    "rows": 1,
    "repos": 2,
@@ -956,19 +887,6 @@
    "type": "device-type",
    "verdict": "KEEP",
    "evidence": "small but real (hearing-aid/Bluetooth-audio tools); queue"
-  },
-  {
-   "cat": "medical",
-   "catName": "Medical devices",
-   "sub": "Regulators & law",
-   "rows": 0,
-   "repos": 0,
-   "newest": null,
-   "duplicateName": false,
-   "thin": true,
-   "type": "theme",
-   "verdict": "RETIRE",
-   "evidence": "0 rows; policy news by construction"
   },
   {
    "cat": "farmcomm",
@@ -1097,19 +1015,6 @@
    "type": "device-type"
   },
   {
-   "cat": "tools",
-   "catName": "Tools, techniques & policy",
-   "sub": "Right-to-repair policy",
-   "rows": 0,
-   "repos": 0,
-   "newest": null,
-   "duplicateName": false,
-   "thin": true,
-   "type": "theme",
-   "verdict": "RETIRE",
-   "evidence": "0 rows; pure policy news"
-  },
-  {
    "cat": "orphans",
    "catName": "Orphaned & bricked devices",
    "sub": "Revived",
@@ -1132,19 +1037,6 @@
    "type": "theme",
    "verdict": "KEEP",
    "evidence": "core signpost of the category"
-  },
-  {
-   "cat": "orphans",
-   "catName": "Orphaned & bricked devices",
-   "sub": "Laws & policy",
-   "rows": 0,
-   "repos": 0,
-   "newest": null,
-   "duplicateName": false,
-   "thin": true,
-   "type": "theme",
-   "verdict": "RETIRE",
-   "evidence": "0 rows; policy news is excluded by the inclusion rule by construction"
   }
  ]
 }
