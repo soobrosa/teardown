@@ -18,10 +18,11 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    # Job-level so the AI step's `if` can test for the key; secrets cannot be
+    # Job-level so the AI step's `if` can test for the keys; secrets cannot be
     # read in `if` expressions directly.
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
 
     steps:
       - uses: actions/checkout@v6
@@ -38,7 +39,7 @@ jobs:
       # Skipped when the secret is absent, and a failure here must not block
       # the deterministic maintenance steps below.
       - name: Refresh the directory with Claude (optional)
-        if: env.ANTHROPIC_API_KEY != ''
+        if: env.ANTHROPIC_API_KEY != '' || env.CLAUDE_CODE_OAUTH_TOKEN != ''
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}   # read-only GitHub search for deep dives
