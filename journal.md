@@ -26,6 +26,10 @@ Claude's working memory between weekly runs. Read it first, update it last. Keep
 | A GitHub community index of about 260 music-gear firmware projects (Dubspot, 11 Oct 2026). Find its URL; it is the best source of repo links for the music section. | 2026-11-24 | "music gear firmware index github awesome" |
 | Public repos for Octabam, Modwerk, MPC2000 Mods, cdj3k-mods and Blackbox Mod were not found | 2026-11-24 | search each name with "github" |
 | Elektron follow-up policy or legal action; Akai MPC Sample Key launch | 2026-11-24 | cdm.link, synthtopia |
+| MacNativeGames (Switch games natively on Apple silicon): Nintendo takedown risk, iPhone/iPad Switch 2 builds, new ports | 2026-12-26 | repo releases, "MacNativeGames" |
+| Nintendo forced GitHub to block Picofly modchip firmware (heise, Dec 2026): mirrors or successor repos? | 2026-12-26 | "picofly github mirror", gbatemp |
+| HDCP 2.x master keys from 303 monitor models (mlq.ai, Dec 2026): any owner-applicable repo, or news only? Never link leaked keys | 2026-12-26 | "HDCP master keys github" |
+| Laser-printer cracking scene as the origin of DRM (printserver.ink): any maintained repo behind it, or column fodder only | 2026-12-26 | "printer firmware DRM github" |
 
 ## Deep-dive rotation
 
@@ -74,7 +78,8 @@ Queries and sources that produced good results:
 - Home Assistant community forum for owner-built integrations
 - "Claude Code reverse engineer", "Codex reverse engineered" for AI-assisted work
 
-- For a device deep dive, community catalogues beat the press: awesome-* lists on GitHub, fan-run firmware hubs, `gh search repos`, repo forks.
+- For a device deep dive, community catalogues beat the press: awesome-* lists on GitHub, fan-run firmware hubs, `gh search repos`, repo forks. New catalogue found 26 Dec: SubmitGame/awesome-decomp-games (auto-refreshed rated list of decomps, recomps, ports; 3.4k stars) — good seed source for the consoles section.
+- The editor's own link queue (vsa.txt, #teardown tags) is a usable weekly source: it surfaced MacNativeGames (8.8k stars) before any news sweep did.
 - The editor knows the FM-1 scene well; the first FM-1 listing set (3 rows) was judged far too thin. Depth over breadth for music gear.
 
 Low value:
@@ -91,6 +96,11 @@ Low value:
 - Possible new category "Phones & wearables" if stories appear (none yet).
 
 ## Run log (newest first; keep the last 8 runs, summarise older)
+
+### 2026-12-26: Editor's link-queue pass (no AI pass)
+- Added 1 row: MacNativeGames (consoles/Switch 2; 2,058 of 3,399 commits Claude co-authored). CHECKED bumped to 26 December 2026.
+- Not added by the repo-only rule: SubmitGame/awesome-decomp-games (curated list, kept as a catalogue source), HDCP master-key leak, Picofly GitHub block, printserver.ink DRM history — all left as leads.
+- No weekly column: not a full weekly run.
 
 ### 2026-11-27: Repo-only rule (editor): 827 -> 330 listings
 - Editor: "only maintained github repos that one can apply on their device; no novelty blog posts."

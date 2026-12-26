@@ -7,7 +7,16 @@ import { readFileSync } from 'node:fs';
 import { BASE } from './helpers.mjs';
 
 const dataSrc = readFileSync(new URL('../data.js', import.meta.url), 'utf8');
-const TODAY_CHECKED = "const CHECKED='26 November 2026';";
+// "Today's" CHECKED is read from data.js so the test survives the weekly bump;
+// load() rewrites it to simulate other dates.
+const TODAY_CHECKED = dataSrc.match(/const CHECKED='[^']+';/)[0];
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const FULL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const [CHK_D, CHK_M, CHK_Y] = TODAY_CHECKED.match(/'([^']+)'/)[1].split(' ');
+const CHK_MI = MONTHS.indexOf(CHK_M.slice(0, 3));
+const PREV_M = MONTHS[(CHK_MI + 11) % 12];
+const PREV_Y = CHK_MI > 0 ? +CHK_Y : +CHK_Y - 1;
+
 const INJECTED_ROW = '["music","Akai","Injected December row","https://github.com/example/injected","Dec 2026",["example/injected"],[],"Injected for the date rollover test"],';
 
 async function load(page, checked, withRow = false) {
@@ -18,7 +27,10 @@ async function load(page, checked, withRow = false) {
 }
 const tickerDates = page => page.$$eval('#tickStrip i', els => els.map(e => e.textContent.trim()));
 const tickerOrderSane = labels => {
-  const rank = l => l.includes('DEC 2026') ? 2 : l.includes('NOV 2026') ? 1 : 0;
+  const rank = l => {
+    const m = l.match(/([A-Z]{3}) (\d{4})$/); // labels are ranges ending in "MON YYYY"
+    return +m[2] * 12 + MONTHS.findIndex(x => x.toUpperCase() === m[1]);
+  };
   for (let i = 1; i < labels.length; i++) if (rank(labels[i]) > rank(labels[i - 1])) return false;
   return true;
 };
@@ -27,12 +39,15 @@ test('D1 with today\'s CHECKED the ticker and blurb are unchanged', async ({ pag
   await load(page, null);
   await page.goto(BASE + '#new');
   await page.waitForSelector('#view .sites li');
-  await expect(page.locator('#view p').nth(1)).toHaveText('Everything reported in October and November 2026.');
+  await expect(page.locator('#view p').nth(1)).toHaveText(PREV_Y === +CHK_Y
+    ? `Everything reported in ${FULL[MONTHS.indexOf(PREV_M)]} and ${FULL[CHK_MI]} ${CHK_Y}.`
+    : `Everything reported in ${FULL[MONTHS.indexOf(PREV_M)]} ${PREV_Y} and ${FULL[CHK_MI]} ${CHK_Y}.`);
   const labels = await tickerDates(page);
   const live = labels.slice(0, labels.length / 2); // strip holds the list twice for the loop
   expect(live.length).toBeGreaterThan(10);
   expect(tickerOrderSane(live)).toBe(true);
-  expect(live[0].startsWith('NOV 2026')).toBe(true);
+  expect(live[0].endsWith(MONTHS[CHK_MI].toUpperCase() + ' ' + CHK_Y) ||
+         live[0].endsWith(PREV_M.toUpperCase() + ' ' + PREV_Y)).toBe(true);
   await expect(page.locator('#tickStrip')).toBeVisible();
 });
 
