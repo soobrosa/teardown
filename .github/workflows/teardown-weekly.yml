@@ -18,6 +18,11 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 75
+    # Job-level so the AI step's `if` can test for the key; secrets cannot be
+    # read in `if` expressions directly.
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
     steps:
       - uses: actions/checkout@v6
 
@@ -28,17 +33,27 @@ jobs:
       - name: Install test dependency
         run: npm i --no-save jsdom@24
 
-      - name: Refresh the directory with Claude
-        uses: anthropics/claude-code-action@v1
-        with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-          # or: claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          prompt: "/teardown-index-weekly"
-          claude_args: |
-            --max-turns 150
-            --allowedTools "WebSearch,WebFetch,Read,Edit,Write,Task,Agent,Bash(node scripts/check-repos.mjs:*),Bash(node scripts/test-page.mjs:*),Bash(node scripts/repo-evidence.mjs:*),Bash(gh search repos:*),Bash(gh api:*)"
+      # Headless Claude Code CLI instead of claude-code-action: works without
+      # the Claude Code GitHub App, needing only the ANTHROPIC_API_KEY secret.
+      # Skipped when the secret is absent, and a failure here must not block
+      # the deterministic maintenance steps below.
+      - name: Refresh the directory with Claude (optional)
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}   # read-only GitHub search for deep dives
+        run: |
+          npx -y @anthropic-ai/claude-code@latest -p "/teardown-index-weekly" \
+            --max-turns 150 \
+            --permission-mode acceptEdits \
+            --allowedTools "WebSearch,WebFetch,Read,Edit,Write,Task,Agent,Bash(node scripts/check-repos.mjs:*),Bash(node scripts/test-page.mjs:*),Bash(node scripts/repo-evidence.mjs:*),Bash(gh search repos:*),Bash(gh api:*)"
+
+      # The PR step reads refresh-report.md as its body; the AI pass normally
+      # writes it, so provide a default when the pass was skipped or failed.
+      - name: Default report when the AI pass did not run
+        if: ${{ hashFiles('refresh-report.md') == '' }}
+        run: |
+          echo "Maintenance run: repo health, pruning, prerender and checks only (no AI refresh pass)." > refresh-report.md
 
       - name: Repo health labels (git history + GitHub API, no model calls)
         run: node scripts/repo-health.mjs --write
