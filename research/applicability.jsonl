@@ -627,3 +627,4 @@
 {"repo": "zephyrproject-rtos/zephyr", "apply": "no", "kind": "other", "why": "General RTOS, not device-specific"}
 {"repo": "zinja-coder/jadx-ai-mcp", "apply": "no", "kind": "other", "why": "LLM APK analysis plugin"}
 {"repo": "zynthian/zynthian-ui", "apply": "yes", "kind": "app-client", "why": "UI software for Zynthian open synth box"}
+{"repo": "ly05010419/MacNativeGames", "apply": "yes", "kind": "mod", "why": "Bring-your-own-dump native ports of Switch/Switch 2 games to Apple silicon Mac and iPhone/iPad; NVN rebuilt on Metal; actively developed"}

@@ -86,7 +86,11 @@ async function apiHalf(repo) {
     const g = j?.data?.repository;
     if (!g) return null;
     const readme = (g.readme?.text || '').slice(0, 4000);
-    const moved = /(deprecated|no longer (actively )?maintained|not actively maintained|unmaintained|has moved|moved to|superseded by|use .{0,40} instead)/i.test(readme);
+    // "moved" needs a successor pointer: the keyword and a URL on the same line.
+    // Bare words like "deprecated" or "instead" appear in healthy READMEs.
+    const moved = (g.readme?.text || '').slice(0, 4000).split('\n').some((l) =>
+      /(deprecated|no longer (actively )?maintained|not actively maintained|unmaintained|has moved|moved to|superseded by|use .{0,40} instead)/i.test(l) &&
+      /https?:\/\//.test(l));
     const activeForks = g.forks.nodes.filter((f) => Date.parse(f.pushedAt) - Date.parse(f.createdAt) > 3600000).length;
     const waits = [];
     let replied = 0, asked = 0, lastTeamReply = 0;
@@ -123,7 +127,8 @@ function label(g, a) {
   const releaseDays = a?.latestRelease ? (NOW - Date.parse(a.latestRelease)) / DAY : null;
   let status;
   if (a?.archived) status = 'archived';
-  else if (a?.readmeMoved) status = 'moved';
+  // A repo with commits in the last 90 days is not "moved", whatever its README says.
+  else if (a?.readmeMoved && g.daysSinceLast > 90) status = 'moved';
   else if (g.daysSinceLast <= 90) status = 'active';
   else if (g.daysSinceLast <= 365 || (releaseDays !== null && releaseDays <= 365)) status = 'maintained';
   else if (a && a.lastTeamReplyDays !== null && a.lastTeamReplyDays <= 365) status = 'finished';
