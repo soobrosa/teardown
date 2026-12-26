@@ -8856,5 +8856,80 @@
   "reasons": {
    "(none)": "no repo"
   }
+ },
+ {
+  "row": [
+   "consoles",
+   "Xbox",
+   "Bad Update: a software-only Xbox 360 hypervisor exploit",
+   "https://github.com/grimdoomer/Xbox360BadUpdate",
+   "Feb 2025–Nov 2026",
+   [
+    "grimdoomer/Xbox360BadUpdate"
+   ],
+   [
+    "sec",
+    "mod"
+   ],
+   "Launched from Rock Band Blitz on dashboard 17559, it runs one unsigned executable from USB until the next reboot, with no hardware mod. A third write-up on improvements followed in November 2026; the repo was archived in August."
+  ],
+  "reasons": {
+   "grimdoomer/Xbox360BadUpdate": "not maintained (archived)"
+  }
+ },
+ {
+  "row": [
+   "pcs",
+   "3D printers",
+   "Creality publishes Klipper sources for the K1, K2 Plus and Hi",
+   "https://github.com/CrealityOfficial/K1_Series_Klipper",
+   "Dec 2025–Apr 2026",
+   [
+    "CrealityOfficial/K1_Series_Klipper"
+   ],
+   [
+    "mod"
+   ],
+   "Creality's 12 Dec 2025 announcement links three Klipper repos. Users found precompiled chelper objects with no source, a public release behind the shipping K2 firmware and a fork out of step with upstream. A user says the K1C 2025 revision lacks root access."
+  ],
+  "reasons": {
+   "CrealityOfficial/K1_Series_Klipper": "not maintained (stalled)"
+  }
+ },
+ {
+  "row": [
+   "phones",
+   "Smartwatches & trackers",
+   "Colmi R02 smart rings read fully offline",
+   "https://github.com/tahnok/colmi_r02_client",
+   "2024–Dec 2025",
+   [
+    "tahnok/colmi_r02_client"
+   ],
+   [
+    "repair"
+   ],
+   "tahnok's Python client pulls heart rate, SpO2, steps and sleep from the $20 rings over BLE, building on atc1441's custom-firmware work on the same ring."
+  ],
+  "reasons": {
+   "tahnok/colmi_r02_client": "not maintained (finished)"
+  }
+ },
+ {
+  "row": [
+   "tools",
+   "Debug ports & flash",
+   "Glasgow Interface Explorer",
+   "https://github.com/GlasgowEmbedded/glasgow",
+   "2025–26",
+   [
+    "GlasgowEmbedded/glasgow"
+   ],
+   [],
+   "An open FPGA-based multitool whose Python applets speak UART, SPI, I2C, JTAG and other buses, used to probe unknown boards and read flash; 3,151 commits, still active Nov 2026, none crediting AI. Documentation lives at glasgow-embedded.org."
+  ],
+  "reasons": {
+   "GlasgowEmbedded/glasgow": "not maintained (archived)"
+  }
  }
 ]
