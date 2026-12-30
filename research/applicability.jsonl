@@ -628,3 +628,51 @@
 {"repo": "zinja-coder/jadx-ai-mcp", "apply": "no", "kind": "other", "why": "LLM APK analysis plugin"}
 {"repo": "zynthian/zynthian-ui", "apply": "yes", "kind": "app-client", "why": "UI software for Zynthian open synth box"}
 {"repo": "ly05010419/MacNativeGames", "apply": "yes", "kind": "mod", "why": "Bring-your-own-dump native ports of Switch/Switch 2 games to Apple silicon Mac and iPhone/iPad; NVN rebuilt on Metal; actively developed"}
+{"repo": "DrumSlayers/psa-nac-emulator", "apply": "yes", "kind": "mod-plugin", "why": "QEMU emulator running owner's own PSA/Stellantis NAC head-unit dump for mod development"}
+{"repo": "seedds/nxnative", "apply": "yes", "kind": "mod-plugin", "why": "Bring-your-own-dump NSO rewriter and NVN-to-Metal host running Switch and Switch 2 games natively on Apple silicon"}
+{"repo": "Malev0/seedsow-fs-kaihen", "apply": "yes", "kind": "jailbreak-root", "why": "Ports ns2jb FS sysmodule exploit to Seedsow Lullaby with SD card setup GUI for kaiHEN"}
+{"repo": "dariuszchynek/mpc2000_2000xl_mod_pack", "apply": "yes", "kind": "firmware", "why": "Open assembly firmware modification sources for Akai MPC2000 and MPC2000XL"}
+{"repo": "spotdgtl/xdj-1000mk2-plus", "apply": "yes", "kind": "firmware", "why": "Custom firmware upgrade for Pioneer XDJ-1000MK2 adding linked waveforms, key sync and 8 hot cues"}
+{"repo": "JackMechem/open-stomp-firmware", "apply": "yes", "kind": "firmware", "why": "From-scratch GPL-3.0 firmware for SORAN Dual Stomp and Tiny Stomp guitar pedals with NAM amps and IRs"}
+{"repo": "chris-ritsen/samsung-tv-root", "apply": "yes", "kind": "jailbreak-root", "why": "Working Tizen root exploits and host controller for Samsung QN90B and QN90F TVs"}
+{"repo": "TizenForge/tizenforge", "apply": "yes", "kind": "app-client", "why": "Linux CLI to configure Samsung Tizen TVs, install apps and switch home launchers"}
+{"repo": "tw0m8/tizenlite", "apply": "yes", "kind": "debloat", "why": "Reversible Tizen 9 debloat skill removing TV Plus, ads, ACR and telemetry on Samsung TVs"}
+{"repo": "IsentoxP/clearTV", "apply": "yes", "kind": "debloat", "why": "Pure-Java ad-free Fire TV launcher with reversible ADB debloat and on-device DNS filter"}
+{"repo": "JustAnotherPU/mova-local-ha", "apply": "yes", "kind": "integration", "why": "Fully local Home Assistant add-on for MOVA robot vacuums on stock firmware without root"}
+{"repo": "elvin-li/xiaomihub", "apply": "yes", "kind": "integration", "why": "Single-binary Rust local failover and BLE/Mesh 2.0 gateway for Xiaomi devices in Home Assistant"}
+{"repo": "jameshmcvay/eufy-2k-enhanced", "apply": "yes", "kind": "firmware", "why": "Custom firmware for Eufy Indoor Cam 2K running HomeKit Secure Video, RTSP and MP4 recording locally"}
+{"repo": "jameshmcvay/eufy-e30-enhanced", "apply": "yes", "kind": "firmware", "why": "Custom firmware for Eufy Indoor Cam E30 adding 4K HomeKit Secure Video, 4K RTSP and cloud lockout"}
+{"repo": "Schluggi/lunaris", "apply": "yes", "kind": "firmware", "why": "Cloud-free Home Assistant-first replacement firmware for Eight Sleep Pod 3, 4 and 5"}
+{"repo": "LTimothy/nightstand", "apply": "yes", "kind": "app-client", "why": "Local browser controller running on rooted Eight Sleep Pods without subscription"}
+{"repo": "jalen-cheng/sevensleep", "apply": "yes", "kind": "app-client", "why": "Subscription-free local Eight Sleep Pod controller adding Pod 5 buttons, presence and Shortcuts"}
+{"repo": "nexon3223/eight-plus", "apply": "yes", "kind": "integration", "why": "Home Assistant integration and card for Eight Sleep Pods over cloud, free-sleep or local gateway"}
+{"repo": "natekspencer/ha-bedjet", "apply": "yes", "kind": "integration", "why": "Local Bluetooth LE Home Assistant integration for BedJet V2 and V3 climate systems"}
+{"repo": "rkanjani/lull", "apply": "yes", "kind": "app-client", "why": "Offline iOS and Android app that stores overnight heating/cooling schedules directly on BedJet V2 and V3"}
+{"repo": "Willzy12h/bedjet-android", "apply": "yes", "kind": "app-client", "why": "Open-source alarm-aware local Android controller for BedJet 3"}
+{"repo": "ncbudd/ember-tide", "apply": "yes", "kind": "app-client", "why": "Self-hosted local controller for Eight Sleep, BedJet, Sleepme, OOLER and Orion Sleep beds"}
+{"repo": "cagnulein/qdomyos-zwift", "apply": "yes", "kind": "app-client", "why": "Bluetooth protocol bridge turning locked treadmills, spin bikes and rowers into standard FTMS trainers"}
+{"repo": "doudar/Openpelo", "apply": "yes", "kind": "app-client", "why": "Cross-platform tool to sideload apps onto Peloton, Echelon and NordicTrack Android consoles"}
+{"repo": "doudar/SmartSpin2k", "apply": "yes", "kind": "hardware-mod", "why": "Open ESP32 motor hardware mod and firmware converting ordinary spin bikes into FTMS smart trainers"}
+{"repo": "tuct/alpstuga-esphome", "apply": "yes", "kind": "hardware-mod", "why": "ESPHome ESP32-C3 I2C mod adding Wi-Fi, temperature offset and CO2 calibration to IKEA ALPSTUGA"}
+{"repo": "007revad/Synology_M2_volume", "apply": "yes", "kind": "mod-plugin", "why": "Script enabling storage volumes on third-party M.2 NVMe drives in Synology DSM"}
+{"repo": "AuxXxilium/arc", "apply": "yes", "kind": "os", "why": "Browser-configured Redpill bootloader running Synology DSM 7.x on standard x86-64 hardware"}
+{"repo": "AuxXxilium/arx", "apply": "yes", "kind": "os", "why": "Streamlined browser-configured successor to Arc Xpenology loader for DSM 7.x"}
+{"repo": "AuxXxilium/arc-control", "apply": "yes", "kind": "app-client", "why": "In-DSM management app to configure, update and monitor Arc and Arx Xpenology loaders"}
+{"repo": "RROrg/rr", "apply": "yes", "kind": "os", "why": "Redpill Recovery preinstallation and recovery bootloader for Synology DSM on x86-64"}
+{"repo": "miskcoo/ugreen_leds_controller", "apply": "yes", "kind": "driver", "why": "Reverse-engineered I2C front-panel LED controller for UGREEN DX/DXP NAS units on Linux"}
+{"repo": "IT-Kuny/UGREEN-DXP-FAN-NAS-Driver", "apply": "yes", "kind": "driver", "why": "Linux IT87 system fan driver for UGREEN DXP NAS boxes running Debian, Unraid or TrueNAS"}
+{"repo": "ugreen-nas-control/ugreen-nas-control", "apply": "yes", "kind": "driver", "why": "Userspace Unraid plugin controlling fans, LEDs, sensors and watchdog on UGREEN DX/DXP/iDX NAS"}
+{"repo": "pjrobot/ugreen-leds-truenas", "apply": "yes", "kind": "driver", "why": "Userspace front-panel LED controller for UGREEN NAS boxes running TrueNAS SCALE"}
+{"repo": "mafredri/asustor-platform-driver", "apply": "yes", "kind": "driver", "why": "Linux kernel platform driver for ASUSTOR NAS LEDs and buttons without ADM"}
+{"repo": "mafredri/lcm", "apply": "yes", "kind": "library", "why": "Implementation of the ASUSTOR NAS serial LCD protocol for Linux"}
+{"repo": "bernmc/flashstor-trueNAS-fancontrol", "apply": "yes", "kind": "driver", "why": "Temperature monitoring and fan control daemon for ASUSTOR Flashstor on TrueNAS SCALE"}
+{"repo": "CyPorK/qnap-ec-fan-monitor", "apply": "yes", "kind": "driver", "why": "IT8528 EC fan monitoring and control daemon for QNAP NAS running Proxmox/Linux without QuTS"}
+{"repo": "RibShark/OmniDrive", "apply": "yes", "kind": "firmware", "why": "Custom firmware for MT1959 Hitachi-LG optical drives adding raw sector and proprietary game-disc reading"}
+{"repo": "b1liboba/DP855", "apply": "yes", "kind": "repair-tool", "why": "Parade DP855 timing-controller flasher that binds virgin replacement display panels to Apple Silicon MacBooks"}
+{"repo": "Lucas-Qh-Lai/lumix-s5-all-in-one", "apply": "yes", "kind": "firmware", "why": "Modular in-RAM custom firmware for Panasonic Lumix DC-S5/S5D adding 6K Open Gate, AI AF and ARRI LogC3"}
+{"repo": "iampaulc/open-camera-firmware", "apply": "yes", "kind": "mod-plugin", "why": "Modular reverse-engineering and modding toolkit for 200+ Panasonic, Leica, Fujifilm, Nikon and Canon camera firmwares"}
+{"repo": "olegantonyan/discfw", "apply": "yes", "kind": "firmware", "why": "GPL-3.0 open-source replacement firmware for the FiiO Snowsky Disc music player"}
+{"repo": "bskrobek/spoofoogle", "apply": "yes", "kind": "mod-plugin", "why": "Local voice assistant replacing Google cloud on Home Mini Gen1 and Nest Mini Gen2 with Whisper/Piper and HA"}
+{"repo": "uv32-wavex/wavex-uv32", "apply": "yes", "kind": "firmware", "why": "Browser-flashed GPL-3.0 custom OS for Baofeng UV-32 handheld radios with APRS, satellites and texting"}
+{"repo": "uv32-wavex/wavex-dm32", "apply": "yes", "kind": "firmware", "why": "Browser-flashed GPL-3.0 custom OS for Baofeng DM-32 DMR radios adding P25 trunking, NXDN, YSF, M17 and D-STAR"}
+{"repo": "FromAtotheZ/OpenHDS", "apply": "yes", "kind": "firmware", "why": "MIT firmware patch and PC app for OWON HDS200/300 handheld oscilloscopes adding 9-protocol decoding"}

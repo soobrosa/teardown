@@ -1,40 +1,37 @@
 # Teardown Index journal
 
-Claude's working memory between weekly runs. Read it first, update it last. Keep it under about 300 lines: summarise old run notes instead of letting them pile up.
+Working memory between weekly runs. Read it first, update it last. Keep it under about 300 lines: summarise old run notes instead of letting them pile up.
 
 ## Standing instructions from the editor
 
 - **Inclusion rule (27 Nov 2026, overrides everything else):** list only maintained GitHub repos that an owner can apply to their own device: firmware, custom OS, jailbreak/root for own device, apps, drivers, integrations, editors, mods, hardware mod files, repair tools. Maintained = a commit or release in the last 12 months (`repo-health.mjs` status active or maintained). No news-only rows, no blog posts, lawsuits, policy, write-ups, PoCs, datasets, archives or novelty ports. A listing's title links to its repo. News may still inform the column and the journal, never a listing.
 - Focus: retail hardware being reverse-engineered by owners, as above.
 - The weekly column should connect developments, not list them. Two to four short paragraphs.
-- **Thin-sub fill queue (editor, 3 Dec 2026):** the weekly run should spend its deep-dive budget on these subcategories, highest yield first — Beds & fitness (Eight Sleep/BedJet local control), NAS & storage (Xpenology: AuxXxilium/arc and friends), Samsung TVs (root/debloat: chris-ritsen/samsung-tv-root, Tizen Lite), Kobo (KoboCloud, kobopatch-patches), iPhone & iOS (palera1n ecosystem — filter hard, many junk repos), Teenage Engineering (op1-sdk, EP-133 tools), Korg (volca custom firmware, NTS-1 suites), Smart glasses & XR (Brilliant Labs halo-firmware), Roland (JDXI-Editor, JU-06A firmware), Brother (oh-brother), reMarkable (verify the known hacks scene first). One or two rows per sub is enough to clear the "fewer than 3 listings" problem; keep the inclusion rule strict. Candidates in `research/thin-subs-research.md`; full plan in `RESEARCH-THIN-SUBS.md`.
+- **Thin-sub fill queue (editor, 3 Dec 2026):** spend the weekly deep-dive budget on these subcategories, highest yield first — ~~Beds & fitness~~ (cleared 30 Dec), ~~NAS & storage~~ (cleared 30 Dec), ~~Samsung TVs~~ (cleared 30 Dec), Kobo (KoboCloud, kobopatch-patches), iPhone & iOS (palera1n ecosystem — filter hard, many junk repos), Teenage Engineering (op1-sdk, EP-133 tools), Korg (volca custom firmware, NTS-1 suites), Smart glasses & XR (Brilliant Labs halo-firmware), Roland (JDXI-Editor, JU-06A firmware), Brother (oh-brother), reMarkable (verify the known hacks scene first). One or two rows per sub is enough to clear the "fewer than 3 listings" problem; keep the inclusion rule strict. Candidates in `research/thin-subs-research.md`; full plan in `RESEARCH-THIN-SUBS.md`.
 - (Add instructions here when the editor gives them in PR comments or by editing rows.)
 
 ## Open leads (check every run, close when resolved)
 
-| Lead | Since | Check |
+| Lead | Since | Check / Status |
 |---|---|---|
-| Gezine's claimed PS5 game dump on firmware 14.22: unproven as of 18 Nov; any news after GTA VI's 19 Nov launch? | 2026-11-24 | news only |
-| ns2jb being ported to the Switch 2 browser engine; any Nintendo system update against it | 2026-11-24 | "ns2jb browser", "Switch 2 firmware update exploit" |
-| Switch 2: kaiHEN unverified; anything past firmware 23.5.0? | 2026-11-26 | gbatemp (blocked in the sandbox, reachable from Actions) |
-| LG: root method on webOS 10.2.1; status of the Gamers Nexus bugs; Texas withdrawal report (Bloomberg Law) | 2026-11-26 | webosbrew.org/rooting |
-| Robot vacuums: Picea's plans for the Roomba app and cloud; the withheld DJI Romo flaw | 2026-11-26 | |
-| BYD: does the ADB-removal OTA ship beyond the Shark 6? DiLink 5 / DiLink 100 root? | 2026-11-26 | |
-| sapphire-bt/bosch_headunit_root (Nissan/Bosch head unit) no longer reachable | 2026-11-24 | search for a new home |
-| Volkswagen API closure: EU Data Act complaint or petition outcome; does evcc get access? | 2026-11-24 | "evcc Volkswagen Data Act", heise |
-| LG's formal response to the Gamers Nexus findings; any regulator action | 2026-11-24 | "LG Gamers Nexus response", "LG TV FTC" |
-| A GitHub community index of about 260 music-gear firmware projects (Dubspot, 11 Oct 2026). Find its URL; it is the best source of repo links for the music section. | 2026-11-24 | "music gear firmware index github awesome" |
-| Public repos for Octabam, Modwerk, MPC2000 Mods, cdj3k-mods and Blackbox Mod were not found | 2026-11-24 | search each name with "github" |
-| Elektron follow-up policy or legal action; Akai MPC Sample Key launch | 2026-11-24 | cdm.link, synthtopia |
-| MacNativeGames (Switch games natively on Apple silicon): Nintendo takedown risk, iPhone/iPad Switch 2 builds, new ports | 2026-12-26 | repo releases, "MacNativeGames" |
-| Nintendo forced GitHub to block Picofly modchip firmware (heise, Dec 2026): mirrors or successor repos? | 2026-12-26 | "picofly github mirror", gbatemp |
-| HDCP 2.x master keys from 303 monitor models (mlq.ai, Dec 2026): any owner-applicable repo, or news only? Never link leaked keys | 2026-12-26 | "HDCP master keys github" |
-| Laser-printer cracking scene as the origin of DRM (printserver.ink): any maintained repo behind it, or column fodder only | 2026-12-26 | "printer firmware DRM github" |
+| Gezine's claimed PS5 game dump on firmware 14.22: still unproven as of 12 Dec (`shattered.io`); 14.23 shipped in Nov | 2026-11-24 | news only |
+| Switch 2: `ns2jb` ported to *Seedsow Lullaby* (`Malev0/seedsow-fs-kaihen`, added 30 Dec); still no public browser port or exploit past 23.5.0 | 2026-11-24 | "ns2jb browser", "Switch 2 firmware update exploit", gbatemp |
+| LG: root method on webOS 10.2.1; Gamers Nexus bugs / LG formal response / FTC; Texas withdrawal report | 2026-11-24 | webosbrew.org/rooting, "LG TV FTC" |
+| Robot vacuums: Picea's plans for the Roomba app and cloud (takeover completed Jan/Feb 2026); the withheld DJI Romo flaw | 2026-11-26 | |
+| BYD: Shark 6 ADB bug confirmed as "software defect" with OTA incoming (Oct 2026); does ADB removal ship beyond Shark 6? DiLink 5/100 root? | 2026-11-26 | |
+| Volkswagen API closure: evcc now polls VW EU Data Act portal (15 min) and VW announced a read-only Vehicle Data REST API closed beta for 2027 (`evcc#36190`); watch beta & write-access pushback | 2026-11-24 | "evcc Volkswagen Data Act", heise |
+| Elektron follow-up policy or legal action; Akai MPC Sample Key release/pricing (25-key correction) | 2026-11-24 | cdm.link, synthtopia |
+| Native Apple-silicon Switch/Switch 2 ports (`MacNativeGames`, `seedds/nxnative` 18k+ stars): Nintendo takedown risk, new Switch 2 builds | 2026-12-26 | repo releases, "nxnative", "MacNativeGames" |
+| Nintendo GitHub DMCA notice (`github/dmca` 2026-11-06) disabled 144 Picofly/SX/HWFLY modchip repos: any non-GitHub mirrors or successors? | 2026-12-26 | "picofly mirror", gbatemp |
+| Shelly Cloud breach (17 Dec 2026): password resets and paused firmware updates; any post-mortem or new local-firmware tooling? | 2026-12-30 | news only unless owner repo appears |
+| Claude Code & Codex reverse-engineering refusals and bans (404 Media, Nov–Dec 2026): impact on owner RE tooling and open-agent workflows | 2026-12-30 | column / search notes |
 
 ## Deep-dive rotation
 
 | Device | Profile | Depth | Last deep dive |
 |---|---|---|---|
+| Beds & fitness | profiles/beds-and-fitness.md | deep | 2026-12-30 |
+| NAS & storage | profiles/nas-and-storage.md | deep | 2026-12-30 |
 | M-VAVE FM-1 | profiles/m-vave-fm-1.md | deep | 2026-11-26 |
 | Nintendo Switch 2 | profiles/switch2.md | deep | 2026-11-26 |
 | Elektron | profiles/elektron.md | deep | 2026-11-26 |
@@ -57,7 +54,7 @@ PlayStation 5: deep research on exploit chains was stopped by AI safety filters 
 
 ## Technique rotation
 
-Cross-cutting methods that sit under many devices and rarely make news on their own. One of the two weekly deep dives goes to the stalest technique every other week.
+Cross-cutting methods that sit under many devices and rarely make news on their own. One of the two weekly deep dives goes to the stalest technique every other week (paused while clearing the editor's thin-sub fill queue, or alternate next run).
 
 | Technique | Profile | Last deep dive |
 |---|---|---|
@@ -66,36 +63,33 @@ Cross-cutting methods that sit under many devices and rarely make news on their 
 | Hardware access (debug ports, flash dumping, glitching) | profiles/technique-hardware-access.md | 2026-11-26 |
 | Protocols (BLE/radio, USB, cloud-API interception) | profiles/technique-protocols.md | 2026-11-26 |
 
-Why this exists: on 2026-11-26 the editor noticed the directory had almost nothing on CAN bus. Device-by-device research had missed a whole layer.
-
 ## Search notes
-- For each device also search "<device> mod", "<device> QOL", "free <device> mod"; some mods live on the author's own site, not GitHub or forums (SampQOL OS, 2026-11).
-
-Queries and sources that produced good results:
-- "PS5 jailbreak" + month; notebookcheck, tweaktown, gbatemp for console news
-- "custom firmware" + synthanatomy, gearnews, synthtopia for music gear
-- heise and electrive for German/EU car-data stories
-- Home Assistant community forum for owner-built integrations
-- "Claude Code reverse engineer", "Codex reverse engineered" for AI-assisted work
-
-- For a device deep dive, community catalogues beat the press: awesome-* lists on GitHub, fan-run firmware hubs, `gh search repos`, repo forks. New catalogue found 26 Dec: SubmitGame/awesome-decomp-games (auto-refreshed rated list of decomps, recomps, ports; 3.4k stars) — good seed source for the consoles section.
-- The editor's own link queue (vsa.txt, #teardown tags) is a usable weekly source: it surfaced MacNativeGames (8.8k stars) before any news sweep did.
-- The editor knows the FM-1 scene well; the first FM-1 listing set (3 rows) was judged far too thin. Depth over breadth for music gear.
-
-Low value:
-- Content farms and AI-rewrite sites (for example tech-insider.org, pasqualepillitteri.it, pro-gamer.gg). Use them only to discover a story, then cite the original outlet.
+- For each device also search `<device> mod`, `<device> QOL`, `free <device> mod`; some mods live on the author's own site, not GitHub or forums (SampQOL OS, 2026-11).
+- `gh search repos` ANDs all terms: use brand name alone or brand + one qualifier. Momentum sweeps (`--topic <t> --created ">=<30d ago>" --sort stars`) are very high yield — on 30 Dec they surfaced `seedds/nxnative` (18k+ stars), `mova-local-ha`, `eufy-2k-enhanced`, `lumix-s5-all-in-one`, `open-camera-firmware`, `OpenHDS`, `xdj-1000mk2-plus`, `DP855`, `wavex-uv32`, and `spoofoogle`. Filter out star-farmed crack/malware/LLM-prompt-jailbreak repos.
+- Good catalogues: `Lapin/awesome-music-gear-firmware` (272 stars, active Dec 2026), `SubmitGame/awesome-decomp-games`, `AIshihzong/awesome-tv-debloat`, `altstrument.org`, `djgoons.com/firmware`.
+- Good outlets: notebookcheck, tweaktown, gbatemp (consoles); synthanatomy, gearnews, synthtopia (music); heise, electrive (EU car data); Home Assistant community forum; `"Claude Code" "reverse engineer"` and `"Codex" "reverse engineered"`.
+- Low value: content farms and AI-rewrite sites (e.g. tech-insider.org, pasqualepillitteri.it, pro-gamer.gg); use only for discovery, then cite the original source.
 
 ## Not included, on purpose
 
-- Leaked key files, ROM dumps, pirated game stores (Overdrive storefront clones). News about them is fine.
+- Leaked key files, ROM dumps, pirated game stores (Overdrive storefront clones), extracted vendor app constants/AES keys (skipped `NinebotDebug-web` on 30 Dec because it embeds an `APK_CONSTANT` key).
+- Speed-limit unlockers (e-bikes/scooters), key-programming/immobiliser/odometer/emissions defeat tools, FSD-unlock repos, insulin-dosing apps.
 - Generic "AI diagnosed my washing machine" stories with no reverse engineering.
 
 ## Category ideas under consideration
 
-- Consoles now has 14 live listings across two subcategories; consider splitting "PlayStation 5" into "Exploits" and "Homebrew & Linux" when it passes 15.
-- Possible new category "Phones & wearables" if stories appear (none yet).
+- Consoles now has 20 live listings across its subcategories (PlayStation 5 stays empty by editorial rule; Switch 2 has 8).
+- Thin-sub progress (30 Dec): cleared `home/Beds & fitness` (0→6), `pcs/NAS & storage` (1→5), `tvs/Samsung` (1→3), `pcs/Laptops & firmware` (2→3), `appliances/Air & climate` (2→3), `tools/Radio & BLE` (2→3). Next run's thin-sub queue: Kobo, iPhone & iOS, Teenage Engineering, Korg, Smart glasses & XR, Roland, Brother, reMarkable. (7 policy/lifecycle retirements and 1 merge in `RESEARCH-THIN-SUBS.md` still await editor sign-off.)
 
 ## Run log (newest first; keep the last 8 runs, summarise older)
+
+### 2026-12-30: Weekly refresh — Beds & fitness + NAS & storage deep dives, Dec momentum sweep
+- Added 29 rows (48 new repos, all verified OK and logged in `research/applicability.jsonl`), updated 3 rows (`evcc`/VW EU Data Act, `MacNativeGames`, `Synology_HDD_db`), archived 1 row (2022 TeslaMate dashboard-exposure duplicate). Totals: 327 → 356 rows (355 live, 1 archived), 458 → 506 live repos. All 458 existing repos stayed reachable.
+- Deep Dive #1 — **Beds & fitness** (`profiles/beds-and-fitness.md`, new, deep): cleared `home/Beds & fitness` 0 → 6 with Eight Sleep (`Schluggi/lunaris`, `LTimothy/nightstand`, `jalen-cheng/sevensleep`, `nexon3223/eight-plus`), BedJet (`natekspencer/ha-bedjet`, `rkanjani/lull`, `Willzy12h/bedjet-android`), `ncbudd/ember-tide`, `cagnulein/qdomyos-zwift`, and `doudar/Openpelo` + `SmartSpin2k`.
+- Deep Dive #2 — **NAS & storage** (`profiles/nas-and-storage.md`, partial → deep): cleared `pcs/NAS & storage` 1 → 5 with Xpenology (`AuxXxilium/arc`, `arx`, `arc-control`, `RROrg/rr`), UGREEN Linux/Unraid/TrueNAS LED & fan drivers (`miskcoo/ugreen_leds_controller`, `IT-Kuny/UGREEN-DXP-FAN-NAS-Driver`, `ugreen-nas-control`, `pjrobot/ugreen-leds-truenas`), ASUSTOR/QNAP drivers (`mafredri/asustor-platform-driver`, `lcm`, `bernmc/flashstor-trueNAS-fancontrol`, `CyPorK/qnap-ec-fan-monitor`), and `RibShark/OmniDrive`. Also updated `Synology_HDD_db` with DSM 7.3 NVMe/warning status and `Synology_M2_volume`.
+- Bonus thin-sub + momentum sweep: cleared `tvs/Samsung` 1 → 3 (`chris-ritsen/samsung-tv-root`, `TizenForge/tizenforge`, `tw0m8/tizenlite`), `pcs/Laptops & firmware` 2 → 3 (`b1liboba/DP855`), `appliances/Air & climate` 2 → 3 (`tuct/alpstuga-esphome`), `tools/Radio & BLE` 2 → 3 (`uv32-wavex/wavex-uv32`, `wavex-dm32`), plus major Dec repos (`seedds/nxnative` 18k+ stars, `Malev0/seedsow-fs-kaihen`, `JustAnotherPU/mova-local-ha`, `jameshmcvay/eufy-2k-enhanced`/`eufy-e30-enhanced`, `Lucas-Qh-Lai/lumix-s5-all-in-one` + `iampaulc/open-camera-firmware`, `bskrobek/spoofoogle`, `olegantonyan/discfw`, `spotdgtl/xdj-1000mk2-plus`, `FromAtotheZ/OpenHDS`, `JackMechem/open-stomp-firmware`, `IsentoxP/clearTV`, `DrumSlayers/psa-nac-emulator`, `elvin-li/xiaomihub`, `dariuszchynek/mpc2000_2000xl_mod_pack`).
+- Closed 5 open leads: `bosch_headunit_root` (`ea/bosch_headunit_root`, last pushed Aug 2024, unmaintained), music-gear firmware index (`Lapin/awesome-music-gear-firmware`), five music-mod repos (all now listed), HDCP 2.x master keys (confirmed Binary Ninja 10 Dec primary post, news/column only), `printserver.ink` printer DRM (historical blog only). Added leads for Shelly Cloud breach and Claude/Codex RE clampdowns.
+- Column written: "Local firmware accelerates as clouds breach and makers push back". `check-repos.mjs` and `test-page.mjs` both pass cleanly.
 
 ### 2026-12-26: Editor's link-queue pass (no AI pass)
 - Added 1 row: MacNativeGames (consoles/Switch 2; 2,058 of 3,399 commits Claude co-authored). CHECKED bumped to 26 December 2026.
@@ -104,70 +98,24 @@ Low value:
 
 ### 2026-11-27: Repo-only rule (editor): 827 -> 330 listings
 - Editor: "only maintained github repos that one can apply on their device; no novelty blog posts."
-- 629 maintained repos (commit or release within 12 months) reviewed against their READMEs by 4 reviewers (rubric in research/applicability.jsonl kinds); 466 judged applicable. Overrides: PS5 exploit tools out (news-level rule), Honda ic1101 and PenumbraOS pinitd out (leaked keys), CivSwitch out (PoC), four repos whose READMEs say unmaintained/superseded out; insulin-dosing apps out (medical rule).
-- scripts/prune.mjs keeps rows with at least one qualifying repo, points the title at the repo and drops the rest into research/pruned-rows.json with reasons. Full pre-prune index: research/full-index-2026-11-27.js. The workflow runs prune after repo-health every week.
-- Page: about text and tagline rewritten, weekly column removed from the page (goes into the PR report), PS5 banner and Deere/PS5 quick links replaced. Test asserts every title links to GitHub.
-- COVERAGE.md and RESEARCH-PLAN.md predate the rule; gaps now mean "no applicable maintained repo" for a brand.
+- 629 maintained repos reviewed against READMEs; 466 judged applicable. Overrides: PS5 exploit tools, leaked-key repos, PoCs, unmaintained repos and insulin-dosing apps out.
+- `scripts/prune.mjs` keeps rows with at least one qualifying repo, points titles at GitHub and records drops in `research/pruned-rows.json`. Weekly column moved to the PR report; test asserts every title links to GitHub.
 
 ### 2026-11-27: Gap fill from the HN sweep (two waves, 9 researchers)
-- New categories: E-readers & Tablets (33), Printers (29), Cameras & Audio (35), Farm & Commercial (27); Tools widened to "Tools, techniques & policy" (+35: Chips & silicon, Calculators & test gear, Right-to-repair policy).
-- Existing categories: PCs +36 (NAS, laptops/firmware, open firmware, GPUs, peripherals), phones/consoles +57 (iPhone & iOS, smart glasses, Valve, Nintendo/PlayStation classics, Xbox, retro handhelds), cars/orphans/bikes/medical +37, appliances/home/TVs +44. 469 -> 795 rows, 747 repos.
-- Moves: HP ink rows -> printers; Deere, AgIsoStack, CSC laundry -> farmcomm; LibrePods -> camaudio; Massachusetts -> cars/Data access fights; Xbox One glitch -> consoles/Xbox. merge.js now supports backfill/moves.json and drops older exact duplicates (fixed doubled VIDAA rows).
-- Blind recall test, all four cells: 6 of 8 known misses found (75%, target 80%). Both misses were GitHub-only repos (Pro-800 SysEx docs; vidaa-tv-spyware, days old). Web search does not reach fresh or doc-only repos: the weekly run must use `gh search repos/code` (works in the Action, blocked in the build sandbox). The test also found 100 items; 32 new rows merged (Akai 9, Behringer 4, Hisense 4, Android TV 15), 14 AI-tagged (the AI-agent TV debloat wave). Search cap: 200 WebSearch calls per turn shared by all agents; plan waves accordingly.
-- Open: QNAP/TerraMaster, Kubota/CNH/AGCO, GoPro/Insta360, PocketBook, DVRPwned link, Calif jailbreak AI evidence (heise), Vino AI evidence (LKML), SFC v. Vizio outcome.
+- New categories: E-readers & Tablets, Printers, Cameras & Audio, Farm & Commercial; Tools widened. 469 -> 795 rows, 747 repos.
+- Blind recall test: 6/8 (75%); both misses were GitHub-only repos, confirming `gh search repos/code` is required in weekly runs. Added 32 new rows including the AI-agent TV debloat wave.
 
-### 2026-11-27: Hacker News sweep (gap discovery, nothing added yet)
-- 4 parallel sweeps, ~460 logged queries, HN stories since Jan 2025: 1,075 unique retail-hardware stories; 110 in index, 297 brand-only, 668 new. Report: research/hn/HN-SWEEP.md.
-- Missing categories, by points: e-readers (53 stories, 13.4k), commercial equipment (bowling, card terminals, shelf labels), farm equipment, chips, 2D printers, audio (iPod, MiniDisc, Sonos, Bose), right-to-repair policy, cameras, toys, drones, calculators, test equipment.
-- Biggest gaps inside existing categories: PCs (Synology, Framework, Nvidia, Logitech, Synaptics DisplayLink), phones (iPhone, Pixel battery updates, Samsung bloat), consoles (Valve, Wii, Game Boy), cars (Renault, Subaru, Jeep 4xe), orphans (Bose SoundTouch), appliances (Samsung fridges, Coway).
-- Next: decide new categories, then fill per RESEARCH-PLAN step 2, using the HN rows as seeds.
+### 2026-11-27: Hacker News sweep (gap discovery)
+- 4 parallel sweeps (~460 queries) found 1,075 unique retail-hardware stories since Jan 2025 (668 new), driving the new categories and gap fills above. Report: `research/hn/HN-SWEEP.md`.
 
 ### 2026-11-26: Hisense/VIDAA and CleanYourTV (editor tip)
-- Editor sent gwerneckp/vidaa-tv-spyware (21–23 Nov). TVs had no Hisense coverage at all. New subcategories "Hisense & VIDAA" (6 rows) and "Android & Google TV" (1 row): spyware analysis, alvidaa (root paths for 2024+ VIDAA, home screen), ACR lawsuits, sideloading, older holes (WebDriver port 4444), Home Assistant control.
-- Big miss: CleanYourTV (Gathin23/cleanyourtv, from 17 Oct, ~59k stars, 1,264/7,293 commits AI co-authored). Probably the most-starred AI-assisted hardware project of the autumn. Should have been caught by the weekly sweep.
-- Lesson: sweep must include GitHub trending/"stars in the last 30 days" for topics (android-tv, smart-tv, debloat, firmware, reverse-engineering), not only news searches. Add to SKILL step 3.
-- Not linked: the VIDAA companion-app client certificate some integrations use; described pairing only.
+- Added Hisense & VIDAA (6 rows, incl. `carteakey/alvidaa`) and Android & Google TV (`Gathin23/cleanyourtv`, ~59k stars, 1,264/7,293 AI co-authored). Added GitHub momentum sweep to SKILL step 3.
 
 ### 2026-11-26: SampQOL OS (editor tip)
-- Missed by the Akai pass: SampQOL OS (beatops.io/sampqol, snarebes/SampQOL-OS), MPC Sample mod running from SD autorun on firmware 1.3.0. Closed source, free, beta 0.4.2; 4/41 commits Claude co-authored, docs only, no AI tag. Amended the "signed firmware" row: code still runs beside the signed firmware.
-- Why missed: searched GitHub and forums for "root/firmware/hack", not "mod" plus device name; the project lives on a producer's own site. Search notes: also query "<device> mod", "<device> QOL", "free <device> mod".
-- Watch: SampQOL releases and whether Akai's next Sample firmware closes the autorun route.
+- Added `snarebes/SampQOL-OS` (SD autorun MPC Sample mod on firmware 1.3.0.12). Added `<device> mod` / `<device> QOL` to Search notes.
 
-### 2026-11-26: Behringer backfill
-- Editor asked "no Behringer?": only KICK was listed. New Behringer subcategory, 7 rows, 14 new repos: OpenX32 (Linux firmware for the X32, active), Maillot's X32/Wing protocol work and libraries, IGNITE and AQ64L opened (Oct–Nov 2026), Pro-800 / GliGli p600fw and SysEx docs, synth editors (Neutron editor gone, TD-3, KnobKraft), BCD2000 and DEQ2496.
-- Not verified, left out: pmaillot/wing, jskeet/DigiMixer, libwing's repo. Pro-800 source release claimed on a forum but not in MusicTribeOpenSource (only 0700-AAM, 0716-AAF): open lead.
-- Lesson: brand coverage was checked by subcategory, not by brand. Next run: list the top 20 brands in music gear and count rows per brand.
+### 2026-11-26: Behringer and Akai backfills
+- Added Behringer subcategory (7 rows, 14 repos incl. `OpenMixerProject/OpenX32`, Maillot X32/Wing, Pro-800/GliGli) and expanded Akai (+9 rows, 16 repos incl. `medampire/HAKAI`, `TheKikGen/MPC-LiveXplore`, editors and converters).
 
-### 2026-11-26: Akai backfill, empty-link fix
-- Editor found the Akai subcategory thin (6 rows, 3 without code). Added 9 rows, 16 verified repos: HAKAI payloads (new, 9 and 12 Nov), TheKikGen MPC-LiveXplore, signed-firmware wall (MPC 3.7, Gen2, MPC Sample), MPC Studio Mk2 SysEx, MPK/MPD editors, APC drivers, Zynthian drivers, S-series disk tools, MPC Sample kit converter.
-- Left out: IamForce / Force-on-MPC (paid-feature unlock). redhate/cfw is gone; HAKAI is its successor.
-- Open lead: any Gen2 or MPC Sample root that does not need Akai's signing key; MPK mini plus Zynthian driver.
-- Page: home and category pages no longer link to subcategories that are empty under the current Show filter; a jump to a filtered-out subcategory explains why.
-
-### 2026-11-26: repo health labels
-- New `scripts/repo-health.mjs`, shown on the page after each repo link, run by the workflow after Claude.
-- First run (git half only, GitHub API blocked in the build sandbox): 424 repos; 288 active, 66 maintained, 26 quiet, 43 stalled, 1 unreachable (the GitLab repo; sandbox only). Flags: 33 single-author, 6 burst-then-stop, 122 no-release.
-- `finished`, `moved`, `archived`, active forks, outside PRs and no-licence need the API half; they appear from the first Action run. Expect some `stalled`/`quiet` repos to become `finished` then.
-- Follow-up lead: burst-then-stop repos (AL-255/FM-1-RE, HoerTech-gGmbH/openMHA, Louisvdw/dbus-serialbattery, nightscout/nightscout-connect, Snapmaker/u1-fluidd, tanguymossion/saic_ismart): check whether the work moved elsewhere.
-
-### 2026-11-26: gap-filling round (11 sub-agents, two waves after a usage-limit stop)
-- 235 -> 439 rows, 424 verified repos, 20 profiles. New categories: phones, medical, tools. New areas: Tesla, 3D printers, DJ gear, cameras, networking, hardware and protocol techniques; rewrites of orphans and other music gear.
-- Removed: duplicate Pebble row (phones), startupfortune Jibo row, unfindable 'Open Wemo'. Left out by rule: bambu-mcp (extracted certificate), K1 firmware dumps, FSD-unlock repos, MiBypassTool, WHOOP replacement apps, AT&T gateway bypass repos.
-- COVERAGE.md rewritten from the results; see it for the next gaps.
-
-### 2026-11-26: CAN bus deep dive (2 sub-agents)
-- 191 -> 235 rows; new subcategories: cars > CAN bus & diagnostics, bikes > Motor & battery buses, appliances > Batteries & energy. 217 verified repos in total.
-- Left out by rule: Bafang speed-limit tools, key-programming/immobiliser/odometer/emissions tools, SecOC key-recovery docs.
-- Open: Bosch parts-pairing story (none found, editor to clarify); Tindell/Canis primary write-up on 2025-26 CAN-injection thefts; Bolt/E-GMP/Lightning battery projects; Colorado enforcement; endless-sphere threads (blocked in sandbox).
-
-### 2026-11-26: full backfill (manual, 8 parallel sub-agents)
-- 99 -> 191 rows, 174 verified repos, 7 profiles. Switch 2 3->23, Elektron 5->20, BYD 5->14 (found BYD's May 2026 DMCA notice against BYD-re), LG 4->14, appliances 6->23, vacuums 4->20, PS5 11->16 (news level), 41 standalone rows rechecked.
-- AI tags now need commit evidence or the author's own statement: removed from DJI Romo, HP printer, Akai, PS5 bounty and Linux; added where co-author lines show it.
-- Corrections: Jeep passed smog; TeslaMate story is 2022; Shark flaw was patched Jul 2026; Kaspersky modem not EV-specific.
-- OunceCake (game-file dumper) link removed; chronomaly-webos root exploit left out.
-
-### 2026-11-26: FM-1 deep dive (manual test)
-- Replaced 3 FM-1 rows with 20; created profiles/m-vave-fm-1.md. Removed the unsupported `ai` tag from Felucca (0 Claude co-author lines in 98 commits).
-
-### 2026-11-24: initial build
-- 82 listings, 47 verified repos, 9 categories. Built by hand in a chat session, not by the workflow.
+### Earlier runs (2026-11-24 to 2026-11-26, summarised)
+- Initial build (82 listings, 47 repos, 9 categories), FM-1 deep dive (3 → 20 rows), full backfill across Switch 2, Elektron, BYD, LG, appliances, vacuums and PS5 (99 → 191 rows; strict commit-evidence rule for `ai` tags), CAN bus deep dive (191 → 235 rows), 11-agent gap-filling round adding phones, medical and tools (235 → 439 rows, 20 profiles), and introduction of `scripts/repo-health.mjs` labels.
