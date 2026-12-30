@@ -18,11 +18,10 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    # Job-level so the AI step's `if` can test for the keys; secrets cannot be
+    # Job-level so the AI step's `if` can test for the key; secrets cannot be
     # read in `if` expressions directly.
     env:
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      FACTORY_API_KEY: ${{ secrets.FACTORY_API_KEY }}
 
     steps:
       - uses: actions/checkout@v6
@@ -34,20 +33,19 @@ jobs:
       - name: Install test dependency
         run: npm i --no-save jsdom@24
 
-      # Headless Claude Code CLI instead of claude-code-action: works without
-      # the Claude Code GitHub App, needing only the ANTHROPIC_API_KEY secret.
-      # Skipped when the secret is absent, and a failure here must not block
-      # the deterministic maintenance steps below.
-      - name: Refresh the directory with Claude (optional)
-        if: env.ANTHROPIC_API_KEY != '' || env.CLAUDE_CODE_OAUTH_TOKEN != ''
+      # Headless Droid CLI: authenticated with the FACTORY_API_KEY secret, no
+      # interactive login. Skipped when the secret is absent, and a failure
+      # here must not block the deterministic maintenance steps below.
+      # --auto medium lets Droid edit files and run the repo's scripts; the
+      # skill itself forbids touching the scripts, the workflow and commits.
+      - name: Refresh the directory with Droid (optional)
+        if: env.FACTORY_API_KEY != ''
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}   # read-only GitHub search for deep dives
         run: |
-          npx -y @anthropic-ai/claude-code@latest -p "/teardown-index-weekly" \
-            --max-turns 150 \
-            --permission-mode acceptEdits \
-            --allowedTools "WebSearch,WebFetch,Read,Edit,Write,Task,Agent,Bash(node scripts/check-repos.mjs:*),Bash(node scripts/test-page.mjs:*),Bash(node scripts/repo-evidence.mjs:*),Bash(gh search repos:*),Bash(gh api:*)"
+          npx -y @factory/cli@latest exec --auto medium \
+            "Use the teardown-index-weekly skill to refresh the Teardown Index directory for this week."
 
       # The PR step reads refresh-report.md as its body; the AI pass normally
       # writes it, so provide a default when the pass was skipped or failed.
