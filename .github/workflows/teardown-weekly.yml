@@ -38,14 +38,28 @@ jobs:
       # here must not block the deterministic maintenance steps below.
       # --auto medium lets Droid edit files and run the repo's scripts; the
       # skill itself forbids touching the scripts, the workflow and commits.
+      # -o json makes the run print its result line with usage counters, so
+      # the pass can append its own cost line to the PR description.
       - name: Refresh the directory with Droid (optional)
         if: env.FACTORY_API_KEY != ''
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}   # read-only GitHub search for deep dives
         run: |
-          npx -y @factory/cli@latest exec --auto medium \
-            "Use the teardown-index-weekly skill to refresh the Teardown Index directory for this week."
+          npx -y @factory/cli@latest exec -o json --auto medium \
+            "Use the teardown-index-weekly skill to refresh the Teardown Index directory for this week." \
+            > droid-result.json
+          node --input-type=module -e '
+            import { readFileSync, appendFileSync } from "node:fs";
+            const lines = readFileSync("droid-result.json", "utf8").trim().split("\n");
+            const r = JSON.parse(lines[lines.length - 1]);
+            const u = r.usage ?? {};
+            const mins = r.duration_ms ? (r.duration_ms / 60000).toFixed(1) : "?";
+            appendFileSync("refresh-report.md",
+              "\n\n---\n\nAI pass cost: " + (u.factory_credits ?? "?") + " Factory credits · "
+              + (u.input_tokens ?? "?") + " input / " + (u.output_tokens ?? "?") + " output tokens · "
+              + mins + " min · " + (r.num_turns ?? "?") + " turns · session " + (r.session_id ?? "?"));
+          '
 
       # The PR step reads refresh-report.md as its body; the AI pass normally
       # writes it, so provide a default when the pass was skipped or failed.
