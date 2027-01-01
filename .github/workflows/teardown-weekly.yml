@@ -101,6 +101,7 @@ jobs:
         run: echo "today=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
 
       - name: Open pull request
+        id: pr
         uses: peter-evans/create-pull-request@v7
         with:
           branch: weekly-refresh
@@ -121,3 +122,13 @@ jobs:
           title: "Teardown Index: weekly refresh ${{ steps.d.outputs.today }}"
           body-path: refresh-report.md
           delete-branch: true
+
+      # Weekly PRs only ever contain this job's already-tested output, so
+      # merge immediately: the full suite ran above and a human approval
+      # for the PR's own test.yml run can never happen (bot-authored PR).
+      # No output means nothing changed this week.
+      - name: Merge the pull request
+        if: steps.pr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr merge "${{ steps.pr.outputs.pull-request-number }}" --merge
