@@ -30,8 +30,10 @@ jobs:
         with:
           node-version: 22
 
-      - name: Install test dependency
-        run: npm i --no-save jsdom@24
+      # Full dependency install (not just jsdom) so the Droid pass and the
+      # Playwright suite below share one `node_modules`.
+      - name: Install dependencies
+        run: npm ci
 
       # Headless Droid CLI: authenticated with the FACTORY_API_KEY secret, no
       # interactive login. Skipped when the secret is absent, and a failure
@@ -83,6 +85,16 @@ jobs:
         run: |
           node scripts/check-repos.mjs
           node scripts/test-page.mjs
+
+      # The PR this workflow opens is authored by github-actions[bot], whose
+      # pull_request runs in test.yml are held for manual approval forever.
+      # Running the full suite here keeps the weekly refresh independent of
+      # that approval: if this fails, the job stops before the PR is opened.
+      - name: Full test suite (Playwright)
+        run: |
+          npx playwright install --with-deps chromium
+          npm run check
+          npm test
 
       - name: Date
         id: d
